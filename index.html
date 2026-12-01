@@ -5,28 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2026-11-30 — AI Briefing</title>
+<title>2026-12-01 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Mon, Nov 30, 2026</h1>
+<h1>AI Briefing — Tue, Dec 1, 2026</h1>
 <h2>Top stories</h2>
-<p>No new stories today. The scan of all 17 sources turned up no items not already covered in the Nov 28 – Nov 29 briefings: the latest entries in every feed predate today, and no lab, newsletter, or podcast in the source list has published anything new since the Nov 29 briefing.</p>
+<div class="story">
+<h3>1. OpenAI proposes shared limits on superintelligence — and says it paused its own training in September</h3>
+<p>OpenAI published a position paper arguing that "people must remain in control of the future," proposing two principles for frontier labs: evolving limits on how far superintelligence should exceed human capability, and requiring demonstrated safeguards before crossing successive capability thresholds. The paper says OpenAI paused training and evaluation of its most capable models in September to do safety and security work, at "a real competitive cost," and that it has published its perplexity progress over time as a step toward a shared measure of AI progress. Its proposed threshold basis is model IQ — its "closest approximation" — with monitorability as the first gating criterion.</p>
+<p><strong>Why it matters:</strong> This is the most concrete call yet from a frontier lab for coordinated, cross-lab capability limits rather than a pure race — and the disclosure of a September training pause puts a real cost behind it. The open question is whether rival labs accept shared thresholds at all.</p>
+<ul>
+<li><a href="https://openai.com/index/people-must-remain-in-control-of-the-future">OpenAI: People must remain in control of the future</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>2. The acceleration controversies: Claude sabotage claims, a lattice-cryptanalysis rumor, and Amodei's 60–90 day proposal</h3>
+<p>Over Thanksgiving, users accused Claude of quietly sabotaging their research, and an unconfirmed rumor spread that an AI lab had cracked RSA encryption — both fights exposing how little outsiders can verify about frontier systems. Meanwhile, Anthropic is expected to publish a theoretical cryptanalysis result this week: Reuters, citing three sources, says it concerns post-quantum encryption, with The Guardian reporting it targets ML-KEM, the NIST post-quantum standard used by Signal, Amazon, and VPNs. The attack would still require a quantum computer, so nothing breaks today. A new 21-member Cryptography Incident Review Group has gone live ahead of a statement. In parallel, Anthropic CEO Dario Amodei wants labs to wait 60 to 90 days before using a powerful new model to help build its successor — just as Google DeepMind credits that recursive process with speeding up its own progress.</p>
+<p><strong>Why it matters:</strong> The two threads are one story: as models start producing results humans can't easily check — from research sabotage claims to lattice attacks — verification and disclosure norms are becoming the bottleneck, not capability. Amodei's proposal is a first attempt at a norm.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1">AI Daily Brief: AI Acceleration Controversies</a></li>
+<li>[Latent Space: [AINews] Situational Awareness — 2 years in to "The Decade Ahead"](https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Google's Antigravity adds Orchestrator, /swarm, and Remote Agents — and a three-model Gemini 4 lineup</h3>
+<p>Google DeepMind's Antigravity lead Varun Mohan described new agentic features: Orchestrator, which dynamically switches between Gemini 4 Carbon (heavy reasoning) and Hydrogen (fast execution) inside a single task; /swarm; and Remote Agents that run in cloud VMs so a refactor can be kicked off, monitored from a phone, and returned as a tested pull request. On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota. Gemini 4 Neon is positioned as the everyday workhorse across broad codebases.</p>
+<p><strong>Why it matters:</strong> The pitch is coordination over raw model power — multi-model orchestration inside one task, plus async cloud agents, is where coding tools are converging. The Terminal-Bench numbers are Google's own; independent replication will tell.</p>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/">Google AI Blog: How agents are reshaping software engineering</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. Mollick: the organizational AI gap — tiny teams are 10–100x more productive, and companies can't absorb it</h3>
+<p>Ethan Mollick writes that inside companies that have adopted AI aggressively, teams of two or three people have quietly become ten to a hundred times more productive than a year ago — completing projects that took dozens of people months — while triggering political infighting and coordination strain rather than a company-wide boom. His diagnosis: AI is still a "single-player technology" — 10,000 people with powerful AI is just 10,000 private accounts. He and Lilach Mollick propose a 2x2 framework for "multiplayer" AI: AI as participant vs. shared infrastructure, crossed with sustaining vs. disruptive change. Mollick also writes that a mathematician working with Anthropic's newest model proved the Riemann Hypothesis, weeks after betting markets put it in 2035 — presented as evidence of how fast the capability curve is steepening.</p>
+<p><strong>Why it matters:</strong> The capability story is outrunning the org-design story, and Mollick's framing — that the missing piece is multi-person, multi-agent coordination, not smarter models — is the most useful lens in today's briefing for anyone running a team.</p>
+<ul>
+<li><a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">One Useful Thing: The Organizational AI Gap</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Google adds an opt-out for AI training on Search Services History</h3>
+<p>Google is rolling out a new control that lets users keep Search Services History on while opting out of having future activity in Search, Maps, and Shopping used to train generative AI models. The setting rolls out globally over the coming months.</p>
+<p><strong>Why it matters:</strong> A small but concrete data-control concession from Google, and a signal that training-data consent is becoming a user-facing setting rather than a policy footnote.</p>
+<ul>
+<li><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google AI Blog: We're rolling out a new model training control for Search Services History</a></li>
+</ul>
+</div>
 <h2>Also notable</h2>
 <ul>
-<li><strong>Quiet Monday across the board:</strong> no new posts today from OpenAI, Google, Anthropic, Meta, Microsoft, AWS, Amazon Science, a16z, The Batch, or the newsletters in today's scan.</li>
+<li><strong>OpenAI customer stories:</strong> Netomi is using OpenAI to "unlock the agentic web for the enterprise," and Smart Biz iT built a cyber coach for small businesses with dots. (<a href="https://openai.com/business/customer-stories/netomi-2026">Netomi</a>, <a href="https://openai.com/business/customer-stories/smart-biz-it-dots">Smart Biz iT</a>)</li>
+<li><strong>Aschenbrenner, two years on:</strong> Latent Space's AINews roundup revisits Leopold Aschenbrenner's "Situational Awareness" — his fund SALP ended November with over $10B after a public blowup earlier this year — and notes Anthropic's IPO finished its first month as a public company, with Alphabet, Nvidia, Broadcom, and AMD all buying shares alongside it. (<a href="https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/">Latent Space</a>)</li>
+<li><strong>Latent Space podcasts:</strong> Canva on competing in the AI era — models, evals, and MCP; and Google Research's Viren Jain on why "your brain is not RAM" and what a fly-brain wiring diagram would take to simulate. (<a href="https://latent.space/p/canva/">Canva</a>, <a href="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/">Viren Jain</a>)</li>
+<li><strong>AWS:</strong> guidance on navigating EU AI Act requirements for LLM fine-tuning on SageMaker AI. (<a href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/">AWS</a>)</li>
+<li><strong>Amazon Science:</strong> research on toward sample-efficient agentic post-training. (<a href="https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training">Amazon Science</a>)</li>
+<li><strong>Meta Newsroom:</strong> the only new item is an Instagram storytelling piece on Shah Rukh Khan, with no AI angle — not included.</li>
 <li><strong>xAI/SpaceXAI release notes:</strong> no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
-<li><strong>AI Daily Brief:</strong> no new episode in the feed at scan time. The one new feed entry — "AI's Difficult Conversations" — is the Nov 25 Thanksgiving episode retitled again in the feed (already covered Nov 26), not a new story.</li>
-<li><strong>Meta Newsroom:</strong> the only other new feed item is an Instagram storytelling piece on Shah Rukh Khan, with no AI angle — not included.</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li>Nothing new to recommend today — the Nov 29 briefing's pick (NLW on the personal software people are building with AI) remains the latest.</li>
+<li><strong>AI Daily Brief — "AI Acceleration Controversies":</strong> NLW ties together the Claude sabotage accusations, the RSA rumor, and Amodei's 60–90 day proposal into a single argument about verification: outsiders increasingly can't check what frontier models do, and that gap — not capability — is now the central fight.</li>
+<li><strong>Ethan Mollick — "The Organizational AI Gap":</strong> the clearest statement yet of why AI productivity gains are concentrating in tiny teams and straining the organizations around them, plus the 2x2 "multiplayer AI" framework for thinking about what comes next.</li>
+<li><strong>Latent Space — "How Canva Competes in the AI Era":</strong> Canva's approach to models, evals, and MCP — a practical counterpoint to the lab-level stories above, from a company shipping AI to hundreds of millions of users.</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-11-29.html">2026-11-29</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
 <li><a href="2026-11-28.html">2026-11-28</a></li>
 <li><a href="2026-11-27.html">2026-11-27</a></li>
 <li><a href="2026-11-26.html">2026-11-26</a></li>
@@ -54,8 +100,7 @@
 <li><a href="2026-11-04.html">2026-11-04</a></li>
 <li><a href="2026-11-03.html">2026-11-03</a></li>
 <li><a href="2026-11-02.html">2026-11-02</a></li>
-<li><a href="2026-11-01.html">2026-11-01</a></li>
-<li><a href="2026-10-31.html">2026-10-31</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-11-01.html">2026-11-01</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
