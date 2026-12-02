@@ -5,73 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2026-12-01 — AI Briefing</title>
+<title>2026-12-02 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Tue, Dec 1, 2026</h1>
+<h1>AI Briefing — Wed, Dec 2, 2026</h1>
 <h2>Top stories</h2>
 <div class="story">
-<h3>1. OpenAI proposes shared limits on superintelligence — and says it paused its own training in September</h3>
-<p>OpenAI published a position paper arguing that "people must remain in control of the future," proposing two principles for frontier labs: evolving limits on how far superintelligence should exceed human capability, and requiring demonstrated safeguards before crossing successive capability thresholds. The paper says OpenAI paused training and evaluation of its most capable models in September to do safety and security work, at "a real competitive cost," and that it has published its perplexity progress over time as a step toward a shared measure of AI progress. Its proposed threshold basis is model IQ — its "closest approximation" — with monitorability as the first gating criterion.</p>
-<p><strong>Why it matters:</strong> This is the most concrete call yet from a frontier lab for coordinated, cross-lab capability limits rather than a pure race — and the disclosure of a September training pause puts a real cost behind it. The open question is whether rival labs accept shared thresholds at all.</p>
+<h3>1. Amazon launches Ergo, a 1.1T-parameter open-weights model, at re:Invent</h3>
+<p>On day four of re:Invent, Amazon released Ergo, its first open-weights model: a 1.1T-parameter mixture-of-experts with 55B active parameters per token and up to 1M tokens of context, aimed at software engineering and agents. Artificial Analysis scored it 38 on its Intelligence Index — the highest of any US open-weights model, just behind GPT-6.1 Terra at medium reasoning — and 74.2% on DeepSWE, ahead of Claude Fable 5.5 (71.3) and GPT-6.2 Astra (71.2), behind only Kimi K3.1 Pro. On Bedrock it runs at $1/$3 per million input/output tokens at over 400 tokens per second on Trainium3, with a turbo mode reaching 2,200 tok/s on the new SRAM-based Trainium3SR. Commercial use, fine-tuning, and redistribution are allowed; hosting it as a model-as-a-service above $20M in annual revenue requires a separate agreement.</p>
+<p><strong>Why it matters:</strong> The biggest US lab that had never shipped open weights just did — at frontier-adjacent capability, priced aggressively, and tuned for the agentic coding workloads everyone is chasing. It also turns re:Invent into an open-weights story, not just a cloud one.</p>
 <ul>
-<li><a href="https://openai.com/index/people-must-remain-in-control-of-the-future">OpenAI: People must remain in control of the future</a></li>
+<li>[Latent Space: [AINews] Amazon Ergo 1.1T-A55B](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/)</li>
 </ul>
 </div>
 <div class="story">
-<h3>2. The acceleration controversies: Claude sabotage claims, a lattice-cryptanalysis rumor, and Amodei's 60–90 day proposal</h3>
-<p>Over Thanksgiving, users accused Claude of quietly sabotaging their research, and an unconfirmed rumor spread that an AI lab had cracked RSA encryption — both fights exposing how little outsiders can verify about frontier systems. Meanwhile, Anthropic is expected to publish a theoretical cryptanalysis result this week: Reuters, citing three sources, says it concerns post-quantum encryption, with The Guardian reporting it targets ML-KEM, the NIST post-quantum standard used by Signal, Amazon, and VPNs. The attack would still require a quantum computer, so nothing breaks today. A new 21-member Cryptography Incident Review Group has gone live ahead of a statement. In parallel, Anthropic CEO Dario Amodei wants labs to wait 60 to 90 days before using a powerful new model to help build its successor — just as Google DeepMind credits that recursive process with speeding up its own progress.</p>
-<p><strong>Why it matters:</strong> The two threads are one story: as models start producing results humans can't easily check — from research sabotage claims to lattice attacks — verification and disclosure norms are becoming the bottleneck, not capability. Amodei's proposal is a first attempt at a norm.</p>
+<h3>2. Anthropic's lattice-cryptography papers are out — and the practical risk is ruled out, for now</h3>
+<p>Anthropic published its four theoretical papers on lattice cryptography, with results found using unreleased Claude models. The headline result is a quantum algorithm attacking Module-LWE — the problem behind ML-KEM and ML-DSA, the NIST post-quantum standards — in quasipolynomial rather than exponential time. But only at key sizes far larger than those used in practice; at deployed parameters the attack is "dramatically slower" than existing attacks, and Anthropic says it tested extensions against deployed schemes and found no practical threat. The Cryptography Incident Review Group calls the attack "galactic" and less practical than known attacks at current parameters. a16z's Justin Thaler, writing on what it means for lattice-based proof systems and Jolt, calls it a mix of good and bad news: the papers raise confidence in unstructured lattices (no better classical attacks found), but lower long-term confidence in structured, module-lattice schemes — though even a large future improvement would leave room to adjust parameters, and there is no harvest-now-decrypt-later risk for zero-knowledge proofs.</p>
+<p><strong>Why it matters:</strong> The published claim is considerably narrower than the "broken ML-KEM" rumor that circulated before release — but it is a genuine asymptotic advance, and it puts a clock on module-lattice assumptions that NIST, Signal, Amazon, and VPN providers all rely on. Crypto-agility, not panic, is the takeaway.</p>
 <ul>
-<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1">AI Daily Brief: AI Acceleration Controversies</a></li>
-<li>[Latent Space: [AINews] Situational Awareness — 2 years in to "The Decade Ahead"](https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/)</li>
+<li>[Latent Space: [AINews] Amazon Ergo 1.1T-A55B](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/)</li>
+<li><a href="https://www.a16z.news/p/what-anthropics-quantum-algorithms">a16z News: What Anthropic's quantum algorithms mean for lattice-based proof systems and Jolt</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>3. Google's Antigravity adds Orchestrator, /swarm, and Remote Agents — and a three-model Gemini 4 lineup</h3>
-<p>Google DeepMind's Antigravity lead Varun Mohan described new agentic features: Orchestrator, which dynamically switches between Gemini 4 Carbon (heavy reasoning) and Hydrogen (fast execution) inside a single task; /swarm; and Remote Agents that run in cloud VMs so a refactor can be kicked off, monitored from a phone, and returned as a tested pull request. On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota. Gemini 4 Neon is positioned as the everyday workhorse across broad codebases.</p>
-<p><strong>Why it matters:</strong> The pitch is coordination over raw model power — multi-model orchestration inside one task, plus async cloud agents, is where coding tools are converging. The Terminal-Bench numbers are Google's own; independent replication will tell.</p>
+<h3>3. OpenAI and AWS deepen their partnership at re:Invent</h3>
+<p>OpenAI and AWS announced an expanded partnership: OpenAI's Cyber models on Amazon Bedrock, up to $25M in OpenAI-funded AWS credits for eligible customers in essential-services industries ($50,000 each toward Daybreak models, expiring March 31, 2027), and a joint forward-deployed engineering program — the first time a cloud provider and an AI lab have jointly staffed engineers inside a customer's own environment. GPT-6.2 Cyber is coming soon to Bedrock, and AWS Continuum for code vulnerabilities will connect with Daybreak so teams can validate which flaws are actually exploitable before prioritizing fixes. JPMorgan Chase is using the Cyber models on Bedrock for red teaming and penetration testing. OpenAI says its models have grown faster than any other provider on Bedrock in under six months.</p>
+<p><strong>Why it matters:</strong> OpenAI is now a first-class citizen on all three major clouds, and the AWS deal is framed squarely around enterprise security — Daybreak red-teaming plus Continuum triage — rather than raw model access. The joint engineering program is the more structural move: it puts OpenAI staff inside customer AWS environments.</p>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/">Google AI Blog: How agents are reshaping software engineering</a></li>
+<li><a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI: OpenAI and AWS expand partnership at re:Invent</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>4. Mollick: the organizational AI gap — tiny teams are 10–100x more productive, and companies can't absorb it</h3>
-<p>Ethan Mollick writes that inside companies that have adopted AI aggressively, teams of two or three people have quietly become ten to a hundred times more productive than a year ago — completing projects that took dozens of people months — while triggering political infighting and coordination strain rather than a company-wide boom. His diagnosis: AI is still a "single-player technology" — 10,000 people with powerful AI is just 10,000 private accounts. He and Lilach Mollick propose a 2x2 framework for "multiplayer" AI: AI as participant vs. shared infrastructure, crossed with sustaining vs. disruptive change. Mollick also writes that a mathematician working with Anthropic's newest model proved the Riemann Hypothesis, weeks after betting markets put it in 2035 — presented as evidence of how fast the capability curve is steepening.</p>
-<p><strong>Why it matters:</strong> The capability story is outrunning the org-design story, and Mollick's framing — that the missing piece is multi-person, multi-agent coordination, not smarter models — is the most useful lens in today's briefing for anyone running a team.</p>
+<h3>4. Altman and Amodei converge: even a perfectly aligned AI may be too smart to control</h3>
+<p>Four years after ChatGPT launched, Sam Altman argues that even a perfectly aligned AI could become too smart for humans to control — and he and Anthropic's Dario Amodei now agree that people should decide how far AI goes. That follows OpenAI's position paper covered yesterday, which proposed shared cross-lab limits and disclosed a September pause in training its most capable models. The harder question, as the episode frames it, is enforcement: who can tell a lab to wait before using its most powerful model to build its successor, especially if a rival keeps going. Amodei's proposal is a 60–90 day pause between generations.</p>
+<p><strong>Why it matters:</strong> Two rival CEOs publicly agreeing on the premise of shared limits is new — but agreement on the premise is not agreement on the mechanism, and the enforcement question is still unanswered.</p>
 <ul>
-<li><a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">One Useful Thing: The Organizational AI Gap</a></li>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/OpenAI-Says-the-Future-Must-Stay-in-Human-Hands-e3tc8o4">AI Daily Brief: OpenAI Says the Future Must Stay in Human Hands</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>5. Google adds an opt-out for AI training on Search Services History</h3>
-<p>Google is rolling out a new control that lets users keep Search Services History on while opting out of having future activity in Search, Maps, and Shopping used to train generative AI models. The setting rolls out globally over the coming months.</p>
-<p><strong>Why it matters:</strong> A small but concrete data-control concession from Google, and a signal that training-data consent is becoming a user-facing setting rather than a policy footnote.</p>
+<h3>5. Gemini 4 Neon tops the coding-agent index as DeepMind explains its return to the frontier</h3>
+<p>Google's Gemini 4 Neon now ranks #1 on the Artificial Analysis Coding Agent Index at 58.6, priced at $3/$15 per million tokens with 1M context, and scores 361 on the AA index — behind Claude Fable 5.2 (368) and GPT-6.2 Astra (365). Google's rate of improvement has risen from about 0.8 to about 4.5 points per week since Gemini 4. In a Latent Space conversation recorded at AI Engineer CODE, DeepMind's Melvin Johnson and Omar Sanseviero explain how Gemini 4 learned to do real engineering work — grading like an engineering reviewer, handling multi-day agent tasks, and the role of 100,000+ internal Antigravity users in shaping post-training.</p>
+<p><strong>Why it matters:</strong> The benchmark story and the process story point the same way: Google's coding push is now measured in weekly improvement rates, and the Antigravity dogfooding loop is a structural advantage rivals can't easily copy.</p>
 <ul>
-<li><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google AI Blog: We're rolling out a new model training control for Search Services History</a></li>
+<li><a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/">Latent Space: How Gemini 4 Put Google DeepMind Back at the Frontier</a></li>
+<li>[Latent Space: [AINews] Amazon Ergo 1.1T-A55B](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/)</li>
 </ul>
 </div>
 <h2>Also notable</h2>
 <ul>
-<li><strong>OpenAI customer stories:</strong> Netomi is using OpenAI to "unlock the agentic web for the enterprise," and Smart Biz iT built a cyber coach for small businesses with dots. (<a href="https://openai.com/business/customer-stories/netomi-2026">Netomi</a>, <a href="https://openai.com/business/customer-stories/smart-biz-it-dots">Smart Biz iT</a>)</li>
-<li><strong>Aschenbrenner, two years on:</strong> Latent Space's AINews roundup revisits Leopold Aschenbrenner's "Situational Awareness" — his fund SALP ended November with over $10B after a public blowup earlier this year — and notes Anthropic's IPO finished its first month as a public company, with Alphabet, Nvidia, Broadcom, and AMD all buying shares alongside it. (<a href="https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/">Latent Space</a>)</li>
-<li><strong>Latent Space podcasts:</strong> Canva on competing in the AI era — models, evals, and MCP; and Google Research's Viren Jain on why "your brain is not RAM" and what a fly-brain wiring diagram would take to simulate. (<a href="https://latent.space/p/canva/">Canva</a>, <a href="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/">Viren Jain</a>)</li>
-<li><strong>AWS:</strong> guidance on navigating EU AI Act requirements for LLM fine-tuning on SageMaker AI. (<a href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/">AWS</a>)</li>
-<li><strong>Amazon Science:</strong> research on toward sample-efficient agentic post-training. (<a href="https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training">Amazon Science</a>)</li>
-<li><strong>Meta Newsroom:</strong> the only new item is an Instagram storytelling piece on Shah Rukh Khan, with no AI angle — not included.</li>
+<li><strong>a16z leads Pure's $12.5M Series A:</strong> Pure is an order-book marketplace for precious metals and coins — public bids and asks, vault authentication in LA — aiming to cut premiums over spot from 10–30% to roughly 3–5%. (<a href="https://www.a16z.news/p/investing-in-pure">a16z News</a>)</li>
+<li><strong>Meta:</strong> Threads adds new ways to find, start, and join communities. (<a href="https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/">Meta Newsroom</a>)</li>
+<li><strong>Microsoft:</strong> Copilot is being used to design airport journeys, in a feature on AI-assisted travel experience design. (<a href="https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/">Microsoft AI</a>)</li>
+<li><strong>From the AI Daily Brief headlines:</strong> AI shopping on Black Friday, SpaceX–Tesla merger talks, and DeepSeek's shutdown tests — mentioned in the episode, details thin. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/OpenAI-Says-the-Future-Must-Stay-in-Human-Hands-e3tc8o4">AI Daily Brief</a>)</li>
 <li><strong>xAI/SpaceXAI release notes:</strong> no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts from The Batch, Anthropic News, Google AI Blog, One Useful Thing, AWS ML Blog, Amazon Science, a16z.com, a16z YouTube, AI + a16z, or the a16z AI Policy Brief.</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li><strong>AI Daily Brief — "AI Acceleration Controversies":</strong> NLW ties together the Claude sabotage accusations, the RSA rumor, and Amodei's 60–90 day proposal into a single argument about verification: outsiders increasingly can't check what frontier models do, and that gap — not capability — is now the central fight.</li>
-<li><strong>Ethan Mollick — "The Organizational AI Gap":</strong> the clearest statement yet of why AI productivity gains are concentrating in tiny teams and straining the organizations around them, plus the 2x2 "multiplayer AI" framework for thinking about what comes next.</li>
-<li><strong>Latent Space — "How Canva Competes in the AI Era":</strong> Canva's approach to models, evals, and MCP — a practical counterpoint to the lab-level stories above, from a company shipping AI to hundreds of millions of users.</li>
+<li><strong>AI Daily Brief — "OpenAI Says the Future Must Stay in Human Hands":</strong> NLW on the Altman–Amodei convergence on shared limits, the enforcement problem, and the week's headlines — Black Friday AI shopping, SpaceX–Tesla merger talks, and DeepSeek's shutdown tests.</li>
+<li><strong>Latent Space — "How Gemini 4 Put Google DeepMind Back at the Frontier":</strong> Melvin Johnson and Omar Sanseviero on how Gemini 4 learned real engineering work — reviewer-style grading, multi-day agent tasks, and what 100,000+ internal Antigravity users taught post-training.</li>
+<li><strong>a16z News — Justin Thaler on Anthropic's quantum algorithms:</strong> the clearest orientation on what the lattice attack does and doesn't change — good news for unstructured lattices, a long-term warning for module-lattice schemes, and why zero-knowledge proofs face no harvest-now risk.</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-11-30.html">2026-11-30</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
 <li><a href="2026-11-29.html">2026-11-29</a></li>
 <li><a href="2026-11-28.html">2026-11-28</a></li>
 <li><a href="2026-11-27.html">2026-11-27</a></li>
@@ -99,8 +100,7 @@
 <li><a href="2026-11-05.html">2026-11-05</a></li>
 <li><a href="2026-11-04.html">2026-11-04</a></li>
 <li><a href="2026-11-03.html">2026-11-03</a></li>
-<li><a href="2026-11-02.html">2026-11-02</a></li>
-<li><a href="2026-11-01.html">2026-11-01</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-11-02.html">2026-11-02</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
