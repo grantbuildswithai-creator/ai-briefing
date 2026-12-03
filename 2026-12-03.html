@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-03 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Thu, Dec 3, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. NSA urges an accelerated move to post-quantum cryptography — and eight tech giants back it</h3>
+<p>Days after Anthropic published its lattice-cryptography papers, the NSA, CISA, and the White House issued an advisory urging owners and vendors of US national security systems to accelerate migration to the NIST post-quantum cryptography (PQC) standards, citing discoveries frontier AI labs disclosed privately about cryptography in use today. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing faster adoption of the NIST standards and pledging to support organizations and governments implementing the change. The NSA's assessment is that recent advances "do not present an immediate and widespread threat" to current cryptography — but that industry and government should work together to upgrade infrastructure expeditiously. The affected algorithms remain unspecified; most observers read this as short of a full RSA/ECDSA break. Cloudflare says 73% of human traffic reaching its network already uses post-quantum encryption, though devices with trust roots baked into hardware are a harder, explicitly prioritized job.</p>
+<p><strong>Why it matters:</strong> The published lattice attack was narrow, but the official response is not: an NSA advisory plus a joint statement from every major lab and hyperscaler turns PQC migration from a long-term roadmap item into an active, dated priority — and the rollout problem is real, since crypto libraries, certificate issuers, operating systems, and browsers all have to ship changes before most operators can move.</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Anthropic: Joint statement on transition to post-quantum cryptography</a></li>
+<li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography">OpenAI: Joint statement on transition to post-quantum cryptography</a></li>
+<li>[Latent Space: [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. OpenAI's distribution push: GPT-6.2 Cyber, AWS On-Prem, and a deeper Salesforce deal</h3>
+<p>OpenAI announced a new model, GPT-6.2 Cyber, with what it calls "unprecedented cybersecurity capabilities" and more efficient token use, launched as part of the expanded AWS partnership — alongside up to $25M in AWS credits for cyber use cases in essential-services sectors and a joint forward-deployed engineering offering. Customers can now also run OpenAI models inside their own data centers via AWS On-Prem, with inference staying inside the customer's security perimeter through standard Bedrock APIs. Dots, OpenAI's proactive agents, are now included in Plus, Pro, Business, and Enterprise plans worldwide (including the EU, UK, EEA, and Switzerland), alongside a redesigned mobile app; Dots gain 1Password vault sign-in, and ChatGPT Wallet is rolling out to eligible US Plus users. Separately, OpenAI and Salesforce expanded their partnership: an enhanced Salesforce plugin brings Sales, Marketing, and Revenue Cloud workflows into ChatGPT and dots, Salesforce is rolling out ChatGPT Enterprise and Codex to all its developers and knowledge workers, GPT-Live will power Slack Voice, and Salesforce joins the Daybreak security program. A new OpenAI–SpaceX agreement also brings OpenAI models, including Astra, back to Build (formerly Cursor).</p>
+<p><strong>Why it matters:</strong> This is OpenAI selling distribution, not models: on-prem inference for regulated customers, Dots bundled into every paid tier, and Salesforce's go-to-market machinery wired into ChatGPT. The Salesforce deal alone puts OpenAI's agents in front of every sales, marketing, and revenue-ops team already living in that CRM.</p>
+<ul>
+<li><a href="https://openai.com/index/expanding-our-salesforce-partnership">OpenAI: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</a></li>
+<li>[Latent Space: [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Z.ai ships GLM-5.4 [Max], a 753B-parameter open model</h3>
+<p>Z.ai released GLM-5.4 [Max], its first flagship Loop Transformer, which reuses shared layers across iterations to add depth without adding parameters: 753B parameters, 1M context, and text/image/video input, at pricing unchanged from GLM-5.3. It scores 1692 on Code Arena WebDev (#15 overall, +69 over GLM-5.3) and 1134 on the Agent Arena Index (#26); Arena says it would be the top open model on WebDev and Task Outcome once weights ship. Databricks frames the target as "2–3T-class intelligence," and Databricks, Snowflake, Baseten, Prime Intellect, Inferact, and Ollama offered it on launch day. Independent evaluations were notably scarce at launch, a gap observers flagged.</p>
+<p><strong>Why it matters:</strong> The open-model race keeps compressing: a 753B model framed as 2–3T-class, with weights promised and day-one hosting across the inference ecosystem. The thin independent evals are the honest caveat — launch-day numbers here are mostly the vendor's and the arenas'.</p>
+<ul>
+<li>[Latent Space: [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>4. OpenAI's own data: business demand for frontier reasoning models is up 3.5x</h3>
+<p>OpenAI Economic Research published a study of how business users (ChatGPT Business and Enterprise) use frontier reasoning models around the releases of GPT-5.5 (April), GPT-5.6 (July), and GPT-6 (early September). Between April 20 and November 22, weekly frontier-model requests per active business user rose 3.5x, while overall requests per active user rose 1.4x. Technical roles and departments use frontier models more often than administration or sales, and departments where GPT-5.6 improved more on the GDPval benchmark tended to see faster proportional growth in frontier-model usage share — a correlation of 0.34 across 19 departments. OpenAI's read: benchmark gains help explain some of the shift, but not all of it.</p>
+<p><strong>Why it matters:</strong> A lab publishing its own usage data is self-interested, but the pattern is still informative: demand is concentrating in the most capable models, fastest where capability actually improved most — which is the demand-side case for continued frontier training spend.</p>
+<ul>
+<li><a href="https://openai.com/index/the-demand-for-frontier-intelligence">OpenAI: The demand for frontier intelligence</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Google ships Gemini 4 Live audio models</h3>
+<p>Google released two new real-time audio models: Gemini 4 Live reaches 0.39 seconds to first audio — over 3x faster than Gemini 3.8 Live — and 79.6% on τ-Voice v2 with high thinking, covers 70+ languages, and starts translating in under 2 seconds, roughly half the previous wait. It offers 2,000+ voices plus proactive video and echo reduction, and is rolling out in AI Studio, the Gemini API, Search Live, Translate, Meet, and Antigravity, with eyewear support arriving December 10. Artificial Analysis ranks Gemini 4 Live #4 on its Speech-to-Speech Index (83.4) and #5 on τ-Voice 2.0, fastest to first audio among models scoring 98%+ on Big Bench Audio — while noting 95% of its answers open with a filler phrase such as "Let me…".</p>
+<p><strong>Why it matters:</strong> Real-time voice is becoming a benchmarked product category, not a demo: sub-half-second first audio, live translation, and eyewear on the roadmap point at voice as the next default interface, with Google now shipping it across its whole surface at once.</p>
+<ul>
+<li>[Latent Space: [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/)</li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Amazon's Ergo lands in Kiro and tops Hugging Face trending:</strong> 400 tok/s output, 1M context, 65.4% on AI SWE — which Kiro calls the best among open-weight models tested. (<a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/">Latent Space</a>)</li>
+<li><strong>a16z — "Upside-down hiring":</strong> Sarah Wang and Erik Torenberg on hiring the person, not the job spec — how top AI companies (Cursor cited) start from a name, swarm them, and make a role for them, because talent is power-law distributed. (<a href="https://www.a16z.news/p/upside-down-hiring">a16z News</a>)</li>
+<li><strong>OpenAI customer stories:</strong> GoDaddy brings Daybreak into everyday security work; Momentic builds adaptive software tests on GPT-6.2 Sol and GPT-6 Luna; Leave a Nest's CIO uses a dot to catch an outdated slide and handle IT requests in Slack. (<a href="https://openai.com/business/customer-stories/godaddy">OpenAI News</a>, <a href="https://openai.com/business/customer-stories/momentic">link</a>, <a href="https://openai.com/business/customer-stories/leave-a-nest">link</a>)</li>
+<li><strong>From the AI Daily Brief headlines:</strong> Meta opens Muse Charm preorders, OpenAI projects a $45B cash burn, and Jensen Huang testifies on chip diversions — mentioned in the episode, details thin. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Bezos-Is-Back-With-Americas-Best-Open-AI-Model-e3tec1g">AI Daily Brief</a>)</li>
+<li><strong>xAI/SpaceXAI release notes:</strong> no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts from The Batch, Anthropic News (beyond the joint statement), Google AI Blog, One Useful Thing, AWS ML Blog, Amazon Science, a16z.com, a16z YouTube, AI + a16z, the a16z AI Policy Brief, Microsoft AI, or Meta Newsroom (its one new item was non-AI).</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>AI Daily Brief — "Bezos Is Back With America's Best Open AI Model":</strong> NLW on Ergo as the strongest open-weight model yet from a US developer — Amazon's bet that companies wanting to control AI bills and keep proprietary data in-house will pay AWS for the compute — plus the day's headlines on Meta, OpenAI's burn, and Huang's testimony.</li>
+<li><strong>Latent Space — "Why LLMs May Get the Scientific Method Before They Get Biology" (Sri Kosuri, Octant):</strong> Could AI get good at choosing the next experiment before it understands what happens inside a cell? Kosuri argues yes — and explains what that means for drug-discovery software, the oracle test for a virtual cell, and why choosing what to measure next is still hard.</li>
+<li><strong>a16z News — "Upside-down hiring":</strong> The clearest articulation of how elite AI startups actually hire: identify the two dozen best people you know, spend time with them, and make them an offer the minute they're available — role to be figured out later.</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li>
+<li><a href="2026-11-15.html">2026-11-15</a></li>
+<li><a href="2026-11-14.html">2026-11-14</a></li>
+<li><a href="2026-11-13.html">2026-11-13</a></li>
+<li><a href="2026-11-12.html">2026-11-12</a></li>
+<li><a href="2026-11-11.html">2026-11-11</a></li>
+<li><a href="2026-11-10.html">2026-11-10</a></li>
+<li><a href="2026-11-09.html">2026-11-09</a></li>
+<li><a href="2026-11-08.html">2026-11-08</a></li>
+<li><a href="2026-11-07.html">2026-11-07</a></li>
+<li><a href="2026-11-06.html">2026-11-06</a></li>
+<li><a href="2026-11-05.html">2026-11-05</a></li>
+<li><a href="2026-11-04.html">2026-11-04</a></li>
+<li><a href="2026-11-03.html">2026-11-03</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
