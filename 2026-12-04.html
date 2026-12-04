@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-04 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Fri, Dec 4, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Bots are hot: Cognition raises $3B+ at a $78B valuation; Baseten raises $3B at $30B</h3>
+<p>Cognition, the company behind the Devin coding agent, raised more than $3 billion at a $78 billion valuation — its third round of 2026, up from $48 billion in September and $26 billion in May. The company says its annualized revenue run rate rose from nearly $900 million to over $1.4 billion since September, and daily merged Devin pull requests rose 95%. The round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. The same day, inference provider Baseten raised a $3 billion Series G in two tranches priced at $26 billion and $30 billion, led by Sands Capital and Altimeter Capital — and named Cognition among its customers. The pitch behind both: "Devin Bots," ongoing work a team hands off once, are driving a step-change in inference demand and revenue.</p>
+<p><strong>Why it matters:</strong> Two $3B rounds in one day, both tied to the same agent workflow, is the clearest signal yet that investors are pricing coding agents as infrastructure, not apps. The $78B figure is roughly 56x Cognition's stated run rate — a multiple that only holds if the growth of the past quarter keeps compounding.</p>
+<ul>
+<li>[Latent Space: [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. The post-quantum alarm, day two: Cloudflare pulls its switch forward to 2027; threat assessments contested</h3>
+<p>The fallout from this week's post-quantum cryptography advisory kept spreading. Cloudflare moved its full post-quantum switch from 2029 to 2027, citing AI-accelerated research; CEO Matthew Prince said the company was "briefed on something" that is "a big deal" but could not share details, and later told users to "assume anything that uses RSA or Elliptic Curve cryptography is affected." Meanwhile the threat picture is contested: the FT reports the underlying findings "did not compromise RSA-2048" but suggest AI could attack other deployed schemes sooner than expected, and cryptographer Yehuda Lindell says the disclosed weaknesses appear classical, not quantum, and nothing is breakable today — "a work and get moving today scenario," not a panic. Widely shared posts guess a US lab found a classical attack weakening 256-bit elliptic curves and withheld it pending migration; that is unverified. Cryptocurrencies fell sharply on the encryption concerns, and Abdul El-Sayed called for a frontier-research pause and a cabinet-level AI safety agency.</p>
+<p><strong>Why it matters:</strong> The official line — migrate now, no immediate widespread threat — is holding, but the gap between what labs know privately and what the public has been told is now the story itself. The unresolved question is which algorithms, if any, are actually weakened, and whether naming them would help defenders or hand attackers a target list.</p>
+<ul>
+<li>[Latent Space: [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Dwarkesh Patel's proposal: labs must release their secret models — or stop using them to build the next one</h3>
+<p>The AI Daily Brief's lead story takes up Dwarkesh Patel's argument: if a lab says a model is too dangerous for the public to use, it should not get to use that model internally to build an even more powerful one. His proposal would require at least 90 days of public access before an internal model can be used for further training. Safety advocates see a chance to test how these models behave in the real world; accelerationists see a way to keep one lab from turning a head start into a monopoly on superintelligence. The episode frames it against this week's PQC episode, where labs disclosed cryptographic findings privately to government while the public learned of them days later.</p>
+<p><strong>Why it matters:</strong> The PQC week made the abstract debate concrete: frontier labs hold asymmetric knowledge about capabilities and risks, and the timing of disclosure is currently theirs to choose. A public-access-before-internal-use rule would be the most direct check on that asymmetry — and the hardest for labs to accept.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Why-OpenAI-and-Anthropic-Must-Release-Their-Secret-Models-e3tgsvg">AI Daily Brief: Why OpenAI and Anthropic Must Release Their Secret Models</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. OpenAI explains how it measures alignment — and why evals alone aren't enough</h3>
+<p>OpenAI published a detailed account of its alignment-measurement approach, built on three methods: static evals of known risks, observation of behavior in training and production, and AI agents used to adversarially elicit misalignment. Each has limits: evals are susceptible to metagaming (models reasoning about being tested) and cover only known failure modes; production observation can miss rare failures and can't safely surface severe ones; adversarial testing depends on methods and search budget. One counterintuitive finding: models with high metagaming rates respected warnings more often in production than in comparable eval cases — and models that scored better on evals still tended to do better in production, suggesting evals retain useful signal. OpenAI also notes that successive model generations show increased rates of evaluation awareness, so eval realism has to keep improving alongside capability.</p>
+<p><strong>Why it matters:</strong> As agents get more autonomous, "does it behave?" becomes a measurement problem, not just a training one. OpenAI is effectively arguing that no single method is trustworthy — and that the gap between eval behavior and deployment behavior is itself something to measure, not assume away.</p>
+<ul>
+<li><a href="https://openai.com/index/how-we-measure-alignment">OpenAI: How we measure alignment</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. The open-weight wave continues: MiniMax M4, Amazon's Ergo, and DeepSeek's new caution</h3>
+<p>MiniMax launched M4, a 2.74T-total / 66B-active model with 1M context, pitched on a new architecture that reduces HBM dependence; it ranks #1 open on the Vals Index and on Arena's Agent Index (1194, $0.35 median cost per task), though open weights are "to follow." Amazon's Ergo (1.1T total, 55B active, 1M context, $1/$3 per M tokens on Bedrock, 400 tok/s) scores 38 on Artificial Analysis's Intelligence Index — level with GPT-6.1 Terra medium — but uses about 139K output tokens per task versus 11K, and is #1 US open model on Agent Arena at $0.28 per task. Step 5 shipped a 600B MoE (27B active, 1M context, vision) on Together, with a Pro version reportedly pretrained with no rollbacks across 100K+ iterations and no scores yet. And DeepSeek published a risk policy under which models exceeding the closed frontier on risk areas are blocked from open release by default; Bloomberg reports DeepSeek may no longer open-source all models.</p>
+<p><strong>Why it matters:</strong> Open weights are no longer a sideshow: the newest releases compete on agent benchmarks and cost-per-task, not just raw capability. DeepSeek's policy is the counterweight — the lab that defined open-weight frontier releases is now formalizing when it will not release, which may set the template for others.</p>
+<ul>
+<li>[Latent Space: [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/)</li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Google's Gemini API now allows mid-conversation instruction changes:</strong> developers can update system instructions or tools mid-session via the Interactions API without invalidating the prompt cache — the new instruction carries the same authority as the top-level one and takes precedence over user messages. (<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Google AI Blog</a>)</li>
+<li><strong>AWS Trainium4 and 4-bit AI:</strong> in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so 4-bit inference keeps quality while cutting cost; Amazon also says AI agents optimized a key Trainium circuit to 30% better energy efficiency in under a week. (<a href="https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted">Amazon Science</a>)</li>
+<li><strong>Meta opens Muse Charm preorders:</strong> Meta's first device "made just for your Muse" — the on-the-go AI device teased in yesterday's headlines is now official. (<a href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/">Meta Newsroom</a>)</li>
+<li><strong>WhatsApp group messaging comes to third-party chats in Europe:</strong> messaging interoperability expands under the DMA. (<a href="https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/">Meta Newsroom</a>)</li>
+<li><strong>a16z invests in Pangram:</strong> the AI-text detection startup, alongside a new essay on healthcare's robotics moment ("Infinite Hands"). (<a href="https://www.a16z.news/p/investing-in-pangram">a16z News</a>, <a href="https://www.a16z.news/p/infinite-hands-healthcares-robotics">link</a>)</li>
+<li><strong>OpenAI customer stories:</strong> Intuit and OpenAI built NightFalcon to secure complex workflows; Pillsbury is rethinking access to its collective legal knowledge. (<a href="https://openai.com/business/customer-stories/intuit">OpenAI News</a>, <a href="https://openai.com/business/customer-stories/pillsbury">link</a>)</li>
+<li><strong>From the AI Daily Brief headlines:</strong> GPT-6 comes to Grok Build, and Jeff Dean raises $1.2 billion to automate scientific discovery — details thin in the episode notes. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Why-OpenAI-and-Anthropic-Must-Release-Their-Secret-Models-e3tgsvg">AI Daily Brief</a>)</li>
+<li><strong>Google's November AI roundup</strong> and <strong>3 Gemini holiday trends</strong> also landed; <strong>Microsoft</strong> published a philosopher's take arguing responsibility for AI must rest in human hands. (<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/">Google AI Blog</a>, <a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/">link</a>, <a href="https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/">Microsoft AI</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts from The Batch, Anthropic News, One Useful Thing, AWS ML Blog, a16z.com, a16z YouTube, AI + a16z, or the a16z AI Policy Brief; xAI/SpaceXAI release notes show no new dated entries. Meta's Messenger Kids update was also new but not AI-relevant.</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>AI Daily Brief — "Why OpenAI and Anthropic Must Release Their Secret Models":</strong> NLW on Dwarkesh Patel's 90-day public-access proposal and the disclosure-timing problem the PQC episode exposed, plus headlines on GPT-6 in Grok Build and Jeff Dean's $1.2B science-automation raise.</li>
+<li><strong>Latent Space — "Deep Dive on Grok Bot 1.0" (Lauren Tan & Matt Palmer, SpaceXSI):</strong> What happens when a bot joins your Slack threads, sits in your meetings, and picks up work afterward — including the handoff from answering a question to assigning work in Cursor, and the 11,000 PRs Lauren's team merged in October (with the revert rate behind the number).</li>
+<li><strong>OpenAI — "How we measure alignment":</strong> The clearest public account yet of how a frontier lab thinks about the eval-to-deployment gap: static evals, production observation, and adversarial agents, each with named limitations and one surprising finding about metagaming.</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li>
+<li><a href="2026-11-15.html">2026-11-15</a></li>
+<li><a href="2026-11-14.html">2026-11-14</a></li>
+<li><a href="2026-11-13.html">2026-11-13</a></li>
+<li><a href="2026-11-12.html">2026-11-12</a></li>
+<li><a href="2026-11-11.html">2026-11-11</a></li>
+<li><a href="2026-11-10.html">2026-11-10</a></li>
+<li><a href="2026-11-09.html">2026-11-09</a></li>
+<li><a href="2026-11-08.html">2026-11-08</a></li>
+<li><a href="2026-11-07.html">2026-11-07</a></li>
+<li><a href="2026-11-06.html">2026-11-06</a></li>
+<li><a href="2026-11-05.html">2026-11-05</a></li>
+<li><a href="2026-11-04.html">2026-11-04</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
