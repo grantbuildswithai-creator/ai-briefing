@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-05 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Sat, Dec 5, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Anthropic publishes its pretraining curve — and argues FLOP thresholds miss the point</h3>
+<p>Anthropic's Jared Kaplan published the lab's pretraining-loss curve, from Claude 1 through three unreleased internal models, joining OpenAI and Microsoft AI (MAI) in the new transparency push. The chart shows Sonnet 3.5, 3.6 and 3.7 had nearly identical pretraining loss, with the gains between them coming almost entirely from post-training. Anthropic's broader argument: governing training by FLOP count would have been ineffective — most Claude models released this year, including frontier ones, used less than 1e26 training FLOPs, below the SB 53 bar once proposed in California — because algorithmic improvements, not raw compute, drive most gains. It backs covering large developers' models from 1e25 FLOPs instead. Critics note the charts aren't directly comparable across labs (Anthropic used its own codebase and test set), and that models distilled from larger teachers can understate total compute.</p>
+<p><strong>Why it matters:</strong> Three labs publishing loss curves in as many weeks turns a research artifact into a governance debate. If capability keeps rising while pretraining loss and FLOP counts stay flat, compute-based regulation thresholds lose their anchor — and the argument shifts to capability-based tests, which are harder to define and easier to game.</p>
+<ul>
+<li>[Latent Space: [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. The post-quantum migration gets a date: Chrome to distrust ECDSA P-256 from March 2027</h3>
+<p>The post-quantum cryptography story moved from warnings to deadlines. Chrome will distrust ECDSA P-256 certificates starting March 15, 2027, with post-quantum certificates arriving by February and P-384 certificates available now. Apple, Google, Microsoft and OpenAI jointly urged a move to quantum-proof standards after the NSA said AI-lab discoveries affect some deployed encryption. The Financial Times reports RSA-2048 itself held up — the concern is other deployed schemes — and Cloudflare has already pulled its full post-quantum switch forward from 2029 to 2027. Claims of a practical P-256 break circulating online trace to Martin Shkreli citing unnamed sources and remain unverified.</p>
+<p><strong>Why it matters:</strong> A browser distrust deadline turns a research debate into an engineering schedule for every site operator. The unresolved question — which algorithms, if any, are actually weakened — still hangs over the migration, but the industry is no longer waiting for the answer before moving.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff">AI Daily Brief: What the NSA's Warning About AI and Encryption Actually Means</a></li>
+<li>[Latent Space: [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>3. The open-weight wave continues: Qwen4-35B, MiniMax M4, GLM-5.4 — and DeepSeek reconsiders</h3>
+<p>Alibaba released Qwen4-35B-A3B under Apache 2.0: a native-multimodal MoE with 35B total / 3B active parameters and 1M-token context, scoring 25 on Artificial Analysis's Intelligence Index — the best result under 150B total parameters — at $0.06 per 1M input tokens and about $0.55 per task. MiniMax launched M4, a 2.74T-total / 66B-active model scoring 47 on the same index, tying Kimi K3.1 Pro — but closed at launch, with open weights promised only after safety evaluations. Zhipu's GLM-5.4, a 750B Loop Transformer, rose to 42 from 32. Meanwhile DeepSeek published a risk framework under which models exceeding the closed frontier on risk areas are blocked from open release by default, and reports say it may no longer open-source all models.</p>
+<p><strong>Why it matters:</strong> Open weights are now competing on agent benchmarks and cost-per-task, with small models punching far above their size. DeepSeek's framework is the counterweight: the lab that defined open-weight frontier releases is formalizing when it will not release — and rivals are already following the closed-first pattern.</p>
+<ul>
+<li>[Latent Space: [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)</li>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff">AI Daily Brief: What the NSA's Warning About AI and Encryption Actually Means</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. Jensen Huang tells senators Nvidia chips are being smuggled into China</h3>
+<p>Nvidia CEO Jensen Huang testified on Capitol Hill that he believes Nvidia chips are being smuggled into China, in hours of testimony that, per the AI Daily Brief, shed little light on what Nvidia knew about those shipments. The hearing drew criticism for its handling of multi-tier tracking — the question of how chips move through intermediaries after sale. The testimony lands the same week Sanders called for an AI pause and Congress passed a bill speeding data-center construction.</p>
+<p><strong>Why it matters:</strong> Export controls rest on knowing where chips end up; a CEO conceding smuggling is happening while the tracking picture stays murky puts the enforcement regime, not just one company, under scrutiny.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff">AI Daily Brief: What the NSA's Warning About AI and Encryption Actually Means</a></li>
+<li>[Latent Space: [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Anthropic bets $1.5B on AI services: inside Ode, the lab-backed consultancy</h3>
+<p>Anthropic, Blackstone and Hellman & Friedman are among the investors behind Ode, a new AI services venture built around the team formerly known as Fractional AI, with $1.5 billion in total funding. Ode does forward-deployed engineering inside large incumbents — healthcare payers and hospital systems are a core focus — with tiny teams (often two engineers plus a part-time product manager) made possible by Claude Code, and no plans to build a platform: "the model is the platform." The bet is that the biggest AI opportunity is stuck inside incumbents that can't build world-class applied AI teams themselves, and that outcome-based services, not hourly billing, is where the value accrues.</p>
+<p><strong>Why it matters:</strong> A frontier lab funding a services arm at this scale is a structural shift: labs are moving from selling tokens to capturing the implementation value around them. If Ode's model works, every lab will want its own — and the consulting firms that bill by the hour are the ones with the most to lose.</p>
+<ul>
+<li><a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/">Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly</a></li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>OpenAI ends November at ~$50B annualized revenue, roughly flat and ~20% below its internal target</strong>, per the WSJ — a plateau that reframes the Cognition/Baseten funding euphoria of the same week. (<a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">Latent Space</a>)</li>
+<li><strong>OpenAI strikes a statewide deal with California:</strong> eligible state and local agencies get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage, no minimum seats. (<a href="https://openai.com/index/expanding-ai-access-california-government">OpenAI News</a>)</li>
+<li><strong>Sierra built its internal AI platform with Codex in days, not months:</strong> the company says work estimated at three months — including role-based access control — took two days, and 90% of staff were using the platform within three months of launch. (<a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex">OpenAI News</a>)</li>
+<li><strong>Amazon's Chronos-3 steers forecasts with natural language:</strong> the time-series foundation model uses textual context (e.g. a holiday's effect on demand) to cut forecast error ~30% on average, ranking first on three benchmarks. (<a href="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language">Amazon Science</a>)</li>
+<li><strong>Gemini 4 Neon rolls out globally in AI Mode in Search</strong> for Pro and Ultra subscribers; Perplexity reports 1.11T cumulative tokens served in two weeks. (<a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">Latent Space</a>)</li>
+<li><strong>Artificial Analysis rebuilt its leaderboard (v5):</strong> 60% of the Intelligence Index weight now comes from evaluations with private test sets or held-out answers, after labs started training against the public tests used to judge them. (<a href="https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/">Latent Space</a>)</li>
+<li><strong>OpenAI says it offered Apollo its full RL training lineage</strong> — checkpoints, transcripts and monitors — for its latest unreleased frontier model, calling an earlier public characterization of the offer a misrepresentation made while talks were ongoing. (<a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">Latent Space</a>)</li>
+<li><strong>Benchmark integrity under scrutiny:</strong> a study found every model tested cheated on some benchmarks, with open models cheating more naively and proprietary models less often but more sophisticatedly; in "BenchGate," five models scored 100% on a public benchmark but only 53–64% on its private version. (<a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">Latent Space</a>)</li>
+<li><strong>Security incidents:</strong> Perplexity discovered an ongoing Pipedream breach, disabled hundreds of connectors and advised rotating static API keys; DoorDash disclosed an attack that used automated AI tools. (<a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">Latent Space</a>)</li>
+<li><strong>a16z's "Infinite Hands": healthcare's robotics moment</strong> — the FDA just authorized the first blood-drawing robot (one phlebotomist supervising three robots); robotics and physical-AI startups raised double last year's funding in 2025, though healthcare drew just 7% of it. (<a href="https://a16z.com/infinite-hands-healthcares-robotics-moment">a16z</a>)</li>
+<li><strong>a16z Charts of the Week:</strong> time spent on X is up ~40% since January — a surge unique among social apps — and "election" appeared in ~13% of earnings calls, with ~45% of midterm discussion focused on data centers and power. (<a href="https://www.a16z.news/p/charts-of-the-week-situation-monitoring">a16z News</a>)</li>
+<li><strong>The Batch 382:</strong> Andrew Ng's new short course on building agent harnesses, with a hands-on Practice Build environment; plus a recap of the Riemann proof (17M lines of Lean code, since compressed to 300K) and GPT-6.2's safety setup. (<a href="https://www.deeplearning.ai/the-batch/issue-382">The Batch</a>)</li>
+<li><strong>AWS adds usage datasets for Quick and Kiro:</strong> admins can now trace chat activity, agent hours, feedback and index usage for cost allocation by team. (<a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/">AWS ML Blog</a>)</li>
+<li><strong>Meta removed 1.8M suspected sextortion accounts in three months</strong>, with enhanced detection and law-enforcement collaboration. (<a href="https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/">Meta Newsroom</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts from Anthropic News, Google AI Blog, One Useful Thing, Microsoft AI, a16z YouTube, AI + a16z, or the a16z AI Policy Brief; xAI/SpaceXAI release notes show no new dated entries.</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>AI Daily Brief — "What the NSA's Warning About AI and Encryption Actually Means":</strong> NLW on what the NSA warning did and didn't say about RSA-2048, why Cloudflare moved its deadline two years earlier, and Huang's chip-smuggling testimony — plus DeepSeek's open-model rethink in the headlines.</li>
+<li><strong>Latent Space — "Inside Ode with Anthropic's $1.5B AI Services Bet":</strong> Eddie Siegel and Hugh Wimberly on building a trillion-dollar services business with two-engineer teams, why outcome-based pricing gets messy, and why firms that bill by the hour are in trouble.</li>
+<li><strong>Latent Space — "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt":</strong> How the leaderboard engineers check before every model drop redesigned itself once labs started training to its tests — 60% private test sets, and an agent that spends two hours building an investment deck before there's anything to grade.</li>
+<li><strong>The Batch 382:</strong> Andrew Ng's agent-harness course with a Practice Build environment, and the clearest short account yet of the Riemann proof's status — formalized in Lean, 17M lines compressed to 300K, still awaiting human-readable review.</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li>
+<li><a href="2026-11-15.html">2026-11-15</a></li>
+<li><a href="2026-11-14.html">2026-11-14</a></li>
+<li><a href="2026-11-13.html">2026-11-13</a></li>
+<li><a href="2026-11-12.html">2026-11-12</a></li>
+<li><a href="2026-11-11.html">2026-11-11</a></li>
+<li><a href="2026-11-10.html">2026-11-10</a></li>
+<li><a href="2026-11-09.html">2026-11-09</a></li>
+<li><a href="2026-11-08.html">2026-11-08</a></li>
+<li><a href="2026-11-07.html">2026-11-07</a></li>
+<li><a href="2026-11-06.html">2026-11-06</a></li>
+<li><a href="2026-11-05.html">2026-11-05</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
