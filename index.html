@@ -5,41 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2026-12-06 — AI Briefing</title>
+<title>2026-12-07 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Sun, Dec 6, 2026</h1>
+<h1>AI Briefing — Mon, Dec 7, 2026</h1>
 <h2>Top stories</h2>
 <div class="story">
-<h3>1. OpenAI and Anthropic say their unreleased models found weaknesses in deployed cryptography</h3>
-<p>In a joint statement published Dec 5 on both labs' sites, OpenAI and Anthropic disclosed that researchers at each company — working separately, while testing unreleased models — found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed; the labs say they do not affect NIST's post-quantum standards and are not an immediate threat to the public. Both companies reported the findings to the US government promptly and have been consulting closely on what to disclose and when — the NSA's advisory earlier this week referred to these discoveries. Neither lab is publishing its methods or exact discovery timelines, and both have restricted access to the findings, tightened security around their most capable models, and added safeguards to keep their models from helping develop new attacks on widely used cryptography. Both labs are also pulling their own post-quantum migrations forward from several years out to the first half of 2027, with critical systems finishing earlier.</p>
-<p><strong>Why it matters:</strong> This is the other half of the NSA story covered on Dec 3: the advisory was the government's response, and this is the labs confirming they were the source. The disclosure is carefully bounded — no methods, no timelines, no named algorithms — but the practical message is unambiguous: the labs that found the weaknesses are treating the migration as a 2027 deadline, not a roadmap item, and the frontier models that found them are now guarded against being used to find more.</p>
+<h3>1. AI Daily Brief: 15 ways to get more out of AI right now</h3>
+<p>In the Dec 6 episode, NLW runs through 15 practical ways to do more with AI at work — the through-line is that capability has moved faster than most people's habits. A task you gave up on two model releases ago is worth retrying today; check what your agent actually knows about your projects before assuming it can't help; and turn static end-of-year artifacts into something interactive — a year-end report becomes a website, a transcript becomes a 6,000-word companion essay you're willing to publish. The episode is framed as a year-end reset: audit what the tools can now do, then rebuild the workflows around them.</p>
+<p><strong>Why it matters:</strong> Most AI coverage is about what the models can do; this is about what people actually do with them. The gap between frontier capability and everyday use keeps widening, and the cheapest gains right now are workflow changes, not new models.</p>
 <ul>
-<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI News: Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></li>
-<li><a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic News: Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></li>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq">AI Daily Brief: 15 Ways to Do More With AI Right Now</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>2. Latent Space previews NeurIPS 2026 with the 100 papers of the year</h3>
-<p>Latent Space's NeurIPS 2026 preview episode, recorded with the alphaXiv team ahead of the conference in Sydney, walks through the 100 papers of 2026 worth reading in full. The picks were seeded from alphaXiv readership and then checked against what researchers said the numbers missed; the team also built a browsable paper index (filterable by topic, PDF length, citations, and X discussion, with a NeurIPS-program tab). The episode's shared favorite was Recursive Language Models — a method that lets a model break up a long prompt and spend more compute on the hard parts. Other highlights: a paper on how far supervised fine-tuning can go when expert examples are reshaped toward the model's own output, diffusion drafting and load-aware verification, looped transformers, the "Dead Salmons" test for interpretability methods, and a note that DeepSeek-V4.1-Flash arguably deserved a major version bump.</p>
-<p><strong>Why it matters:</strong> A year-end reading list from the people who ship agents and models is a useful map of where the field actually spent 2026 — recursive inference, fine-tuning data quality, and cheaper generation keep recurring — and the open index makes it a tool rather than just a list.</p>
+<h3>2. Latent Space makes the case for AI systems engineering</h3>
+<p>swyx argues the field's discourse has drifted into hype — new agents, new models, numbers going up — while the real question is why AI still doesn't reliably do what people want. His answer is a four-bounds model: when an agent can't do a task, it's bounded by intelligence (the model isn't smart enough, at any budget), cost (too expensive within a realistic budget, in time or money), context (the agent wasn't given what it needs — RAG, knowledge graphs, org-wide context layers), or compute (not enough infra or rate limits to run all tasks). He maps this onto Goldratt's Theory of Constraints and Donella Meadows' twelve leverage points, arguing that AI flooding a system with work-in-progress makes cycle time explode unless the bottleneck itself is addressed — and that tweaking prompts, skills, or harnesses is low-leverage compared with fixing information flows, feedback loops, rules, and the paradigm the system runs on.</p>
+<p><strong>Why it matters:</strong> As agents move from demos to production, the binding constraint is rarely the model. A systems frame — find the bottleneck, fix it at the highest-leverage point — is the difference between shipping agents that work and shipping more demos, and it's the clearest statement yet of the discipline Latent Space has been building toward all year.</p>
 <ul>
-<li><a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/">Latent Space: Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv</a></li>
+<li><a href="https://latent.space/p/aisys/">Latent Space: The Case for AI Systems Engineering</a></li>
 </ul>
 </div>
 <h2>Also notable</h2>
 <ul>
-<li><strong>Quiet Sunday elsewhere:</strong> no new posts from The Batch, a16z (site, YouTube, podcast, newsletter, or policy brief), xAI/SpaceXAI release notes, Google AI Blog, One Useful Thing, Meta Newsroom, Microsoft AI, AWS Machine Learning Blog, or Amazon Science — and no new AI Daily Brief episode in the feed at scan time.</li>
+<li><strong>Meta reports 1.53M under-16 accounts removed in Australia:</strong> ahead of the first anniversary of Australia's under-16 social media ban on Dec 10, Meta says it has removed access to more than 1.53 million Facebook and Instagram accounts assessed as belonging to under-16s, up from 750,000 at June 30. The company says it strengthened AI detection of underage accounts and uses AI-driven review to supplement human review of reports, plus stronger measures against re-registration. (<a href="https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/">Meta Newsroom</a>)</li>
+<li><strong>Quiet Monday elsewhere:</strong> no new posts from The Batch, a16z (site, YouTube, podcast, newsletter, or policy brief), xAI/SpaceXAI release notes, Anthropic, OpenAI, Google AI Blog, One Useful Thing, Microsoft AI, AWS Machine Learning Blog, or Amazon Science — and Latent Space's written NeurIPS top-100-papers post is the companion page to the episode already covered on Dec 6.</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li><strong>🎧 Latent Space — "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv":</strong> The alphaXiv team on how they picked the year's 100 papers, why Recursive Language Models was the consensus pick, and where fine-tuning, looped transformers, and diffusion-based generation are heading — plus the open paper index for building your own reading list. (<a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/">episode</a>)</li>
+<li><strong>🎧 AI Daily Brief — "15 Ways to Do More With AI Right Now":</strong> A year-end workflow audit in episode form — retry the tasks you abandoned two model generations ago, check what your agent actually knows, and turn static reports and transcripts into interactive sites and publishable essays. Practical, no new-model news. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq">episode</a>)</li>
+<li><strong>📖 Latent Space — "The Case for AI Systems Engineering":</strong> swyx's four-bounds model for why agents fail (intelligence, cost, context, compute), mapped onto Theory of Constraints and Meadows' leverage points — with the warning that flooding a system with AI output makes cycle time worse, not better, unless the bottleneck is fixed. (<a href="https://latent.space/p/aisys/">article</a>)</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-05.html">2026-12-05</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
 <li><a href="2026-12-04.html">2026-12-04</a></li>
 <li><a href="2026-12-03.html">2026-12-03</a></li>
 <li><a href="2026-12-02.html">2026-12-02</a></li>
@@ -67,8 +69,7 @@
 <li><a href="2026-11-10.html">2026-11-10</a></li>
 <li><a href="2026-11-09.html">2026-11-09</a></li>
 <li><a href="2026-11-08.html">2026-11-08</a></li>
-<li><a href="2026-11-07.html">2026-11-07</a></li>
-<li><a href="2026-11-06.html">2026-11-06</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-11-07.html">2026-11-07</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
