@@ -5,75 +5,77 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2026-12-08 — AI Briefing</title>
+<title>2026-12-09 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Tue, Dec 8, 2026</h1>
+<h1>AI Briefing — Wed, Dec 9, 2026</h1>
 <h2>Top stories</h2>
 <div class="story">
-<h3>1. The encryption fight escalates: AI cryptanalysis meets the NSA</h3>
-<p>OpenAI and Anthropic confirmed that unreleased models independently found weaknesses in the mathematical foundations of existing cryptosystems — not just implementation bugs — and Reuters reports Google, OpenAI, and Anthropic have paused AI cryptography research at the NSA's request. The agency is reportedly weighing security clearances for researchers, limits on commercial AI crypto research, and first-look access to major findings. Neither lab named the algorithm; both said NIST's post-quantum standards are unaffected and there is no immediate public threat. The NSA's own advisory tells owners of US national-security systems to accelerate the switch to post-quantum cryptography, citing both the quantum threat and the labs' findings. Meanwhile Chrome and Edge plan to stop trusting ECDSA P-256 certificate chains on March 15, 2027 (Windows drops P-256 roots on February 23) — P-256 appears in 43% of recently issued certificates, and about a quarter of Chrome-trusted TLS certificates chain to affected CAs. One estimate cited by Latent Space puts even a rumored cube-root ECC attack at roughly 85 bits of remaining security, or about $10M–$1B per key to break. The Information also reports a federal review office delayed the November 17 release of GPT-6.2 Astra and Sol by about a week over cyber-related safeguards.</p>
-<p><strong>Why it matters:</strong> Frontier AI capability has collided with the infrastructure that secures the internet, and the question of who decides what AI researchers may study is now being fought in public — labs, the NSA, and Congress at once. The practical fallout is already dated: operators should replace affected CA chains and move to hybrid X25519MLKEM768 key exchange.</p>
+<h3>1. Nano Banana 3: Google's image model becomes an editor</h3>
+<p>Google DeepMind shipped Nano Banana 3, positioned as its most precise image model yet — but the pitch is editing, not generation. The model isolates objects, splits scenes into layers, creates transparent backgrounds, holds character consistency across multi-turn edits, and takes exact HEX colors and named fonts, with exports up to 8K. It rolled out the same day across the Gemini app and API, Search (including AI Mode), Antigravity, NotebookLM, Google Pics, Docs, Slides and Drive, plus Adobe, Figma and ComfyUI. In the Gemini API it costs the same as Nano Banana 2.1, from $0.034 per 1K images. Early benchmarks put it #1 on LMArena's image-editing leaderboard (tied with Seedream 5.5) but only #7 on pure text-to-image, and testers found selective edits can still leak — changing one chair's color lost the flowers behind it.</p>
+<p><strong>Why it matters:</strong> Generation quality has largely saturated, so the competitive frontier has moved to precision editing — the part of the workflow Photoshop owns. A model that edits in layers, in plain chat, with same-day integrations into Adobe and Figma, is a direct challenge to the legacy design stack.</p>
 <ul>
-<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg">AI Daily Brief: AI Reignites the Fight Over Who Controls Encryption</a></li>
-<li>[Latent Space: [AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/)</li>
-<li><a href="https://a16zpolicy.substack.com/p/icymi-ai-policy-december-update">a16z AI Policy Brief: ICYMI: AI Policy December Update</a></li>
+<li><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">Google AI Blog: Create and edit images in Search with Nano Banana 3</a></li>
+<li>[Latent Space: [AINews] Nano Banana 3: Editability is All You Need](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/)</li>
 </ul>
 </div>
 <div class="story">
-<h3>2. Meta's Muse launches in the EU</h3>
-<p>Meta's personal AI agent is now available in the EU for anyone 18 and over, on iOS, Android, and muse.ai, with Meta's AI glasses to follow. Powered by the first model from Meta Superintelligence Labs and built for agentic work, Muse takes requests, plans across connected apps and websites, and keeps working toward goals after the app is closed — booking travel, chasing refunds, building trackers and dashboards. It's free for most uses, with optional subscription plans for more usage, and launches with global connectors plus local brand partners in each market. Meta says conversations and the data in each Muse's virtual computer are not shared with its advertising systems, and users can opt out of having interactions used for training.</p>
-<p><strong>Why it matters:</strong> Meta's agent push now reaches the EU's ~450M-person market, and the launch is the clearest statement yet of the "personal superintelligence" pitch: an agent with its own virtual computer, memory, and permission to act — with the trust questions that come with it front and center.</p>
+<h3>2. Anthropic mathematician says Claude helped crack a path to the abc conjecture</h3>
+<p>Anthropic mathematician Levent Alpöge says he and a colleague used Claude to find a single definition that could settle the abc conjecture — one of number theory's most famous open problems — along with several other major problems. The full proofs have not been published yet, so the claim is unverified, but if it holds up it would be the most striking case yet of a frontier model contributing to original mathematics rather than just assisting with it.</p>
+<p><strong>Why it matters:</strong> The story lands a day after the labs-vs-NSA encryption fight dominated this briefing: AI capability in mathematics is now producing claims that, if verified, reshape what counts as a research result — and who gets to check it. Until the proofs are public, treat it as a claim, not a result.</p>
 <ul>
-<li><a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/">Meta Newsroom: Meet Muse: Your Personal AI Agent, Now in the EU</a></li>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i">AI Daily Brief: Apparently Anthropic Just Solved Math</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>3. Gemini 4 Neon adoption surges — and the caching economics behind it</h3>
-<p>Google's mid-tier Gemini 4 Neon keeps gaining ground: Antigravity reached 5M weekly active users, Replit made Neon its company-wide default and projects 10–20% savings versus Opus 5.5, and one developer estimates a $200/month Ultra subscription now produces more than four or five programmers would. SemiAnalysis found cache misses fell from about 80% of Neon's running cost to about 40% inside Antigravity, and raising the cache-hit rate from ~70% to ~94% cut cost from $1,129 to $445 per billion input tokens — though the fix hasn't reached the API yet, where hit rates remain 86–89%. Google says hit rates are up 10–12% globally. Also in the rumor mill: "Krypton" as Google's Fable competitor, with a new "max" reasoning level.</p>
-<p><strong>Why it matters:</strong> The "mid" models are driving more usage than the slower flagship tiers, and the binding constraint is increasingly infrastructure economics — caching, not raw capability — which is where the next round of cost competition will be fought.</p>
+<h3>3. OpenAI turns Codex and Daybreak into a coordinated vulnerability-response machine</h3>
+<p>OpenAI described how it is using Codex to scale the response to critical vulnerabilities in widely used software — tracing a flaw across products, testing which versions and configurations are exposed, and building temporary protections while patches are developed. The case study is NemesIIS, a chain of logic flaws in .NET shared by Exchange and SharePoint: on the Exchange server tested, an attacker could run code without signing in; on SharePoint it required an account able to edit site content. OpenAI reported the findings jointly with Searchlight Cyber to Microsoft and CISA, and Microsoft has released a patch. A parallel effort with Wiz and Cloudflare coordinated fixes for a critical PHP vulnerability found by researchers at Caltech. OpenAI is also opening Daybreak access to trusted security researchers, open-source maintainers and organizations protecting essential services.</p>
+<p><strong>Why it matters:</strong> AI is accelerating vulnerability discovery in decades-old software, and attackers will get the same capability — so the race is now about shrinking the gap between discovery and patch. OpenAI is positioning its models as infrastructure for defenders, not just a tool for researchers.</p>
 <ul>
-<li>[Latent Space: [AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/)</li>
+<li><a href="https://openai.com/index/vulnerability-response-with-ai">OpenAI: Scaling a coordinated response to critical vulnerabilities</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>4. Washington's December AI policy pile-up</h3>
-<p>a16z's December policy roundup captures a crowded month: at APEC, Presidents Trump and Xi agreed AI should not make "autonomous military actions," with humans in the loop for military AI decisions. The Commerce Department's Bureau of Industry and Security issued a rule on remote access to advanced AI chips and servers, adding a license requirement for advanced-chip shipments to Indonesia, Malaysia, Singapore, Thailand, and Brazil, plus end-use controls on foreign data centers serving customers headquartered in select countries. A discussion draft of an updated FRONTIER Act adopts "floor preemption" (preserving stricter state laws), requires very large developers to retain independent verification organizations with embedded on-site access, and treats automated AI R&D — including recursive self-improvement — as its own catastrophic-risk category. Separately, the RSI Safety Act would require the biggest developers to report quarterly how much of their research is done by AI. The Commerce and Justice departments confirmed their Megaspeed export-control investigation, begun in 2024, is ongoing; Sen. Ricketts introduced the MEGA Act to force a 30-day Entity List decision.</p>
-<p><strong>Why it matters:</strong> Policy is moving on several fronts at once — export controls, state preemption, AI-run R&D, and the Megaspeed case — and the FRONTIER Act draft's floor-preemption compromise is the most consequential shift: it concedes the state-law fight rather than trying to win it.</p>
+<h3>4. Perplexity builds its agentic platform on OpenAI's stack</h3>
+<p>Perplexity detailed how it uses OpenAI across its business: users of its Computer work agent get GPT-6 Astra and GPT-6 Sol for long-horizon tasks, engineers build the platform with Codex across a fleet of remote instances — "producing code just from their phones on the go and even directly from Slack" — and the security team uses Cyber models and Daybreak to find issues across systems. The post also notes Perplexity welcomed the launch of GPT-6.1 Sol and an ultrafast mode for finance and legal workflows.</p>
+<p><strong>Why it matters:</strong> It's the clearest picture yet of a frontier lab's customer becoming a showcase for the full stack at once — models for users, coding agents for engineers, and security agents for the platform itself — and a sign of how deeply OpenAI is embedding itself inside the companies building on it.</p>
 <ul>
-<li><a href="https://a16zpolicy.substack.com/p/icymi-ai-policy-december-update">a16z AI Policy Brief: ICYMI: AI Policy December Update</a></li>
+<li><a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">OpenAI: Perplexity builds and secures AI search with Codex and Daybreak</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>5. OpenAI deepens its finance push with Millennium</h3>
-<p>Millennium, the global alternative investment firm, signed a multiyear agreement expanding access to ChatGPT, Codex, and OpenAI expertise across its investment, technology, and operations teams, with OpenAI applied-AI engineers embedded to find new uses. It adds to OpenAI's financial-sector roster — JPMorgan Chase, Morgan Stanley, Evercore, Synchrony, and others — amid accelerating adoption of GPT-6 Astra and GPT-6.2 Sol among banks and hedge funds. The AI Daily Brief's headlines add that OpenAI is shifting its focus to revenue, and Latent Space notes OpenAI disclosed a September training pause and proposed perplexity-gated limits on superintelligence capability.</p>
-<p><strong>Why it matters:</strong> The frontier labs' enterprise land-grab is increasingly a finance story: the firms with the most to gain from applied AI are also the ones with the budgets to pay for it, and OpenAI is staffing up to serve them directly.</p>
+<h3>5. In the headlines: SpaceX–Tesla merger called off, White House seeks AI policy lead</h3>
+<p>The AI Daily Brief's headlines report that SpaceX and Tesla have called off their merger, the White House is searching for a new AI policy lead, and four tech companies have teamed up to help AI agents share context. Separately, Latent Space notes Meta updated its smallest Muse model a month after 1.0 — claiming better agent, coding and multimodal results at roughly half the cost per task, free through Dec 15, then $0.07 input / $0.35 output per million tokens, positioned as a subagent under Muse Wonder.</p>
+<p><strong>Why it matters:</strong> The merger call-off closes a much-watched consolidation story, while the agent-context collaboration points to the next interoperability fight: agents from different vendors need a shared way to hand off work.</p>
 <ul>
-<li><a href="https://openai.com/index/millennium-expands-openai-access">OpenAI: Millennium expands access to OpenAI models and expertise</a></li>
-<li>[Latent Space: [AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/)</li>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i">AI Daily Brief: Apparently Anthropic Just Solved Math</a></li>
+<li>[Latent Space: [AINews] Nano Banana 3: Editability is All You Need](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/)</li>
 </ul>
 </div>
 <h2>Also notable</h2>
 <ul>
-<li><strong>NeurIPS 2026 field report — research swings back to how models are built:</strong> Latent Space's field notes from Sydney say the conversation has swung back toward pretraining and midtraining, diffusion architectures, interpretability, continual learning, looped transformers, and recursive agents. A Best Paper award went to work staging RL one domain at a time; the test-of-time award went to the 2017 elastic weight consolidation paper. The companion Top 100 Papers of 2026 list is drawn from the episode already covered on Dec 6. (<a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/">Latent Space</a>)</li>
-<li><strong>a16z: Disruption Theory is back — and LLMs are the test case:</strong> Alex Danco argues Christensen's *The Innovator's Dilemma* (30 next May) is due a careful re-read, because the open question for LLMs is whether they are "low-end disruptive" or "costly and disruptive" — tailor-made software that skips the expensive judgment-and-taste work of building software looks like the former, while overthought, over-engineered agent stacks look vulnerable to disruption themselves. (<a href="https://www.a16z.news/p/the-innovators-dillma">a16z News</a>)</li>
-<li><strong>Google and Kaggle launch a free AI Evaluation Intensive:</strong> a five-day course running January 25–29, 2027, teaching developers to build rigorous, repeatable evals for shipped AI agents — whitepaper, podcast, codelab, case study, and livestream each day. Registration is open now. (<a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/">Google AI Blog</a>)</li>
-<li><strong>Multiply Labs: robotics for personal cell therapy, batch size = 1:</strong> Fred Parietti explains why one batch serves one patient, why his robots have two arms, wheels, and zero legs, and why the last 5–10% of unusual tasks is where learning from demonstration pays off — with a goal of cutting a treatment that costs as much as a house to as much as a car. (<a href="https://latent.space/p/multiply/">Latent Space</a>)</li>
-<li><strong>AWS: AgentCore Gateway unifies agent authentication:</strong> Bedrock AgentCore Gateway puts multi-service auth behind a single MCP endpoint (3LO, 2LO, IAM), so agent code handles no credentials. Also from AWS: SageMaker HyperPod EKS training, deployment, and observability now inside SageMaker Studio; Commonwealth Bank's agentic data lineage cut impact-analysis time by more than 50%. (<a href="https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/">AWS ML Blog</a>)</li>
-<li><strong>WhatsApp launches Scam Alert:</strong> a new feature warning users when a message may be a scam, plus a strengthened SEBI collaboration on investment-scam awareness in India. Meta also added new sextortion alerts and educational resources for teens and parents. (<a href="https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/">Meta Newsroom</a>)</li>
-<li><strong>Nvidia misses an SEC filing deadline:</strong> flagged in the AI Daily Brief's headlines — the Q3 10-Q remains unfiled after the Dec 4 NT 10-Q notice (extension to Dec 9), with material weaknesses in internal controls already disclosed.</li>
+<li><strong>Latent Space: The state of agentic commerce — Jan Čurn, CEO of Apify:</strong> What happens when the first thing your agent buys is an API call? A conversation about pricing, budgets and trust when agents start spending money on their own. (<a href="https://latent.space/p/apify/">Latent Space</a>)</li>
+<li><strong>Latent Space: How web time travel helps post-train models in forecasting:</strong> A new wave of AI search tools lets labs go back in internet time and train agents to forecast — reconstructing what the web looked like at a given moment. (<a href="https://latent.space/p/time-travel/">Latent Space</a>)</li>
+<li><strong>AWS: Odyssey's world models run real-time on EC2 P6-B200:</strong> Working with AWS Forward Deployed Engineering, Odyssey moved real-time world-model inference from H100 to B200, improving the Blackwell speedup over Hopper from 1.6x to 2.1x. (<a href="https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/">AWS ML Blog</a>)</li>
+<li><strong>AWS: Transcribe gets a synchronous API:</strong> Send a complete audio file in one request and get the full transcript back in seconds — no job to start, no status to poll, no streaming connection. (<a href="https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/">AWS ML Blog</a>)</li>
+<li><strong>AWS: Strands Box brings policy-governed isolation to Bedrock AgentCore:</strong> Run an agent in the same sandbox locally and in production, with the agent never holding tool credentials. (<a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/">AWS ML Blog</a>)</li>
+<li><strong>AWS: CentralSquare's AI-driven development lifecycle:</strong> Five hands-on workshops using Kiro and Claude Code on Bedrock — what worked, and where the approach did not fit. (<a href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/">AWS ML Blog</a>)</li>
+<li><strong>Meta: Helping older adults stay safe from scams:</strong> A partnership with the American Society on Aging to help older adults and their families recognize common scams. (<a href="https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/">Meta Newsroom</a>)</li>
+<li><strong>a16z leads Formal's Series A:</strong> Formal builds AI agents for insurance workflows. a16z also relaunched its Growth Engineer Fellowship (8-week cohort) and published "The Venture Barbell is a Founder Preference." (<a href="https://www.a16z.news/p/investing-in-formal">a16z News</a>)</li>
+<li><strong>Google Analytics: Ask Advisor reviews your 2026:</strong> Conversational Gemini insights to diagnose what worked in 2026 before planning 2027. (<a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">Google AI Blog</a>)</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li><strong>🎧 AI Daily Brief — "AI Reignites the Fight Over Who Controls Encryption":</strong> NLW's take on the labs-vs-NSA cryptanalysis standoff, plus headlines on Gemini 4 Neon adoption, OpenAI's revenue shift, and Nvidia's filing deadline. The encryption story is the day's biggest thread, covered here and in Latent Space. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg">episode</a>)</li>
-<li><strong>📖 Latent Space — "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report":</strong> Sydney field notes on where research is heading, plus the full AI-news digest — cryptanalysis, Neon caching economics, the math-proof claims, and the federal GPT-6.2 delay. (<a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/">article</a>)</li>
-<li><strong>📖 a16z News — "The Innovator's DiLLMa":</strong> A careful re-read of Disruption Theory applied to LLMs — worth it for the framing question alone: are LLMs low-end disruption, or costly disruption? (<a href="https://www.a16z.news/p/the-innovators-dillma">article</a>)</li>
+<li><strong>🎧 AI Daily Brief — "Apparently Anthropic Just Solved Math":</strong> NLW on Alpöge's abc-conjecture claim and what it would mean if the proofs hold up, plus headlines on the SpaceX–Tesla merger call-off and the White House AI policy search. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i">episode</a>)</li>
+<li><strong>📖 Latent Space — "[AINews] Nano Banana 3: Editability is All You Need":</strong> The full digest — Nano Banana 3 hands-on tests, Meta's cheaper Muse model, World Labs' 72-page report, looped transformers, and a roundup of benchmarks and GPU pricing. (<a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/">article</a>)</li>
+<li><strong>📖 Latent Space — "The State of Agentic Commerce":</strong> Jan Čurn on what breaks when agents start buying things — budgets, pricing models and trust, from the company that sells scrapers by the result. (<a href="https://latent.space/p/apify/">article</a>)</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-07.html">2026-12-07</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
 <li><a href="2026-12-06.html">2026-12-06</a></li>
 <li><a href="2026-12-05.html">2026-12-05</a></li>
 <li><a href="2026-12-04.html">2026-12-04</a></li>
@@ -101,8 +103,7 @@
 <li><a href="2026-11-12.html">2026-11-12</a></li>
 <li><a href="2026-11-11.html">2026-11-11</a></li>
 <li><a href="2026-11-10.html">2026-11-10</a></li>
-<li><a href="2026-11-09.html">2026-11-09</a></li>
-<li><a href="2026-11-08.html">2026-11-08</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-11-09.html">2026-11-09</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
