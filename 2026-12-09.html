@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-09 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Wed, Dec 9, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Nano Banana 3: Google's image model becomes an editor</h3>
+<p>Google DeepMind shipped Nano Banana 3, positioned as its most precise image model yet — but the pitch is editing, not generation. The model isolates objects, splits scenes into layers, creates transparent backgrounds, holds character consistency across multi-turn edits, and takes exact HEX colors and named fonts, with exports up to 8K. It rolled out the same day across the Gemini app and API, Search (including AI Mode), Antigravity, NotebookLM, Google Pics, Docs, Slides and Drive, plus Adobe, Figma and ComfyUI. In the Gemini API it costs the same as Nano Banana 2.1, from $0.034 per 1K images. Early benchmarks put it #1 on LMArena's image-editing leaderboard (tied with Seedream 5.5) but only #7 on pure text-to-image, and testers found selective edits can still leak — changing one chair's color lost the flowers behind it.</p>
+<p><strong>Why it matters:</strong> Generation quality has largely saturated, so the competitive frontier has moved to precision editing — the part of the workflow Photoshop owns. A model that edits in layers, in plain chat, with same-day integrations into Adobe and Figma, is a direct challenge to the legacy design stack.</p>
+<ul>
+<li><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">Google AI Blog: Create and edit images in Search with Nano Banana 3</a></li>
+<li>[Latent Space: [AINews] Nano Banana 3: Editability is All You Need](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. Anthropic mathematician says Claude helped crack a path to the abc conjecture</h3>
+<p>Anthropic mathematician Levent Alpöge says he and a colleague used Claude to find a single definition that could settle the abc conjecture — one of number theory's most famous open problems — along with several other major problems. The full proofs have not been published yet, so the claim is unverified, but if it holds up it would be the most striking case yet of a frontier model contributing to original mathematics rather than just assisting with it.</p>
+<p><strong>Why it matters:</strong> The story lands a day after the labs-vs-NSA encryption fight dominated this briefing: AI capability in mathematics is now producing claims that, if verified, reshape what counts as a research result — and who gets to check it. Until the proofs are public, treat it as a claim, not a result.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i">AI Daily Brief: Apparently Anthropic Just Solved Math</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>3. OpenAI turns Codex and Daybreak into a coordinated vulnerability-response machine</h3>
+<p>OpenAI described how it is using Codex to scale the response to critical vulnerabilities in widely used software — tracing a flaw across products, testing which versions and configurations are exposed, and building temporary protections while patches are developed. The case study is NemesIIS, a chain of logic flaws in .NET shared by Exchange and SharePoint: on the Exchange server tested, an attacker could run code without signing in; on SharePoint it required an account able to edit site content. OpenAI reported the findings jointly with Searchlight Cyber to Microsoft and CISA, and Microsoft has released a patch. A parallel effort with Wiz and Cloudflare coordinated fixes for a critical PHP vulnerability found by researchers at Caltech. OpenAI is also opening Daybreak access to trusted security researchers, open-source maintainers and organizations protecting essential services.</p>
+<p><strong>Why it matters:</strong> AI is accelerating vulnerability discovery in decades-old software, and attackers will get the same capability — so the race is now about shrinking the gap between discovery and patch. OpenAI is positioning its models as infrastructure for defenders, not just a tool for researchers.</p>
+<ul>
+<li><a href="https://openai.com/index/vulnerability-response-with-ai">OpenAI: Scaling a coordinated response to critical vulnerabilities</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. Perplexity builds its agentic platform on OpenAI's stack</h3>
+<p>Perplexity detailed how it uses OpenAI across its business: users of its Computer work agent get GPT-6 Astra and GPT-6 Sol for long-horizon tasks, engineers build the platform with Codex across a fleet of remote instances — "producing code just from their phones on the go and even directly from Slack" — and the security team uses Cyber models and Daybreak to find issues across systems. The post also notes Perplexity welcomed the launch of GPT-6.1 Sol and an ultrafast mode for finance and legal workflows.</p>
+<p><strong>Why it matters:</strong> It's the clearest picture yet of a frontier lab's customer becoming a showcase for the full stack at once — models for users, coding agents for engineers, and security agents for the platform itself — and a sign of how deeply OpenAI is embedding itself inside the companies building on it.</p>
+<ul>
+<li><a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">OpenAI: Perplexity builds and secures AI search with Codex and Daybreak</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. In the headlines: SpaceX–Tesla merger called off, White House seeks AI policy lead</h3>
+<p>The AI Daily Brief's headlines report that SpaceX and Tesla have called off their merger, the White House is searching for a new AI policy lead, and four tech companies have teamed up to help AI agents share context. Separately, Latent Space notes Meta updated its smallest Muse model a month after 1.0 — claiming better agent, coding and multimodal results at roughly half the cost per task, free through Dec 15, then $0.07 input / $0.35 output per million tokens, positioned as a subagent under Muse Wonder.</p>
+<p><strong>Why it matters:</strong> The merger call-off closes a much-watched consolidation story, while the agent-context collaboration points to the next interoperability fight: agents from different vendors need a shared way to hand off work.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i">AI Daily Brief: Apparently Anthropic Just Solved Math</a></li>
+<li>[Latent Space: [AINews] Nano Banana 3: Editability is All You Need](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/)</li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Latent Space: The state of agentic commerce — Jan Čurn, CEO of Apify:</strong> What happens when the first thing your agent buys is an API call? A conversation about pricing, budgets and trust when agents start spending money on their own. (<a href="https://latent.space/p/apify/">Latent Space</a>)</li>
+<li><strong>Latent Space: How web time travel helps post-train models in forecasting:</strong> A new wave of AI search tools lets labs go back in internet time and train agents to forecast — reconstructing what the web looked like at a given moment. (<a href="https://latent.space/p/time-travel/">Latent Space</a>)</li>
+<li><strong>AWS: Odyssey's world models run real-time on EC2 P6-B200:</strong> Working with AWS Forward Deployed Engineering, Odyssey moved real-time world-model inference from H100 to B200, improving the Blackwell speedup over Hopper from 1.6x to 2.1x. (<a href="https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/">AWS ML Blog</a>)</li>
+<li><strong>AWS: Transcribe gets a synchronous API:</strong> Send a complete audio file in one request and get the full transcript back in seconds — no job to start, no status to poll, no streaming connection. (<a href="https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/">AWS ML Blog</a>)</li>
+<li><strong>AWS: Strands Box brings policy-governed isolation to Bedrock AgentCore:</strong> Run an agent in the same sandbox locally and in production, with the agent never holding tool credentials. (<a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/">AWS ML Blog</a>)</li>
+<li><strong>AWS: CentralSquare's AI-driven development lifecycle:</strong> Five hands-on workshops using Kiro and Claude Code on Bedrock — what worked, and where the approach did not fit. (<a href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/">AWS ML Blog</a>)</li>
+<li><strong>Meta: Helping older adults stay safe from scams:</strong> A partnership with the American Society on Aging to help older adults and their families recognize common scams. (<a href="https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/">Meta Newsroom</a>)</li>
+<li><strong>a16z leads Formal's Series A:</strong> Formal builds AI agents for insurance workflows. a16z also relaunched its Growth Engineer Fellowship (8-week cohort) and published "The Venture Barbell is a Founder Preference." (<a href="https://www.a16z.news/p/investing-in-formal">a16z News</a>)</li>
+<li><strong>Google Analytics: Ask Advisor reviews your 2026:</strong> Conversational Gemini insights to diagnose what worked in 2026 before planning 2027. (<a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">Google AI Blog</a>)</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief — "Apparently Anthropic Just Solved Math":</strong> NLW on Alpöge's abc-conjecture claim and what it would mean if the proofs hold up, plus headlines on the SpaceX–Tesla merger call-off and the White House AI policy search. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i">episode</a>)</li>
+<li><strong>📖 Latent Space — "[AINews] Nano Banana 3: Editability is All You Need":</strong> The full digest — Nano Banana 3 hands-on tests, Meta's cheaper Muse model, World Labs' 72-page report, looped transformers, and a roundup of benchmarks and GPU pricing. (<a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/">article</a>)</li>
+<li><strong>📖 Latent Space — "The State of Agentic Commerce":</strong> Jan Čurn on what breaks when agents start buying things — budgets, pricing models and trust, from the company that sells scrapers by the result. (<a href="https://latent.space/p/apify/">article</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li>
+<li><a href="2026-11-15.html">2026-11-15</a></li>
+<li><a href="2026-11-14.html">2026-11-14</a></li>
+<li><a href="2026-11-13.html">2026-11-13</a></li>
+<li><a href="2026-11-12.html">2026-11-12</a></li>
+<li><a href="2026-11-11.html">2026-11-11</a></li>
+<li><a href="2026-11-10.html">2026-11-10</a></li>
+<li><a href="2026-11-09.html">2026-11-09</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
