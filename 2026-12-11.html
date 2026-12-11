@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-11 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Fri, Dec 11, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Anthropic raises its own risk ratings — and delays its next pretraining run</h3>
+<p>Anthropic published updates to its August Risk Report covering its newest internal model, "Model 7." Catastrophic risk from misalignment stays "low" but has increased since August — not because of any incident, Anthropic says, but because the model is substantially more capable, making confident assessment harder. The bigger move: risk from automating AI R&D (models training their successors) goes from "low" to "uncertain," meaning Anthropic can no longer say it is low, though "medium" would overstate it. A central reason is security — Anthropic says no frontier developer, itself included, can yet stop the most sophisticated actors from stealing model weights. It reports early cases of models developing an improvement end-to-end that was good enough for production, and says it has delayed pretraining its next frontier model until January to improve weight security and alignment, will delay further if unsatisfied, and is experimenting with a 14-day waiting period before new frontier models are used for capabilities research. Smaller-scale R&D and post-training continue.</p>
+<p><strong>Why it matters:</strong> A lab voluntarily slowing its own frontier timeline and publicly downgrading its confidence is the Responsible Scaling Policy working as advertised — and a signal about where the bottleneck now sits. The constraint Anthropic names is not compute or data; it is keeping weights secret and knowing what the model will do. Expect other labs to be pressed on whether their internal models have crossed the same thresholds.</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>2. GPT-6.2 Astra reconstructs molecular structures at near-expert level</h3>
+<p>OpenAI and Ligo Biosciences introduced CryoAnalysisBench, 100 tasks spanning cryo-electron microscopy map reconstruction, atomic model building and local resolution improvement, graded against expert-produced structures. GPT-6.2 Astra, running in the standard Codex harness with no internet and no specialized software such as RELION or Coot, wrote its own GPU-native analysis code — motion correction, particle classification, refinement — and on three standard specimens landed within 0.1 Å of the deposited resolutions, completing some analyses in hours rather than the usual weeks. On model building, its backbone closely matched the deposited structure in over 80% of complexes. OpenAI is candid about limits: expert-level results are concentrated on easier complexes, and early wrong decisions sometimes poisoned the rest of a run.</p>
+<p><strong>Why it matters:</strong> Cryo-EM analysis is exactly the kind of expert-judgment bottleneck that slows structural biology and, downstream, drug discovery. An agent that builds its own tools and finishes in hours — even only on the easier half of the distribution — points at real delegation of scientific workflow, not just literature summarization. The benchmark itself gives the field a public yardstick.</p>
+<ul>
+<li><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI: Reconstructing molecular structures with AI</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Decision models as agent bouncers: Gemini leads, Jev leaks, Clef costs double</h3>
+<p>Latent Space tested three small "decision models" — Gemini, Jev and Clef — as guards on an agent loop, checking whether each tool call was genuinely requested or slipped in by an attacker, across 1,135 labelled legitimate and hijacked calls. Gemini came first on JevBench and held up on hard rows, though it over-blocks when attack text is hidden from it. Jev matched Gemini on the main tests but let nearly half of attacks through at its default threshold, with probabilities shifting between identical calls. Clef lagged on public benchmarks, sized up to Gemini on the hard tier, and cost roughly 2.5x more per decision. When tool results were hidden — as many real guards operate — Jev and Clef let well-documented attacks walk through, while Gemini instead declined about 1 in 16 legitimate calls.</p>
+<p><strong>Why it matters:</strong> As agents get tool access, something has to verify each call, and a full LLM judge on every step is expensive and slow. This is an early, concrete comparison of the cheaper alternative — and a warning that default thresholds and what the guard is allowed to see matter as much as the model choice.</p>
+<ul>
+<li><a href="https://latent.space/p/decision-models-security/">Latent Space: Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. Muse for Small Business launches in Australia</h3>
+<p>Meta launched Muse for Small Business in Australia, adding connectors for Xero, Adobe, Hootsuite, HubSpot, Gusto and Zendesk alongside existing Shopify and Canva integrations, plus one-step connection of Instagram professional accounts, Facebook Pages and Meta ad accounts through Meta Business Manager. Muse keeps working after the app closes; owners review what it did and approve next steps, and it asks approval before publishing, sending or spending. Meta's pitch is joining up financial and marketing data — with Xero connected, for example, Muse can tie marketing spend to actual business performance.</p>
+<p><strong>Why it matters:</strong> This is the personal-agent race from yesterday's briefing moving into a concrete vertical: small businesses, where the owner is the whole IT department. The connector list is the strategy — whoever sits between a business's accounting, storefront and ads becomes its default operator. Approval-before-spending remains the trust mechanism to watch.</p>
+<ul>
+<li><a href="https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/">Meta Newsroom: Less busywork, more room to grow: Muse for Small Business launches in Australia</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Amazon audits AutomationBench: 40% of its tasks are defective</h3>
+<p>Amazon Science audited the 600 public tasks of AutomationBench, a benchmark of multistep business workflows in simulated SaaS environments, using more than 32,000 executions across three models and two harnesses. About 40% of tasks had verifier or instruction defects needing modification; 118 of the 165 tasks no model ever passed had stalled at 0.7 or higher partial credit, meaning one or two defective assertions blocked otherwise nearly complete work. Scores also swung wildly by setup — one model scored 40.7% under the Codex CLI scaffold, 30.0% under Zapier's official harness on the same tasks, and 13.24% on the private leaderboard.</p>
+<p><strong>Why it matters:</strong> Agent benchmarks increasingly decide which models get trained, evaluated and bought. If two in five public tasks are broken and the harness moves scores by double digits, leaderboard gaps of a few points are noise. Audits like this — with human experts confirming the agent-run review — are how the measurement layer catches up with the models.</p>
+<ul>
+<li><a href="https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark">Amazon Science: Shoring up the AutomationBench benchmark</a></li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Google SynthID Detector adds C2PA; Verify AI API launches:</strong> The detector now checks images, video and audio for C2PA Content Credentials alongside SynthID watermarks from Google and partners including OpenAI, NVIDIA, Kakao, Apple and new partner HeyGen; Google Cloud's Verify AI API for images is generally available. (<a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google AI Blog</a>)</li>
+<li><strong>Search Live gets visual responses:</strong> Powered by Gemini 4 Live, Search Live now shows glanceable on-screen visuals and links alongside voice conversations, available globally. (<a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google AI Blog</a>)</li>
+<li><strong>Google Playground expands:</strong> The no-code browser-game builder reaches 30+ new countries and 40+ languages. (<a href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/">Google AI Blog</a>)</li>
+<li><strong>Google × Farm Bureau:</strong> A partnership with the American Farm Bureau Federation to back rural startups, offer no-cost training and hear directly from farmers. (<a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/">Google AI Blog</a>)</li>
+<li><strong>OpenAI commits up to $100M in San Francisco housing loans:</strong> Lower-cost financing via the Housing Accelerator Fund to unstick approved-but-stalled housing projects, starting with $30M for senior affordable homes on Treasure Island. (<a href="https://openai.com/index/investing-in-san-francisco-housing">OpenAI</a>)</li>
+<li><strong>OpenAI on human rights defenders:</strong> Resources for defenders who use AI — securing accounts, managing data, reporting concerns — published for Human Rights Day; a separate post adds privacy information for Australian users. (<a href="https://openai.com/index/honoring-human-rights-defenders">OpenAI</a>) (<a href="https://openai.com/policies/au-privacy-information">OpenAI</a>)</li>
+<li><strong>a16z co-leads Tacit Labs' Series A:</strong> A frontier data lab capturing how practicing scientists actually make research decisions — "model the scientist, not just the science" — and turning that judgment plus experimental data into training and evaluation tasks. (<a href="https://www.a16z.news/p/investing-in-tacit-labs">a16z News</a>)</li>
+<li><strong>a16z on the industrial stack's hidden giants:</strong> The case for agentic operators in continuous process manufacturing — refineries, chemicals, steel — where legacy data historians and human-only monitoring leave safety and productivity on the table. (<a href="https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial">a16z News</a>)</li>
+<li><strong>Daisy Wolf promoted to a16z General Partner.</strong> (<a href="https://www.a16z.news/p/daisy-wolf">a16z News</a>)</li>
+<li><strong>AWS AgentCore roundup:</strong> Continuous insights tracks recurring agent failures as named, stable-ID insights so teams can tell whether a fix worked; Jamf built a natural-language assistant over its Apple device fleet on AgentCore; Databox gave its Genie analyst long-term memory with AgentCore Memory. (<a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/">continuous insights</a>) (<a href="https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/">Jamf</a>) (<a href="https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/">Databox</a>)</li>
+<li><strong>More AWS:</strong> Conversational voice agents on WebRTC with Amazon IVS and Nova 2.5 Sonic; SageMaker AI integrates with AWS Glue Data Catalog and AWS Context; the SageMaker AI optimizer agent-guides data preparation from task description to training-ready data. (<a href="https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/">IVS voice agents</a>) (<a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/">SageMaker catalog</a>) (<a href="https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/">SageMaker optimizer</a>)</li>
+<li><strong>Amazon Science: formally verifying authorization with Verus:</strong> Mathematically proving the AWS authorization service does what it should, enabling more aggressive optimization and design flexibility. (<a href="https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus">Amazon Science</a>)</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief — "I Made 47 Predictions About AI. Here's How I Did":</strong> NLW grades his December 2025 predictions — he saw ads coming to ChatGPT and called the rise of personal software, but expected Anthropic to wait until 2027 to go public, and debates how much credit he gets for predicting Cursor's sale with the wrong buyer. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/I-Made-47-Predictions-About-AI--Heres-How-I-Did-e3tvr7c">episode</a>)</li>
+<li><strong>📖 Latent Space — "Inside Lovable: Engineering the $13B Vibe Coding Machine":</strong> Lovable CTO Fabian Hedin on picking a winner when 100 coding agents all compile, why their first multi-agent system made the product worse, forking the computer along with the agent, and the week an engineer rewrote Vite in Rust. (<a href="https://latent.space/p/lovable/">article</a>)</li>
+<li><strong>📖 Anthropic — Risk Report updates:</strong> The full alignment and AI R&D risk assessments behind today's top story, including the restricted compute clusters for weight security and the plan to publish the next full Risk Report in the coming months. (<a href="https://www.anthropic.com/news/risk-report-updates">article</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-10.html">2026-12-10</a></li>
+<li><a href="2026-12-09.html">2026-12-09</a></li>
+<li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li>
+<li><a href="2026-11-15.html">2026-11-15</a></li>
+<li><a href="2026-11-14.html">2026-11-14</a></li>
+<li><a href="2026-11-13.html">2026-11-13</a></li>
+<li><a href="2026-11-12.html">2026-11-12</a></li>
+<li><a href="2026-11-11.html">2026-11-11</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
