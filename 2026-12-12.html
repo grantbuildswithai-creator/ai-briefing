@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-12 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Sat, Dec 12, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. GPT-6.3 Astra: OpenAI's correction model is cheaper per task, native audio/video, and can work for a day</h3>
+<p>OpenAI released GPT-6.3 Astra on Dec 11 — its 11th anniversary, weeks after a poorly received GPT-6.2 — rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise, and in the API at unchanged per-token pricing, served 25% faster, with 3x the usage limits of 6.2 on consumer and business plans. Three changes stand out. First, efficiency: on Terminal-Bench 4.1 it scores 67.3%, ahead of Claude Fable 5.2 (65.8%) and Gemini 4 Neon (61.2%), at roughly a tenth of Fable's cost per task; Artificial Analysis puts it #2 on its Intelligence Index, behind Fable and ahead of Neon, using far fewer output tokens. Second, native perception: Astra processes sound and motion directly as tokens rather than via transcripts and extracted frames, encodes consecutive video frames jointly to save tokens, and can revisit a few seconds of an hour-long video at higher frame rate. Third, persistent mode in Codex and the Responses API lets it work a single request for hours, sometimes more than a day — on OpenAI's hardest internal evals that lifted unsolved math research problems from 67.3% to 78.5% and its KernelGen hardware-kernel benchmark from 60.8% to 76.5%. Early reviewers are unusually warm, especially on frontend design, 3D and games; caveats include a higher hallucination rate on AA-Omniscience and a tendency, noted by OpenAI itself, to push past warnings more often than 6.2.</p>
+<p><strong>Why it matters:</strong> The frontier is now three genuinely competitive models — Neon, Fable 5.2 and Astra — and the axis of competition is shifting from raw score to cost per completed task and how long a model can be left alone with verifiable work. Persistent mode is the product form of that shift: the unit of delegation becomes a day, not a prompt. Sam Altman's line — "please forgive us for the last model" — also marks how fast user sentiment now punishes a weak release.</p>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI: Introducing GPT-6.3 Astra</a></li>
+<li>[Latent Space: [AINews] GPT-6.3 Astra](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. Congress moves on open weights: the TRACE Act would ID uploaders and track downloaders</h3>
+<p>Latent Space's Dec 10 roundup leads with the TRACE Act, a bipartisan House bill (Reps. Gottheimer and Moolenaar) that would require platforms such as Hugging Face and GitHub to verify the identity of anyone uploading or downloading powerful models from foreign adversaries — Chinese models are the main target — plus any model above a size or capability bar set by Commerce. The details matter: uploading a covered model would require government ID, while downloading would require name, country, affiliation, verified email and phone, and payment information where applicable; pulling weights from the command line counts. Fines reach $50,000 for platforms and $10,000 for users. A second, stricter House proposal would bar US weight releases once CAISI issues a findings letter, treat quantization, distillation, fine-tuning and merging as frontier-model creation above a spending threshold, and impose strict liability. Neither is law. The open-source community is pushing back — Hugging Face's Clement Delangue urged people to speak up, John Carmack argued open models are not "backyard black hole generators," and Nathan Lambert circulated a constituent explainer.</p>
+<p><strong>Why it matters:</strong> Open weights have been the one part of the stack anyone could download anonymously and run anywhere. Identity-gating downloads — not just uploads — would change who can build on frontier-class models in the US, and push activity to mirrors and jurisdictions beyond reach. It also lands days after Microsoft floated user KYC for open weights, suggesting the idea now has institutional momentum, not just congressional sponsors.</p>
+<ul>
+<li>[Latent Space: [AINews] TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-style-02ee96225573512b/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>3. An AI pause stops being hypothetical</h3>
+<p>The AI Daily Brief's Dec 11 episode argues the pause debate has moved from slogans to specifics: how a pause might actually work, drawing on proposals from Anthropic and OpenAI, shifting attitudes among Silicon Valley accelerationists, and a rethink of the conventional wisdom that China would never slow down. It arrives a day after Anthropic publicly raised its own risk ratings and delayed pretraining its next frontier model until January over weight security and alignment — a voluntary, unilateral slowdown of exactly the kind pause proposals imagine, if only for weeks.</p>
+<p><strong>Why it matters:</strong> For three years "pause" was a position, not a plan. When the labs themselves start publishing the mechanics — waiting periods before internal use, security gates before pretraining — the question shifts from whether slowing is conceivable to who verifies it and what triggers it. That is a policy conversation now, not a thought experiment.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98">AI Daily Brief: An AI Pause Is Becoming a Real Possibility</a></li>
+<li><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. Mozilla: GPT-6 Cyber found 146 Firefox bugs in three weeks</h3>
+<p>Mozilla built an agentic workflow around GPT-6 Cyber — a thin Python wrapper over the Codex SDK, each target in its own VM with Firefox source and Mozilla's fuzzing tools — and found 146 bugs in about three weeks on current Firefox code, 17 of them high-severity, in one of the most hardened codebases in software. Findings must pass a deterministic gate (a test case that crashes Firefox), then a second agent checks validity and severity, which Mozilla says keeps false positives extremely low; human engineers still write or approve every patch. Variant scanning — searching for patterns from known bugs — accounted for most bugs found in September; one run over 198 targets derived from 2023 high-severity fixes turned up 14 new bugs. Mozilla says it is now finding and fixing roughly eight times as many bugs as in 2025, and that pre-Pwn2Own fixes from this pipeline blunted registered attacks at the event.</p>
+<p><strong>Why it matters:</strong> This is the defensive side of the cyber-capability story, with receipts: reproducible crashes, severity ratings and shipped patches, not benchmark scores. If a decades-hardened browser yields 146 bugs in three weeks, less-scrutinized codebases are carrying far more. The bottleneck moves to patch review capacity — which is why the human-in-the-loop design here is the part to copy.</p>
+<ul>
+<li><a href="https://openai.com/business/customer-stories/mozilla-firefox-security">OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Agents pay in cache: 93% of agentic input tokens are cache reads</h3>
+<p>a16z's Charts of the Week, drawing on OpenRouter data, quantifies the agent economy's plumbing. Agents passed humans in token consumption in February and lifted off in late July; they now consume roughly 10x the tokens humans do and account for just under 80% of all tokens, but only about half of spend and 21% of generations. The reason is caching: an estimated 93% of agentic input tokens are read from cache, versus about 28% for humans, and roughly 32 points of agents' near-90% year-to-date drop in per-token pricing is attributable to cached tokens. The same issue cites JPMorganChase research on small businesses: AI adopters saw excess revenue growth of about 7% by month 18 (roughly $47K of added revenue in year one on average), with the 2025 cohort accelerating far faster than earlier ones. On junior hiring, a16z argues the evidence points less to AI replacing entry-level work than to AI-written application slop — over 40% of new LinkedIn text is now classified AI-written — pushing firms toward in-network hiring.</p>
+<p><strong>Why it matters:</strong> Agent economics only close because cached context is nearly free; whoever controls cache pricing and hit rates controls the cost curve of the whole agent layer. It also reframes falling token prices: less a sign of weak demand than Jevons paradox — cheaper tokens brought a far more token-hungry workload into scope.</p>
+<ul>
+<li><a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache">a16z News: Charts of the Week: Agents Pay In Cache</a></li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Claude Managed Agents for Amazon Bedrock (preview):</strong> Anthropic's managed agent loop now runs as an AWS service — model calls under an IAM role in your account, tools in an environment you control, private systems reached through AgentCore Gateway, session state and prompt caching handled by AWS. (<a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/">AWS Machine Learning Blog</a>)</li>
+<li><strong>The Batch #383 — Andrew Ng on learning loss:</strong> Ng argues chatbots are "terrible for learning": in one study, students with GPT-4 access did 48% better on practice problems, then scored 17% below the control group on a closed-book exam, without realizing they had learned less. He is building AI designed to help people learn. (<a href="https://www.deeplearning.ai/the-batch/issue-383">The Batch</a>)</li>
+<li><strong>WikiTrace, memory that double-checks itself:</strong> A KAIST/DeepAuto.ai agent memory backend (Apache 2.0) that, when a recalled insight looks contradictory or thin, traces it back to the decisions behind it before using it — 65% average gain and 5% regression across benchmarks, best of the systems tested. (<a href="https://www.deeplearning.ai/the-batch/issue-383">The Batch</a>)</li>
+<li><strong>Muse Charm on sale in the US:</strong> Meta's pocketable Muse device — OLED touchscreen, cameras, fingerprint unlock, voice control, a year of Verizon 5G — is now selling online and in Meta Lab stores, following last week's preorders. (<a href="https://www.deeplearning.ai/the-batch/issue-383">The Batch</a>)</li>
+<li><strong>Gemini Transcribe 1 and Transcribe Live 1:</strong> Google's speech-to-text pair handles up to 8 hours of audio, 93 languages and 8 speakers with word-level timestamps; the live model runs at 0.33s latency. (<a href="https://latent.space/p/ainews-template-substack-style-02ee96225573512b/">Latent Space</a>)</li>
+<li><strong>Quiet elsewhere:</strong> No new posts today from Anthropic, Google, Meta, Microsoft, Amazon Science, One Useful Thing or the a16z site, YouTube and podcast feeds; xAI release notes unchanged.</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief — "An AI Pause Is Becoming a Real Possibility":</strong> NLW on how a pause might actually be structured, what Anthropic and OpenAI have proposed, and why assumptions about China's willingness to slow down may be due for a rethink. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98">episode</a>)</li>
+<li><strong>📖 Latent Space — "[AINews] GPT-6.3 Astra":</strong> The full launch-day record — vendor claims, independent measurements, reviewer reactions from "should have called this GPT 7" to the caveats, and what persistent mode did with a full day on games, kernels and design. (<a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/">article</a>)</li>
+<li><strong>📖 The Batch #383:</strong> Ng's learning-loss letter, plus Amazon's open-weight Ergo, the cryptography warning, Meta's Muse Charm and the WikiTrace memory research. (<a href="https://www.deeplearning.ai/the-batch/issue-383">issue</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-11.html">2026-12-11</a></li>
+<li><a href="2026-12-10.html">2026-12-10</a></li>
+<li><a href="2026-12-09.html">2026-12-09</a></li>
+<li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li>
+<li><a href="2026-11-15.html">2026-11-15</a></li>
+<li><a href="2026-11-14.html">2026-11-14</a></li>
+<li><a href="2026-11-13.html">2026-11-13</a></li>
+<li><a href="2026-11-12.html">2026-11-12</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
