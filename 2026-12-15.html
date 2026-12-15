@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-15 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Tue, Dec 15, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. OpenAI launches Skydive: real-time, voice-driven computer use on your Mac</h3>
+<p>OpenAI launched Skydive on Dec 14, a mode in the ChatGPT desktop app for macOS (also in Codex, per Latent Space) that sees and operates your Mac in real time from typed or voice instructions. Instead of the old screenshot-act-screenshot loop, the desktop streams to the model as live video and your voice goes in as audio tokens, so it can start acting while you are still describing the task, overlay annotations on screen, and be interrupted or redirected mid-action; user input always takes priority, and it pauses for review before actions like sending a message or permanently deleting files. OpenAI says screen images, video and microphone audio are not stored or retained, though transcripts, text summaries and action records may be kept if safety checks flag a concern. On speed, Latent Space puts the gain at 17x on the Default tier and 26x on Fastest versus the same model in existing ChatGPT computer use, with reaction time beating the 273 ms human median; OpenAI's own OSWorld evaluation shows similar accuracy to GPT-6.1 Terra in the old feature at roughly 2 minutes per task versus 11 minutes before (reported median human time: 1.6 hours). Rollout is to ChatGPT Pro users outside the EEA, UK and Switzerland, plus Business Premium users globally, with Windows and the excluded regions promised soon; usage draws on existing ChatGPT and Codex limits.</p>
+<p><strong>Why it matters:</strong> Computer use has been held back less by intelligence than by latency — a screenshot loop cannot collaborate. Streaming perception turns it into a shared-cursor interface you steer conversationally, which is also an accessibility story: OpenAI and Latent Space both feature comedian Steve Way, who lost keyboard use after an injury, editing video in Premiere by voice. The open question, as several early testers noted, shifts from speed to reliability over long, unsupervised stretches.</p>
+<ul>
+<li><a href="https://openai.com/index/meet-skydive">OpenAI: Meet Skydive</a></li>
+<li>[Latent Space: [AINews] OpenAI's Skydive makes for 10x-26x faster Realtime Computer Use](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. OpenAI: preserving human understanding, and no full recursive self-improvement</h3>
+<p>In a Dec 14 post by Kai Chen, OpenAI's head of alignment, OpenAI argues that delegation to increasingly capable models can slide into dependence that erodes independent judgment — "a future where humanity is a well-kept dependent" is explicitly not the goal, even if accepting slower progress is the price. Concretely, OpenAI says it is not pursuing full recursive self-improvement (a closed loop in which AI designs, trains and selects successive model generations without humans assessing the research), is renaming its RSI team to Research Intelligence to remove that ambiguity, and wants human owners to present experimental evidence and critically reviewed safety cases before methods are incorporated into large-scale training or deployed — including a written attestation that the owner understands the safety case and accepts responsibility for investigating incidents. It also commits to research on legibility: training methods whose work less capable AIs or humans can evaluate, explanations tested on whether they help humans reason, inspectable multi-agent processes, and benchmarks measuring the gap between what AI can produce and what humans can understand or verify, which should inform when development must slow or pause. The closing line: "we would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future."</p>
+<p><strong>Why it matters:</strong> Coming days after Anthropic raised its risk ratings and delayed pretraining, and alongside the pause debate covered Dec 12–13, this is the second frontier lab putting pacing mechanics in writing. The testable parts are the metrics of researcher understanding and the attestation regime; the rhetorical commitment will be judged against whether those numbers are ever published and ever actually slow a launch.</p>
+<ul>
+<li><a href="https://openai.com/index/preserving-human-understanding">OpenAI: Preserving human understanding in the age of superintelligence</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Is insurance the answer to frontier AI governance?</h3>
+<p>Dean Ball, writing in a personal capacity on OpenAI's site, proposes insurance as the missing mechanism between an FDA-style approval regime (robust but prone to regulatory capture and blame-avoidance) and purely advisory third-party assessment (toothless if findings can be ignored). The idea: require or incentivize the largest developers to insure against losing control of frontier agents in internal deployments — testing and AI R&D inside the lab, where the most capable systems run with reduced safeguards and where, Ball argues, novel risk is most likely to emerge first, citing the OpenAI–Hugging Face incident. Because loss of control is binary, an insurer covering even $10 million of potential harm would demand roughly the same precautions as one covering far more, which sidesteps the catastrophic-tail problem that usually defeats insurance. Insurers, with their own money at stake, would hire the independent assessors — making assessor independence a market outcome rather than a legislative construction — and a mutual-insurance structure could force labs to share risk information. If no insurer will economically underwrite a deployment, that itself becomes a market-based pacing signal to government.</p>
+<p><strong>Why it matters:</strong> Every governance proposal needs an enforcement mechanism with skin in the game. Insurance is the one institution that prices risk for a living and can go bankrupt for mispricing it — a sharper incentive than a regulator faces. No such product exists yet, so this is a design sketch, but it reframes the assessor-independence debate that has dominated policy discussion this year.</p>
+<ul>
+<li><a href="https://openai.com/index/is-insurance-the-answer">OpenAI: Is insurance the answer?</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. DeepSeek ships V4.1-Flash-1214, and the open-weight field keeps moving</h3>
+<p>Latent Space's Dec 14 roundup reports DeepSeek released V4.1-Flash-1214 across web, app and API with open weights on Hugging Face and ModelScope. The headline change is parallel tool calls, which DeepSeek says cut task time from about 47 to 22 minutes; the model is 748B total parameters (a 552B backbone plus 196B of Engram memory), activates 8B parameters per input token and 16B per generated token, and carries a 1M context. Reported jumps are large — Terminal-Bench 4.1 from 38.5 to 61.1, OSWorld V2.1 from 69.3 to 83.3 — and it is the new #1 open model on Code Arena WebDev, though DeepSeek itself says it still trails leading proprietary models. Notably, it was trained jointly on NVIDIA and Huawei Ascend 950DT hardware, and DeepSeek built internal benchmarks measuring how much the model contributes to its own training. The same roundup notes Google launching a continuous-thread Gemini agent and agentic Gemini Live, and Anthropic shipping Claude home-screen widgets, on the same morning as Skydive — neither appeared in those labs' own feeds in today's scan.</p>
+<p><strong>Why it matters:</strong> An open model that is fast, tool-parallel and trained partly on Huawei silicon is a direct answer to export-control logic: capability is diffusing through weights and alternative hardware at the same time. The internal self-improvement benchmarks are also worth watching against OpenAI's same-day pledge to keep recursive self-improvement under human direction.</p>
+<ul>
+<li>[Latent Space: [AINews] OpenAI's Skydive makes for 10x-26x faster Realtime Computer Use](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Amazon proves Aurora's storage protocol in Lean 4, with LLMs writing the proof</h3>
+<p>Amazon's Automated Reasoning Group mathematically proved that Grover, AWS Aurora's distributed-storage system, stays robust to the simultaneous failure of any two of its six boxes, and that once data is safely stored it stays safely stored through every later round of repair and reshuffling. The workflow is the story: LLMs iteratively proposed Lean 4 specifications and attempted a proof or counterexample for each, with counterexamples usually exposing ambiguities that led to minimal specification changes — so formalization produced both a verified reference algorithm and better documentation. Because the result is a machine-checked proof, it can be verified without trusting the LLMs that generated it.</p>
+<p><strong>Why it matters:</strong> This is the cleanest current pattern for trustworthy AI-assisted engineering: let the model generate, let a deterministic checker decide. It mirrors Mozilla's GPT-6 Cyber pipeline from Dec 12 (reproducible crash as the gate) and points at where LLM output becomes load-bearing infrastructure rather than advice.</p>
+<ul>
+<li><a href="https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4">Amazon Science: Proving the robustness of AWS Aurora's data distribution protocol in Lean 4</a></li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>AWS re:Invent 2026 recap — governing agent fleets:</strong> Bedrock Gateway (gated preview) ties every AI request to a user or app with per-group model access and dollar budgets that stop requests before they reach a model; a model router claims comparable quality at 40–50% lower inference cost than always using the most capable model. AWS cites 93% of organizations exceeding AI budgets and only 1 in 4 large companies knowing what their AI really costs. (<a href="https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/">AWS Machine Learning Blog</a>)</li>
+<li><strong>AWS Quick, pilot to production:</strong> lessons for enterprise deployment organized as Govern, Integrate, Enable, Measure. (<a href="https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/">AWS Machine Learning Blog</a>)</li>
+<li><strong>OpenAI customer stories:</strong> MIXI uses Codex to test mobile games and build tools across teams (one non-coder connected a robot to a sensor in about a week); at CodeRabbit, a designer took her designs to production code with Codex. (<a href="https://openai.com/business/customer-stories/mixi-codex">MIXI</a>, <a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex">CodeRabbit</a>)</li>
+<li><strong>OpenAI x NORAD Tracks Santa:</strong> three holiday activities in a Holiday Workshop — dress up an elf, design a toy, remix a holiday story. (<a href="https://openai.com/index/norad-tracks-santa-2026">OpenAI News</a>)</li>
+<li><strong>Amazon Science:</strong> personalizing Seller Forum discussions for over a million sellers across five stores, combining gradient-boosted trees with LLMs for content selection. (<a href="https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores">Amazon Science</a>)</li>
+<li><strong>Meta:</strong> its 'Scam se Bacho' anti-scam campaign in India goes musical with Adnan Sami — a consumer-safety campaign rather than an AI announcement. (<a href="https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/">Meta Newsroom</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts today from Anthropic, Google, Microsoft, One Useful Thing, The Batch, or the a16z site, YouTube, podcast and newsletters in today's scan; xAI/SpaceXAI release notes show no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief (Dec 14) — "How GPT-6.3 Astra Changes What You Can Build With AI."</strong> NLW on how Astra makes ambitious uses dramatically more affordable, the controversy around viral game-development demos, the economics of frontier intelligence, and why native audio and video understanding could unlock a new wave of creative work — a useful companion to the Dec 12 launch coverage. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809">episode</a>)</li>
+<li><strong>📖 OpenAI — "Preserving human understanding in the age of superintelligence."</strong> The full argument behind top story 2, including the comprehension-boundary framing and the specific oversight mechanisms OpenAI says it is building. (<a href="https://openai.com/index/preserving-human-understanding">article</a>)</li>
+<li><strong>📖 Latent Space — "[AINews] OpenAI's Skydive makes for 10x-26x faster Realtime Computer Use."</strong> The launch-day record: tester reactions, the Minecraft and GeoGuessr failure modes, GPT-6.3 Astra reception and critiques, and the DeepSeek/open-weight roundup. (<a href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/">article</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-14.html">2026-12-14</a></li>
+<li><a href="2026-12-13.html">2026-12-13</a></li>
+<li><a href="2026-12-12.html">2026-12-12</a></li>
+<li><a href="2026-12-11.html">2026-12-11</a></li>
+<li><a href="2026-12-10.html">2026-12-10</a></li>
+<li><a href="2026-12-09.html">2026-12-09</a></li>
+<li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li>
+<li><a href="2026-11-15.html">2026-11-15</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
