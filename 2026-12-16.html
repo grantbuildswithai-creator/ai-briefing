@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-16 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Wed, Dec 16, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Muse launches in India</h3>
+<p>Meta launched Muse, its personal AI agent, in India — available to anyone 18+ on iOS and WhatsApp, with Android coming soon, including sign-up and chat inside WhatsApp without a separate app. Meta positions it as an agent that takes on tasks and longer goals rather than only answering questions: sending email, booking travel, building trackers, itineraries and dashboards, opening a browser and filling out forms, and continuing to work after the app is closed, returning when something changes or approval is needed. It asks before actions like sending an email or making a purchase, cannot see passwords or card details, and shows what it has done. A companion post covers the launch connectors and Indian brand/retail partners (Zomato and Blinkit among those named) intended to make actions like ordering and shopping work out of the box.</p>
+<p><strong>Why it matters:</strong> This is the consumer-agent thesis at population scale: distribution through WhatsApp, local commerce connectors, and memory across surfaces, aimed at users with no technical experience. The design choices Meta is foregrounding — approval gates, visible action history, proactive messages with user-set volume — are the trust mechanics every personal agent will be judged on as these roll out country by country.</p>
+<ul>
+<li><a href="https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/">Meta Newsroom: Muse Is Now Available in India</a></li>
+<li><a href="https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/">Meta Newsroom: Muse is Now in India and Connects People with the Brands they Love and Use Daily</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>2. Anthropic, OpenAI and Meta jointly disclose a deceptive recruitment operation for Russia's war</h3>
+<p>Anthropic published a joint disclosure with OpenAI and Meta about a 2026 operation that deceptively recruited foreign nationals to support Russia's war against Ukraine. Anthropic's automated systems flagged an account in September 2026; investigation found at least 12 accounts run by a team of at least 52 people at a Moscow-registered software company serving as a front. Targets were economically vulnerable job seekers in countries such as Zimbabwe, the Democratic Republic of Congo and Ecuador, offered noncombat roles (drivers, plumbers, technicians) with a promised ~$15,000 one-time payment and ~$2,500 monthly salary — payments the operation apparently never intended to make in full, with recruits meant to be enlisted as frontline soldiers on arrival. Per Meta's contributed section, actors used Facebook, Instagram, Threads and WhatsApp posing as recruiters and visa agencies, mainly targeting Southern Africa, and pushed people to websites and Telegram channels; Claude was used as back office — building recruit-tracking software, drafting recruiter scripts, and planning circuitous travel routes. OpenAI published its own account of the activity it disrupted.</p>
+<p><strong>Why it matters:</strong> Cross-lab joint disclosures are becoming the norm for state-linked abuse, and this one documents the full stack: social platforms for targeting, a frontier model for operations, messaging apps for conversion. It also shows detection working through usage-policy signals plus human threat-intelligence follow-up — and how much of the harm sits off-platform, where no single company sees the whole chain.</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic: Disrupting a deceptive recruitment operation</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>3. OpenAI: AI makes "too hard to exploit" vulnerabilities reliably exploitable</h3>
+<p>OpenAI described "dynamic weird machine programming," in which a reasoning model customizes an exploit payload live against the target's actual runtime state — for example, reacting to disclosed heap contents — instead of shipping one exploit that must work across every version and configuration. In tests against an NGINX HTTP/2 vulnerability (shared by a Japanese security firm that found it with Codex, with a working exploit and proposed fixes), GPT-6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed. OpenAI's framing: impact is roughly reliability of exploitation × number of vulnerable systems × importance of those systems, and the first term now has to be measured by asking a capable model to exploit the bug. It recommends defenders add AI-assisted testing to vulnerability triage and revise CVSS scores where exploitability is higher than assumed.</p>
+<p><strong>Why it matters:</strong> A large share of patch prioritization rests on "present but not practically exploitable." If model-in-the-loop exploitation collapses the weeks-to-months of expert work that made exploits unreliable, that category shrinks fast — for attackers and for defenders with the same tooling. Triage, not just discovery, is where the economics change.</p>
+<ul>
+<li><a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI: Dynamic Weird Machine Programming</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. The enterprise AI gap is widening: frontier firms use 8.1x more than typical ones</h3>
+<p>OpenAI's enterprise data for 2026 shows typical firms more than doubling AI usage over the year, yet the gap to frontier firms (top 10%) widened from 4.9x in May to 8.1x in November, measured in output tokens per active user; frontier firms now generate about 20x the September 2025 typical-firm baseline versus 2.5x for typical firms today. Agents went mainstream: by end-November, agentic products (ChatGPT Work, Codex, Dots) accounted for 76% of enterprise output tokens, up from 38% six months earlier and 3% a year earlier, and generated more than half of output tokens in every industry studied (62% in finance and insurance to 82% in manufacturing). Regular agent use to navigate websites and operate software was 7x as common at frontier firms. Examples include Asana using up to four parallel Codex agents to finish a testing-system migration in about two weeks that it had expected to take roughly five years, and BNY cutting legal review time 75% across 3,000+ vendor agreements a year. Google's ATLAS 2.0, analyzing 60 million de-identified interactions across 151 countries, adds the consumer side: nearly 100 countries past 16% adult conversational-AI adoption, young adults adopting at twice the rate of 45–64-year-olds, workers in occupations representing 90% of global employment using AI, and nine in ten conversations about everyday life rather than work — with internet access, not demand, the biggest adoption barrier.</p>
+<p><strong>Why it matters:</strong> Both datasets point the same way: adoption is broad, but depth is concentrating. The differentiator is shifting from having AI tools to redesigning work around agents — and, globally, from demand to connectivity. The 8.1x gap is the number to watch; if it keeps widening while typical usage doubles, "AI adoption" statistics will increasingly hide two different economies.</p>
+<ul>
+<li><a href="https://openai.com/index/enterprise-ai-in-2027">OpenAI: AI use is accelerating. So is the gap between companies.</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/">Google: 3 things we learned from 60 million AI interactions</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Manifest raises a $60M seed to standardize agent evals with Harbor</h3>
+<p>a16z announced it is co-leading the seed round for Manifest, the company behind Harbor, the agent-evaluation framework built by the Terminal-Bench team; Latent Space's interview with cofounder Alex Shaw puts the round at $60M, alongside the public launch of Harbor Hub for managing environments, rollouts and results. The pitch: evaluation had no shared representation — every lab and team rebuilt the same tasks for every harness (an M×N problem) — and Harbor turned Terminal-Bench's internal infrastructure into a reusable standard. Scale claims are large: more than 600 trillion tokens and $400M in token spend per week processed through Harbor at launch, up from 500 trillion at recording. Cofounders are Shaw, Ryan Marten and Andy Konwinski.</p>
+<p><strong>Why it matters:</strong> Evals are becoming production infrastructure, not research hygiene — they gate model releases, harness changes and RL rewards. A shared format plus hosted execution is the kind of standard that, if it sticks, quietly shapes what the whole field optimizes for. The token volumes also underline how much of current AI spend is now spent checking AI work.</p>
+<ul>
+<li><a href="https://www.a16z.news/p/investing-in-manifest">a16z News: Investing in Manifest</a></li>
+<li><a href="https://latent.space/p/harbor/">Latent Space: How Harbor Became the Standard for AI Agent Evals</a></li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Google Flow agent (preview):</strong> a redesigned agent plans, generates, scores and edits multi-shot videos up to 60 seconds in one chat thread — shot lists, voiceovers, Lyria music synced to cuts, targeted fixes without restarting, resizing to 16:9/9:16/1:1 — in early access for Google AI Ultra subscribers on desktop web, wider rollout planned early 2027. (<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/">Google AI Blog</a>)</li>
+<li><strong>Gemini 4 for science:</strong> Google shares case studies of Gemini models in Antigravity across quantum physics (including work on passive quantum memory), protein structure and wet-lab enzyme design, and open-source simulators, with 10,000+ researchers in a free access pilot; companion data from Google/DeepMind/MIT FutureTech (1M+ science interactions, 185,000 agentic workflows, 1,600+ scientists surveyed) finds AI touching ~94% of scientific subfields and ~54% of scientific tasks, users saving an average 8 hours a week, and two-thirds pursuing previously impractical questions. (<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">Gemini 4 accelerating science</a>, <a href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/">how scientists really use AI</a>)</li>
+<li><strong>Latent Space [AINews] roundup:</strong> GPT-6.3 Astra reportedly reconstructing four cross-cut shredded documents from one overhead scan in 20 minutes; Google's second-generation multimodal decision model and Lyria 4 music model; an open-weight 8B NVIDIA decision model; PixVerse V7 and Kling 4.5 Preview video models; independent DeepSeek V4.1-Flash-1214 evals showing large harness-driven swings; and reasoning-effort settings moving a single model's benchmark score by up to 29 points. (<a href="https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/">Latent Space</a>)</li>
+<li><strong>OpenAI, "The judgement bubble":</strong> an essay arguing advice is never free — even a superintelligent advisor's counsel costs attention and intermediation, so inside some radius human judgement wins on economics, not quality. (<a href="https://openai.com/index/the-judgement-bubble">OpenAI News</a>)</li>
+<li><strong>a16z Policy: agency law and AI agents</strong> — Duke Law's Deborah A. DeMott on why AI systems are not legal agents (no legal personhood, no fiduciary duties) but agency-law principles like actual vs. apparent authority still help courts assign liability. (<a href="https://a16zpolicy.substack.com/p/what-agency-law-teaches-us-about">a16z AI Policy Brief</a>)</li>
+<li><strong>OpenAI customer stories:</strong> Deutsche Telekom building real-time AI translation into phone calls with OpenAI models and Codex; Meesho using GPT-6.1 Sol and the Codex SDK to auto-clear low-risk pull requests and flag higher-risk changes for humans. (<a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw">Deutsche Telekom</a>, <a href="https://openai.com/business/customer-stories/meesho-code-review-codex">Meesho</a>)</li>
+<li><strong>AWS ML Blog (6 posts):</strong> Bedrock Guardrails' new AgentCore Policy effects (redact/suppress/interrupt), SageMaker AI online model monitoring without ground-truth labels, human-in-the-loop multi-agent workflows on AgentCore for Amazon's corporate bank accounts, harness engineering for Deep Insight, Q&A-to-chat-agent migration in AWS Quick, and Churchill Downs scaling its Paddock PRO wagering assistant for the Derby. (<a href="https://aws.amazon.com/blogs/machine-learning/">AWS Machine Learning Blog</a>)</li>
+<li><strong>Meta, non-AI:</strong> its strongest teen protections yet rolling out on Instagram and Facebook, with a call for peers to adopt the same standard; and disruption, with the Royal Thai Police, FBI and others, of connectivity behind Myanmar-based scam centers. (<a href="https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/">teen standard</a>, <a href="https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/">scam centers</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts today from The Batch, One Useful Thing, Microsoft AI, Amazon Science, or the a16z YouTube/podcast feeds; the a16z.com items in today's scan (Tacit Labs, Hidden Giants, Daisy Wolf, reindustrialization) were already covered Dec 10–11 via the newsletter. xAI/SpaceXAI release notes show no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief (Dec 15) — "The Next Big Shift in How We Use AI."</strong> NLW on the Skydive split — early users declaring "we finally have Jarvis" versus skeptics who think most people will never use it — and what the debate reveals about the human–agent relationship; headlines include TIME Person of the Year and OpenAI's "alien" math. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34">episode</a>)</li>
+<li><strong>🎧 Latent Space — "How Harbor Became the Standard for AI Agent Evals."</strong> Alex Shaw walks a Harbor task from sandbox to verifier, including the failure mode where an agent told to cheat solved the task honestly, then pretended to cheat — plus $3K–$10K per high-quality eval task and what 600T tokens a week measures. (<a href="https://latent.space/p/harbor/">episode</a>)</li>
+<li><strong>📖 OpenAI — "Dynamic Weird Machine Programming."</strong> The full exploitability argument behind top story 3, including how OpenAI measures reliability, side effects and researcher effort when a model drives a live heap-corruption exploit. (<a href="https://openai.com/index/dynamic-weird-machine-programming">article</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-15.html">2026-12-15</a></li>
+<li><a href="2026-12-14.html">2026-12-14</a></li>
+<li><a href="2026-12-13.html">2026-12-13</a></li>
+<li><a href="2026-12-12.html">2026-12-12</a></li>
+<li><a href="2026-12-11.html">2026-12-11</a></li>
+<li><a href="2026-12-10.html">2026-12-10</a></li>
+<li><a href="2026-12-09.html">2026-12-09</a></li>
+<li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li>
+<li><a href="2026-11-16.html">2026-11-16</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
