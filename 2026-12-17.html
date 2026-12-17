@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-17 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Thu, Dec 17, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Google launches Gemini Titanium, a frontier model built for cyber defense</h3>
+<p>Google introduced Gemini Titanium, a dedicated frontier cybersecurity model — notably not presented as part of the Gemini 4 family — available to approved partners through Fairwind Beacon, a new, more tightly governed tier of its Fairwind cyber-defense program requiring additional vetting. Google says Titanium found 140 previously unknown vulnerabilities in Chromium, discovering 5x more verified vulnerabilities than competing models in its class via its CodeMender agent, with higher-quality patches than other leading models in over 97% of cases; the Chrome pipeline landed over 2,000 security fixes in 2026. With Wiz, Titanium chained a buried route in a JavaScript file through an internal proxy allowlist bypass to unauthenticated cloud access in 15 minutes in a single run, where 370+ prior agent-hours had found zero critical findings. New capabilities include malware and obfuscated-binary analysis (99.2% on Google's benchmark), autonomous network operations trained in large-scale cyber ranges, and red-teaming AI systems themselves — 65.3% attack success on indirect prompt-injection red teaming and 58.4% on cyber jailbreaking, while resisting prompt injection at a 0.3% attack success rate on Gray Swan's harder benchmark. Latent Space's roundup puts it at the top of ExploitBench PLUS (63.5%) and CWE-Bench v2 patching (77.1% pass@1). Access is limited to vetted critical-infrastructure operators, allied governments and security-testing organizations, with CodeMender integration for partners in the coming weeks.</p>
+<p><strong>Why it matters:</strong> Every frontier lab now has a gated cyber model — Anthropic's Mythos/Glasswing, OpenAI's Daybreak/Cyber line, and now Google's Titanium/Fairwind. The pattern is consistent: the same capability that makes these models dangerous is being productized for defenders first, under vetting, because patching at machine speed is the only plausible answer to exploitation at machine speed. Titanium's AI-red-teaming numbers also mark a shift: securing AI systems is becoming a first-class security discipline, not an afterthought.</p>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google AI Blog: Advancing frontier cyber defense with Gemini Titanium</a></li>
+<li>[Latent Space [AINews]: Gemini Titanium](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. Anthropic and Arm push the Model Hardware Standard toward open source</h3>
+<p>Anthropic said it, HHMI Janelia Research Campus and Arm have spent the past year bringing the Model Hardware Standard (MHS) — a specification that lets AI agents safely operate physical devices from a single interface, with per-device safety limits — to a wider range of equipment, from sensors to robots. Arm, a leading co-developer, helped scale MHS from single devices to large fleets across a network and down to low-memory, low-power chips, so an agent can read a temperature sensor directly without a relay computer. Named adopters and explorers include Infineon (chips compatible with MHS), NXP Semiconductors, Universal Robots (agents programming collaborative robot arms within each robot's safety limits), AWS (adding MHS support to its Strands Agents toolkit) and Oracle. MHS is in research preview; the partners are preparing to make the standard open source.</p>
+<p><strong>Why it matters:</strong> Agents are getting hands. A shared, safety-bounded interface for physical devices is the hardware analogue of tool-use standards for software — if it sticks, "agent operates the lab/factory" stops being a bespoke integration per vendor. The safety-limits-per-device design is the load-bearing idea: capability and constraint ship together.</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/model-hardware-standard-arm">Anthropic News: Advancing the Model Hardware Standard with Arm</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Meta ships Muse Image 2 and Muse Video 2</h3>
+<p>Meta introduced Muse Video 2 and Muse Image 2, its most capable image and video generation/editing models, powering media creation in Muse and new features across Meta AI, Instagram, Edits and WhatsApp, with developer access through the Meta Model API and Muse Code. Muse Video 2 generates clips up to 30 seconds with synchronized audio, extends clips carrying forward motion, lighting and audio, uses reference images or video to keep characters and style consistent across scenes, and can assemble multi-scene stories from a single request; users can select a keyframe and direct changes at a specific timestamp. Muse Image 2 targets improved realism for portraits, products, posters and illustrations. The models will also power image generation in Meta Advantage+ creative and video generation for advertisers.</p>
+<p><strong>Why it matters:</strong> Meta is folding frontier media generation into its personal-agent surface and its ad stack at the same time — creation for users, creative production for advertisers, one model pair. Character consistency, clip extension and timestamp-level editing are the features that move video models from novelty clips toward usable storytelling and marketing assets.</p>
+<ul>
+<li><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Meta Newsroom: Tell Your Story With New Muse Image and Video Features</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. Amazon: LLMs verify post-quantum crypto binaries in days, not a year</h3>
+<p>Amazon Science reported that with LLM-generated proofs, 11 complete binaries of the mlkem-native and mldsa-native post-quantum cryptography libraries each took no more than three days to verify at the machine-code level — work that used to take more than a year by hand. An LLM-written assembly version of ML-KEM for Arm, AVX2 and AVX-512 runs about 1.2 to 1.6 times as fast as the already optimized baseline, mainly by batching hash computations across function boundaries, while retaining proofs of correctness. To close soundness gaps, the team replays proofs in independent checkers (HOL Light and HolLean) and checks AI-written specifications against versions derived from the standards.</p>
+<p><strong>Why it matters:</strong> This lands in the middle of the post-quantum migration push covered here over the past two weeks. Formal verification was previously confined to high-stakes niches because of cost; if LLMs collapse that cost by two orders of magnitude — and produce faster code with proofs attached — "proven correct" becomes a realistic bar for security-critical software far beyond cryptography. The emphasis on independent proof replay is the right caveat: the trust moves to the checker and the specification.</p>
+<ul>
+<li><a href="https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level">Amazon Science: Trusting the bytes</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. a16z Big Ideas 2027: hardware, cyber swarms and AI security</h3>
+<p>a16z published its annual Big Ideas collection in two parts (the same pieces surfaced on both a16z.com and the a16z News newsletter — merged here). Part 1 leans physical: "cost down everything" hardware lessons from SpaceX/Tesla applied to interceptors, transformers and chips; superhuman hardware engineering and the bits-to-atoms loop; machine ergonomics; physical design as the next killer model use case; self-improving application harnesses; every team operating like engineering; and enterprises taking back ownership of their intelligence. Part 2 leans security and founders: the cyber stack rebuilt for efficacy with defensive agent swarms facing offensive ones; "AI safety becomes AI security" as containment, testing and monitoring enter the developer stack; Dan Boneh and Ittai Abraham on the models that broke software rebuilding it, plus cryptography built for change; AI-native programming and verification; and making agentic hacking more costly.</p>
+<p><strong>Why it matters:</strong> Read as a sentiment map rather than a forecast, the center of gravity has moved: fewer "AI for X" applications, more atoms, verification and security. That aligns with today's other stories — a gated cyber model, a hardware standard for agents, machine-checked cryptography — suggesting 2027's contested ground is the physical and defensive layer, not another chat interface.</p>
+<ul>
+<li><a href="https://www.a16z.news/p/big-ideas-2027-part-1">a16z News: Big Ideas 2027, Part 1</a></li>
+<li><a href="https://www.a16z.news/p/big-ideas-2027-part-2">a16z News: Big Ideas 2027, Part 2</a></li>
+<li><a href="https://a16z.com/newsletter/big-ideas-2027-part-1">a16z.com: Big Ideas 2027, Part 1</a></li>
+<li><a href="https://a16z.com/newsletter/big-ideas-2027-part-2">a16z.com: Big Ideas 2027, Part 2</a></li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Latent Space [AINews] roundup (beyond Titanium):</strong> Google's Gemini Live Duplex 1 and Gemini Live 1 real-time speech-to-speech models (full-duplex audio-visual interaction; 70+ languages for Live 1); Perplexity Hydra 1 Flash and Guardian 1 Decider; Physical Intelligence and Amazon robotics models; and, reported as allegations in the roundup, a four-state attorneys-general lawsuit seeking to pause new model training pending safety demonstrations, with sworn researcher declarations — unadjudicated claims, worth watching rather than treating as established. (<a href="https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/">Latent Space</a>)</li>
+<li><strong>OpenAI customer stories:</strong> Brex testing Daybreak in application security, with lessons on prioritizing alerts during early reviews; PerfectTed using ChatGPT, Codex and the API to scale a global matcha brand. (<a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews">Brex</a>, <a href="https://openai.com/business/customer-stories/perfectted">PerfectTed</a>)</li>
+<li><strong>AWS ML Blog (3 posts):</strong> Sevii's autonomous cyber-defense agents on Bedrock; "Trust in Depth" — AWS Greenlight rules, IAM identity for agents and enforcement outside the agent, following an airline-rebooking rule; and agentic customer-research workflows with AWS Quick and Listen Labs. (<a href="https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/">Sevii</a>, <a href="https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/">Trust in Depth</a>, <a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/">Quick + Listen Labs</a>)</li>
+<li><strong>Latent Space, AI for Science:</strong> Dyno Therapeutics' Adrian Veres and Sam Sinai on "a GPU for biology" — parallel experiments, learning from misses, and human relevance as an alignment problem in gene-therapy delivery. (<a href="https://latent.space/p/dyno/">Latent Space</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts today from The Batch, One Useful Thing, Microsoft AI, or the a16z YouTube/podcast/policy feeds; the a16z.com Manifest announcement in today's scan was already covered Dec 16 via the newsletter. xAI/SpaceXAI release notes show no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief (Dec 16) — "The Two Great Fears Driving the AI Debate."</strong> NLW frames the safety debate's new axis: p(doom), the long-standing fear that AI wipes out humanity, versus p(Orwell), the fear that safety efforts usher in authoritarian control — with world leaders warning of an impending AI crisis in 2027, the fight is increasingly over who gets to control AI. A useful lens for the gated-model and training-pause stories above. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio">episode</a>)</li>
+<li><strong>📖 a16z — "Big Ideas 2027" (Parts 1 and 2).</strong> Skim for the security cluster in Part 2 — defensive swarms, AI safety becoming AI security, cryptography built for change — which reads like a companion piece to today's Titanium launch, and Part 1's hardware essays if the physical-world turn interests you. (<a href="https://www.a16z.news/p/big-ideas-2027-part-1">Part 1</a>, <a href="https://www.a16z.news/p/big-ideas-2027-part-2">Part 2</a>)</li>
+<li><strong>🎧 Latent Space — "A GPU for Biology" (Dyno Therapeutics).</strong> Why a failed experiment can be worth more than another hit, the gap between faster prediction and a shorter research cycle, and what "genetic agency" would mean for patients. (<a href="https://latent.space/p/dyno/">episode</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-16.html">2026-12-16</a></li>
+<li><a href="2026-12-15.html">2026-12-15</a></li>
+<li><a href="2026-12-14.html">2026-12-14</a></li>
+<li><a href="2026-12-13.html">2026-12-13</a></li>
+<li><a href="2026-12-12.html">2026-12-12</a></li>
+<li><a href="2026-12-11.html">2026-12-11</a></li>
+<li><a href="2026-12-10.html">2026-12-10</a></li>
+<li><a href="2026-12-09.html">2026-12-09</a></li>
+<li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li>
+<li><a href="2026-11-17.html">2026-11-17</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
