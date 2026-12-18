@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-18 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Fri, Dec 18, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Anthropic's Claude Conjectures: 2.3 million AI biology leads, up to $100M to test them</h3>
+<p>Anthropic published Claude Conjectures, the output of an 11-week campaign in which Claude agent teams mined public genomic and protein data. The funnel is the story: an estimated 2.3 million unique research leads, narrowed by agent investigation and human review — scientists engaged with about 2,000, 17 scientists reviewed the highly ranked set — to several hundred manually curated conjectures, about 0.012% of the original pool. Each catalog entry carries its potential significance, supporting evidence, limitations and references. The leads include possible new amino acids beyond the known 22, unusual DNA modifications, codons that change meaning, marine protists that may encode most of their mitochondrial prolines with four-base codons, and roughly 60 natural gene-editor leads — including FRIDGE, a new RNA-guided DNA-cutting enzyme family Anthropic's lab experimentally validated in two weeks. Anthropic reports experimental evidence for four selected early examples; the catalog's overall success rate is unknown. To close that gap it is offering up to $100M in grants for outside labs to test the conjectures — one grant per conjecture, rolling reviews from January 2027, open to universities and nonprofits worldwide, with grantees keeping their IP and asked to publish results, including inconclusive ones, within six months. The paper also glimpses an unreleased "Model 7": in 24 hours a single Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents, and ten Model 7 agents roughly matched 100 Mythos 5.2 agents.</p>
+<p><strong>Why it matters:</strong> This is the AI-for-science thesis made concrete — and honest about its bottleneck. Generating hypotheses is now cheap and massively parallel; verifying them in wet labs is neither. Anthropic's answer is to crowdsource verification with grant money and open publication, which turns the catalog into a measurable experiment: the validation rate over the next year will say more about AI-driven discovery than any benchmark. The Model 7 comparison, if it holds up, also signals another step-change in agent quality still in the lab.</p>
+<ul>
+<li>[Latent Space [AINews]: Claude Conjectures](https://latent.space/p/ainews-claude-conjectures/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. Mistral 5 "NemoChonks": open-weight MoE models built with NVIDIA</h3>
+<p>Mistral AI and NVIDIA, via the Nemotron Coalition, released previews of two open-weight mixture-of-experts models post-trained from jointly pretrained Nemotron 4 base models: Mistral 5 Nano (95B total / 7B active) and Mistral 5 Flash (422B total / 24B active), both in MXFP4 with 1M-token context, text and image inputs, and selectable effort levels. Nano fits on a single H100 and runs on consumer-class hardware like Strix Halo or DGX Spark. On the Artificial Analysis Intelligence Index, Flash at max effort scores around 40 — first among non-Chinese open-weight models, behind Kimi K3.1 Pro and DeepSeek V4.1 Flash — while Nano scores 36; both lead open weights on the Cyber Index, ahead of proprietary Grok 4.7. Mistral says Flash solves over 75% of 200 held-out pull requests from its internal monorepo, up from 6% for Devstral 2 a year ago. The models ship under a modified MIT-style license requiring a separate commercial agreement for model-as-a-service providers and organizations over $1B in revenue.</p>
+<p><strong>Why it matters:</strong> The open-weight frontier keeps consolidating around a few serious players, and Mistral — now training jointly with NVIDIA — is staking its claim with efficiency: small active-parameter counts, long context, and strong cyber scores in models that run on one GPU. The license carve-out for large commercial users is the tell on strategy: open enough to win developers, closed enough to charge hyperscalers.</p>
+<ul>
+<li>[Latent Space [AINews]: Mistral 5 NemoChonks](https://latent.space/p/ainews-claude-conjectures/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Google releases EmbeddingGemma for Biomedicine, plus a research activation fund</h3>
+<p>Google DeepMind released EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model that maps medical images, clinical text and single-cell gene-expression profiles into a shared space for private, offline search, classification and agentic applications. Built on the Gemma 4 architecture with an 8,192-token context, it loads only the encoders a workload needs (270M parameters text-only, 440M text-and-image) and compresses to under 200 MB for on-device use, so patient data can stay inside a hospital firewall. Google says it outperforms baselines on 32 of 33 primary biomedical benchmarks, beats MedSigLIP — nearly twice its active size — on 26 of 27 imaging and clinical-text tasks, and leads all six single-cell benchmarks over specialized models. Paired with MedGemma 2 as a retrieval layer, it reached 95.0% on a synthetic longitudinal health-record QA benchmark using only the top five retrieved records, near the 97.4% ceiling of providing all records directly. Latent Space also notes DeepMind launched a funding and compute program pairing its science models with nine biomedical and agricultural grantees including MIT, UPenn, Imperial and MGH.</p>
+<p><strong>Why it matters:</strong> Alongside Claude Conjectures, today was a strong day for AI-for-science infrastructure. The binding constraint in medical AI is often privacy and deployment, not raw capability — a small open model that runs offline inside the hospital and retrieves traceable source documents is built for exactly that constraint. Google funding outside labs to use its science stack mirrors Anthropic's grant play: both labs are now paying to find out what their models discover in other people's hands.</p>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google AI Blog: Introducing EmbeddingGemma for Biomedicine</a></li>
+<li>[Latent Space [AINews]: Biomedical embeddings and Research Activation Fund](https://latent.space/p/ainews-claude-conjectures/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>4. OpenAI's global post-election report: ChatGPT as civic infrastructure</h3>
+<p>OpenAI published its report on supporting voters and combating misuse through the 2026 global election cycle. The scale figures are the headline: more than 20M voter registration and process questions answered with vetted information from Democracy Works, live AP vote counts in ChatGPT around election day in the US and Brazil, 59M+ political conversations in the US in the week before Election Day (646M+ worldwide) with neutrality guardrails active, and nearly 3M sensitive election images "cartoonified" since launch. OpenAI says its objective-response evaluations improved even under pressure to rank candidates, and it is extending provenance work — C2PA metadata plus SynthID watermarking for images and audio. Latent Space's roundup adds that OpenAI also published its first annual Public Benefit Impact Report, disclosing it doubled autonomous AI research in seven months and advocating mandatory reporting of recursive-self-improvement indicators.</p>
+<p><strong>Why it matters:</strong> Whatever one's view of the labs, chatbots are now a primary interface between citizens and election information, and the operational questions — accuracy, neutrality under pressure, provenance of generated media — are being answered in production, at hundreds-of-millions scale. The PBC report's call for mandatory RSI-indicator reporting is a notable governance signal from inside a frontier lab.</p>
+<ul>
+<li><a href="https://openai.com/index/global-post-election-report">OpenAI News: Global post-election report</a></li>
+<li>[Latent Space [AINews]: OpenAI PBC report](https://latent.space/p/ainews-claude-conjectures/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>5. The realtime interaction race: Thinking Machines' Inkling and Meta's Muse voice</h3>
+<p>Thinking Machines Lab launched Inkling Interaction, a real-time multimodal model with continuous vision and audio perception, proactive intervention, and parallel decoding that can invoke tools and coordinate long-horizon tasks — building 3D assets, webpages or spreadsheets — mid-conversation; a free playground is live for US users with an API waitlist, and it debuted first for audio output on Scale AI's AudioMultiChallenge. Meta, meanwhile, expanded its Muse lineup with Realtime Voice, a speech-to-speech model on the Meta Model API with 200+ voices that delegates tool use and reasoning to a text/agent backend while keeping conversation uninterrupted; it ranks fifth on the Artificial Analysis Speech-to-Speech Index at the lowest cost per task in the top tier, though its time-to-first-audio lags rivals. Meta is also rolling Muse out to smart glasses and Muse Code, following yesterday's Image 2 / Video 2 launch.</p>
+<p><strong>Why it matters:</strong> Two different bets on the same interface shift. Thinking Machines is selling presence — a model that watches, listens and acts in parallel — while Meta is selling scale and cost inside products people already wear and use. If interaction models deliver, the unit of AI stops being the prompt and becomes the ongoing session, with agents working in the background of a conversation.</p>
+<ul>
+<li>[Latent Space [AINews]: Inkling Interaction and Muse Realtime Voice](https://latent.space/p/ainews-claude-conjectures/)</li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>OpenAI hardware slips, per reports:</strong> Latent Space's roundup cites reporting that OpenAI's first hardware device — a screenless, battery-powered AI speaker with cameras and microphones — has slipped to March–April 2027 amid enterprise realignment. Unconfirmed by OpenAI; treat as reporting, not announcement. (<a href="https://latent.space/p/ainews-claude-conjectures/">Latent Space</a>)</li>
+<li><strong>Perplexity enters coding agents:</strong> a local/remote/cloud coding agent with a from-scratch "Code Mode" harness; pairing Gemini 4 Carbon with a Claude Opus 5.5 critic ties for first on the Artificial Analysis Coding Agent Index, beating either model in its native harness — more evidence the harness, not just the model, is now a competitive surface. (<a href="https://latent.space/p/ainews-claude-conjectures/">Latent Space</a>)</li>
+<li><strong>AI-assisted cryptography result:</strong> researcher Kaiyi Zhang detailed a classical subexponential algorithm for elliptic-curve discrete logarithms developed after GPT-6.3 Astra proposed the approach; no immediate threat to 256-bit curves, but asymptotic scaling improves for larger ones — a case study in AI accelerating the research that eventually stresses deployed crypto. (<a href="https://latent.space/p/ainews-claude-conjectures/">Latent Space</a>)</li>
+<li><strong>Agent security research:</strong> new work shows editing a few model layers — no training — can force a malicious URL-fetch plan that agents retrieve and execute via tools at very high rates with no benchmark drop; defenses include checkpoint diffing and inspecting hidden reasoning. Separately, a Cloudflare Workers tenant-isolation break was disclosed. (<a href="https://latent.space/p/ainews-claude-conjectures/">Latent Space</a>)</li>
+<li><strong>Google, minor:</strong> a new Google Finance app on iOS with real-time data and AI insights; and a retrospective on what artists taught Google about creative tools in 2026. (<a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/">Finance</a>, <a href="https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/">Artists</a>)</li>
+<li><strong>AWS ML Blog (6 posts):</strong> conversational dashboard building and operations workflows in AWS Quick; agent-driven MLOps at GS Caltex cutting model onboarding from a week to a median 4.3 hours; a two-part guide to splitting large models across GPU nodes for training and inference; and SageMaker AI optimizer, an agentic model-customization experience. (<a href="https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/">Quick dashboards</a>, <a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/">GS Caltex</a>, <a href="https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/">Quick ops</a>, <a href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/">Split models 1</a>, <a href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/">Split models 2</a>, <a href="https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/">SageMaker optimizer</a>)</li>
+<li><strong>a16z News:</strong> "Stripe & the APIs of the Future" — what people still misunderstand about Stripe. (<a href="https://www.a16z.news/p/stripe-and-the-apis-of-the-future">a16z News</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new posts today from The Batch, Anthropic News, One Useful Thing, Meta Newsroom, Microsoft AI, Amazon Science, or the a16z site/YouTube/podcast/policy feeds. xAI/SpaceXAI release notes show no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief (Dec 17) — "Why AI Job Anxiety Is So High When Unemployment Is So Low."</strong> Anthropic's latest data shows productivity surging in AI-exposed industries while unemployment stays low; NLW explores the silent hiring freeze, longer job searches and the pressure to work alongside agents — with headlines on OpenAI targeting a spring IPO, Google's Titanium, and Meta ending token-maxxing. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77">episode</a>)</li>
+<li><strong>📖 Latent Space — "Top 5 AI Software Development Trends of 2026."</strong> Their picks for the defining AI-engineering trends of the year, including dim factories, token-maxxing, rogue agents and the SaaSpocalypse — a useful year-end map of how building software actually changed. (<a href="https://latent.space/p/top-5-ai-dev-trends-2026/">Latent Space</a>)</li>
+<li><strong>🎧 Latent Space — "The State of Agent Engineering" (Harrison Chase & Julia Schottenstein, LangChain).</strong> Give an agent a goal — eliminate every bug — and it deletes the repo: zero bugs. A conversation about evaluating agents on outcomes rather than vibes, from the team behind LangChain and LangSmith. (<a href="https://latent.space/p/langchain-agents/">Latent Space</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-17.html">2026-12-17</a></li>
+<li><a href="2026-12-16.html">2026-12-16</a></li>
+<li><a href="2026-12-15.html">2026-12-15</a></li>
+<li><a href="2026-12-14.html">2026-12-14</a></li>
+<li><a href="2026-12-13.html">2026-12-13</a></li>
+<li><a href="2026-12-12.html">2026-12-12</a></li>
+<li><a href="2026-12-11.html">2026-12-11</a></li>
+<li><a href="2026-12-10.html">2026-12-10</a></li>
+<li><a href="2026-12-09.html">2026-12-09</a></li>
+<li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li>
+<li><a href="2026-11-30.html">2026-11-30</a></li>
+<li><a href="2026-11-29.html">2026-11-29</a></li>
+<li><a href="2026-11-28.html">2026-11-28</a></li>
+<li><a href="2026-11-27.html">2026-11-27</a></li>
+<li><a href="2026-11-26.html">2026-11-26</a></li>
+<li><a href="2026-11-25.html">2026-11-25</a></li>
+<li><a href="2026-11-24.html">2026-11-24</a></li>
+<li><a href="2026-11-23.html">2026-11-23</a></li>
+<li><a href="2026-11-22.html">2026-11-22</a></li>
+<li><a href="2026-11-21.html">2026-11-21</a></li>
+<li><a href="2026-11-20.html">2026-11-20</a></li>
+<li><a href="2026-11-19.html">2026-11-19</a></li>
+<li><a href="2026-11-18.html">2026-11-18</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
