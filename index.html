@@ -5,28 +5,79 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2026-12-21 — AI Briefing</title>
+<title>2026-12-22 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Mon, Dec 21, 2026</h1>
+<h1>AI Briefing — Tue, Dec 22, 2026</h1>
 <h2>Top stories</h2>
-<p>No new stories today. The scan of all 17 sources turned up no items not already covered in the Dec 19 – Dec 20 briefings: the latest entries in every feed predate today, and no lab, newsletter, or podcast in the source list has published anything new since the Dec 20 briefing — a typical pre-Christmas Monday lull after a heavy week of frontier launches.</p>
+<div class="story">
+<h3>1. Claude Opus 5.6 and Sonnet 5.6 launch — into a safeguards backlash</h3>
+<p>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Dec 21, with a 1M-token context window and day-one availability on Amazon Bedrock. Latent Space's roundup puts Opus 5.6 first on the Artificial Analysis Intelligence Index and stresses task-level cost efficiency — matching rival frontier scores at a fraction of the per-task cost — plus large gains in coding, computer use, and 3D/simulation work; Sonnet 5.6 lands near the previous Opus tier. Ethan Mollick's hands-on post is the vivid version: a working language model built from virtual brass gears overnight, a 49-minute code-only Lovecraft film, and a playable game that changes year and genre mid-play. But the launch landed in the middle of the #DeClaude fight over Anthropic's new restrictions on using Claude for external LLM pretraining research — safeguards that block core AI R&D tasks, with refusals reported by independent ML engineers — while Anthropic's own internal models (Model 7, and now Model 8) stay exempt. The AI Daily Brief frames it as outrage, boycott calls, and accusations of anticompetitive behavior; Latent Space notes criticism from leaders at NVIDIA, Mistral, Google DeepMind, and Hugging Face, plus new frictions for developers: mandatory 30-day prompt/output retention for Opus 5.6 unless exempted (AWS offers an Enterprise Frontier Safeguards route to zero retention), and dropped strict JSON-schema guarantees for structured outputs.</p>
+<p><strong>Why it matters:</strong> This is two stories fused into one release: a genuine step in cost-adjusted frontier capability, and a governance precedent — a lab deciding that the most powerful use of its model (building the next model) is reserved for itself. Whether that reads as responsible RSI control or as pulling up the ladder will shape how researchers, competitors, and regulators treat every lab's safeguards from here.</p>
+<ul>
+<li><a href="https://latent.space/p/ainews-claude-opus-sonnet-5-6/">Latent Space: Claude Opus 5.6 and Sonnet 5.6</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/">AWS: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</a></li>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9">AI Daily Brief: Why Anthropic Won't Let You Use Its Most Powerful Claude</a></li>
+<li><a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">One Useful Thing: Machines I Built in My Sleep</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>2. Anthropic pilots a 14-day "speed limit" on AI self-improvement — and rewrites Claude's constitution</h3>
+<p>Alongside the launch, Anthropic published results from its first waiting-period pilot: after finishing training a new frontier model ("Model 8," stronger at ML research and kernel-writing than the internal Model 7) on Dec 3, it held the model back from capabilities research for 14 days while allowing safety work. Anthropic estimates just 0.3% of Model 8's usage went to the paused capabilities work, versus roughly 12% for Model 7's first 14 days — enforced mainly by a written policy, staff attestation, and AI agents checking compliance, with minor unintentional violations. Separately, it published v2 of Claude's constitution: shorter, reframed around character and role, released under a permissive license, and with a new section on multi-agent collaboration — including instructing Claude to refuse illicit behavior by other AI agents (including other copies of itself) and actively report it to a human.</p>
+<p><strong>Why it matters:</strong> Anthropic is trying to turn RSI restraint from a slogan into an auditable mechanism other labs and policymakers could copy, at the exact moment it's being accused of reserving self-improvement for itself. The constitution update points the same way: as agents work autonomously alongside other agents, the norms for whistleblowing, approval-seeking, and not working around obstacles become load-bearing.</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Anthropic: Piloting a speed limit on AI self-improvement</a></li>
+<li><a href="https://www.anthropic.com/news/updating-claudes-constitution">Anthropic: Updating Claude's constitution</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>3. OpenAI Voyager gives partners GPT-Ada — chip design, physics, and games in one drop</h3>
+<p>OpenAI introduced Voyager, a program giving select companies and research organizations access to emerging frontier capabilities, starting with GPT-Ada. The evidence dump is broad: GPT-Ada designed a 64-bit out-of-order RISC-V CPU core from a written spec whose passing designs averaged an estimated 5.0× the reference core's throughput (versus 2.1× for GPT-6.3 Astra), with partners at AMD and Epic Games quoted on silicon design and game development; two physics preprints credit GPT-Ada with helping build the simplest model yet of an accelerating universe in M-theory and a proof-of-principle route to simulating the full Standard Model in real time; and OpenAI used it to build two games in two weeks, including a playable adaptation of the animated film CRITTERZ with editable 3D worlds.</p>
+<p><strong>Why it matters:</strong> Voyager is OpenAI's answer to the same question Anthropic is wrestling with — who gets the frontier model, and for what — answered with curated partnership access rather than public release. If the chip-design results hold up, AI designing the hardware AI runs on becomes a second self-improvement loop, running through silicon rather than training code.</p>
+<ul>
+<li><a href="https://openai.com/index/voyager">OpenAI: Introducing OpenAI Voyager</a></li>
+<li><a href="https://openai.com/index/gpt-ada-physics">OpenAI: GPT-Ada helps physicists make progress on decades-old problems</a></li>
+<li><a href="https://openai.com/index/next-generation-game-development">OpenAI: The next generation of game development</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. GPT-6.2 Cyber: OpenAI's exploit-finding model goes to defenders via Daybreak</h3>
+<p>OpenAI released GPT-6.2 Cyber to select customers (including through Amazon Bedrock) and widened Daybreak Red access to GPT-6.3 Astra with fewer refusals for zero-day work. OpenAI says GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of cases on a Chrome renderer exploit evaluation, versus 63.5% for Google's Gemini Titanium, with far fewer output tokens — and describes it finding and patching vulnerabilities in compiled binaries and firmware, including remotely exploitable flaws in routers, phones, firewalls, and enterprise access points, with little human guidance beyond a threat model.</p>
+<p><strong>Why it matters:</strong> Coming days after Google's Gemini Titanium, this confirms frontier cyber capability is now a named product category with gated, defender-first distribution. The open question is the same as with pretraining safeguards: gating slows misuse, but it also concentrates the strongest defensive tooling with whoever the lab chooses to approve.</p>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Meta launches Muse Network: your Muse, working with other people's Muses</h3>
+<p>Meta introduced Muse Network, letting a user's Muse coordinate with the Muses of trusted people — comparing calendars, relaying information, handling follow-ups for family logistics, trips, and work projects — over an encrypted channel the user can watch in real time, with controls over who connects and what can be shared. Spaces built in Muse also become shareable and collaboratively editable. Meta says Muse Network and shared spaces will be available everywhere Muse is, including in WhatsApp.</p>
+<p><strong>Why it matters:</strong> This is the consumer version of the multi-agent coordination Anthropic just wrote constitution rules for. The hard problems move from capability to consent: what an agent may reveal about its person to another person's agent, and how much approval friction users will tolerate before they widen the defaults.</p>
+<ul>
+<li><a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Meta: Muse Network — Connect Your Muses and Get More Done Together</a></li>
+</ul>
+</div>
 <h2>Also notable</h2>
 <ul>
-<li><strong>Quiet Monday across the board:</strong> no new posts today from OpenAI, Google, Anthropic, Meta, AWS, Amazon Science, a16z, The Batch, Latent Space, One Useful Thing, or the newsletters in today's scan.</li>
-<li><strong>AI Daily Brief:</strong> no new episode in the feed at scan time — the latest remains Dec 20's "12 Ways Real People Are Using AI," covered yesterday.</li>
+<li><strong>Latent Space / Forward Deployed:</strong> Jared Friedman on how Y Combinator reinvented itself for AI — a 4M+ line codebase, Bookface becoming founder software, GPU access for startups, and founders reaching $2M ARR or pivoting several times within a single batch. (<a href="https://latent.space/p/yc-ai/">episode page</a>, <a href="https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/">podcast post</a>)</li>
+<li><strong>Google:</strong> "70 of our most helpful tips and prompts of 2026" — a year-end roundup across Gemini, Gemini Notebook, AI Mode in Search, and Google Photos. (<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/">Google AI Blog</a>)</li>
+<li><strong>OpenAI customer story:</strong> Hebbia says GPT-6.3 Astra gets deal teams the right answer in 40% fewer steps. (<a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra">OpenAI</a>)</li>
+<li><strong>AWS:</strong> EFAv5 networking on the Nitro System (up to 10× message rate and 4× throughput over EFAv4); calibrating LLM judges against human experts in Bedrock AgentCore evaluation; SnapLogic's AgentCore-based legacy ETL migration; AI-discovered document-linkage rules encoded as deterministic Redshift SQL; and TrendAI cutting cyber-LLM P95 latency from 214s to 25s. (<a href="https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/">EFAv5</a>, <a href="https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/">LLM judges</a>, <a href="https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/">SnapLogic</a>, <a href="https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/">Redshift linkage</a>, <a href="https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/">TrendAI</a>)</li>
+<li><strong>Amazon Science:</strong> extremely sparse supervision in LLM post-training — teacher feedback on just one or two tokens per trajectory can match or beat feedback on every token in on-policy distillation; plus Spring 2026 Amazon Research Awards recipients across 33 universities in 5 countries. (<a href="https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training">sparse supervision</a>, <a href="https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced">Research Awards</a>)</li>
 <li><strong>xAI/SpaceXAI release notes:</strong> no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
-<li><strong>Microsoft AI: unavailable today</strong> — its feed again returned a redirect-loop error at scan time (as on Dec 13–14 and Dec 20), so any Microsoft posts could not be checked directly.</li>
+<li><strong>Microsoft AI: unavailable today</strong> — its feed again returned a redirect-loop error at scan time (as on Dec 13–14 and Dec 20–21), so any Microsoft posts could not be checked directly.</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li>Nothing new to recommend today — the Dec 20 briefing's pick (NLW's 12 real-world AI case studies) remains the latest.</li>
+<li><strong>🎧 AI Daily Brief (Dec 21) — "Why Anthropic Won't Let You Use Its Most Powerful Claude."</strong> NLW examines the outrage over Anthropic restricting Claude's AI-research use while exempting its internal models: fears of an uncontrolled intelligence explosion, anticompetitive-behavior accusations, boycott calls, and the fight over who gets to build the next generation of AI. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9">episode</a>)</li>
+<li><strong>📖 One Useful Thing — "Machines I Built in My Sleep."</strong> Mollick's week with Opus 5.6 (and GPT-6.3 Astra): a brass-gear language model built overnight, a 49-minute code-only Lovecraft film, and a genre-and-year-switching game — with the real subject being how many judgment calls the AI now makes on its own. (<a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">post</a>)</li>
+<li><strong>🎧 Latent Space / Forward Deployed — "How Y Combinator Reinvented Itself for AI."</strong> YC partner Jared Friedman on AI coding changing YC itself: the 4M-line codebase, becoming an early customer of its own startups, GPU access, and what zero-to-$2M-ARR-in-a-batch means for founders. (<a href="https://latent.space/p/yc-ai/">episode</a>)</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-20.html">2026-12-20</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-21.html">2026-12-21</a></li>
+<li><a href="2026-12-20.html">2026-12-20</a></li>
 <li><a href="2026-12-19.html">2026-12-19</a></li>
 <li><a href="2026-12-18.html">2026-12-18</a></li>
 <li><a href="2026-12-17.html">2026-12-17</a></li>
@@ -54,8 +105,7 @@
 <li><a href="2026-11-25.html">2026-11-25</a></li>
 <li><a href="2026-11-24.html">2026-11-24</a></li>
 <li><a href="2026-11-23.html">2026-11-23</a></li>
-<li><a href="2026-11-22.html">2026-11-22</a></li>
-<li><a href="2026-11-21.html">2026-11-21</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-11-22.html">2026-11-22</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
