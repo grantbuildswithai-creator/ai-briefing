@@ -5,27 +5,65 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2026-12-28 — AI Briefing</title>
+<title>2026-12-29 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Mon, Dec 28, 2026</h1>
+<h1>AI Briefing — Tue, Dec 29, 2026</h1>
 <h2>Top stories</h2>
-<p>No new stories today. The scan of all 17 sources turned up no items not already covered in earlier briefings: the latest entries in every feed predate today, and no lab, newsletter, or podcast in the source list has published anything new since the Dec 27 briefing — a quiet Monday between Christmas and the New Year.</p>
+<div class="story">
+<h3>1. Developer sentiment toward Anthropic hits a new low in Latent Space's "#DeClaude" roundup</h3>
+<p>Latent Space's AINews for Dec 28 leads with a sharp turn in developer sentiment toward Anthropic, noting three of the top four Hacker News stories that day were about the company and that Gergely Orosz uninstalled Claude Desktop. The immediate trigger discussed is an encrypted module in Claude Desktop that, in an offline Windows test, reportedly made 153 system queries and produced a 136-field report. Anthropic acknowledged a small test run Dec 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, collecting device identifiers, antivirus status and VPN/proxy use — not chats, documents or typed content, it says — aimed at catching account farms and resellers; the test is now off and the data is being deleted, subject to legal retention. Team, Enterprise and API accounts and Claude Code in the terminal were excluded. The roundup also catalogues the wider backlash, including a widely shared guide to canceling Claude and an "Anthropic Wall of Shame," alongside an unproven accusation from a Seoul National University researcher about overlap between Anthropic staff emails and unpublished ideas discussed in Claude.</p>
+<p><strong>Why it matters:</strong> Latent Space itself flags the editorial uncertainty — social-media sentiment is fickle, and any single item may be an overreaction. But it argues the last comparable vibe shift preceded a major run for Anthropic, so a sustained reversal among developers, the company's core constituency, is worth watching for effects on adoption and revenue growth, especially with eager competitors ready to take potshots.</p>
+<ul>
+<li>[Latent Space: [AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low](https://latent.space/p/ainews-declaude/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. AWS previews Bedrock Managed Agents for OpenAI, running the Codex harness on Bedrock</h3>
+<p>Amazon announced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview: a managed service that runs OpenAI's Codex agent loop on Amazon Bedrock for stateful, long-running agents. Inference and session state stay on Bedrock, while tool execution stays on compute the customer controls, reached through an outbound-only exec server or remote MCP tools via the AgentCore gateway. Sessions are durable across turns, hours or days, with context compaction, optional parallel subagents, and the ability to redirect or cancel a running turn. Requests are authorized with IAM and signed with SigV4 rather than an API key, can be recorded in CloudTrail, and the API follows OpenAI's Agents API so existing OpenAI patterns carry over.</p>
+<p><strong>Why it matters:</strong> The pitch is plumbing: teams building agents otherwise rebuild the loop, session storage, context trimming, safe tool execution and audit wiring for every agent. AWS running the harness while customers keep control of tools, data and permissions is a direct bid for production agent workloads that touch real systems — and a notable sign of OpenAI's agent stack being offered inside a rival cloud.</p>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">AWS Machine Learning Blog: Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>3. AI Daily Brief debates 2027 predictions with Kevin Roose</h3>
+<p>NLW and Kevin Roose, author of *The AGI Chronicles*, debate how AI will change work and everyday life in 2027. Topics in the episode description: why voice AI could bring back the cubicle, why personal agents might actually get less useful, whether the AI bubble bursts, and whether humanoid robots will ever be let into homes.</p>
+<p><strong>Why it matters:</strong> After yesterday's countdown of 2026's most important stories, this is the forward-looking counterpart — a check on which of this year's trajectories (personal agents, voice interfaces, humanoids) two close observers expect to continue, stall or reverse in 2027.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4">AI Daily Brief: Debating 2027 AI Predictions with Kevin Roose</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>4. Latent Space: AI media became an entertainment business in 2026</h3>
+<p>Latent Space's year-end review of AI media argues generative media crossed into a real entertainment business in 2026. AI songs went viral — one Japanese creator's track drew over 91 million views and charted on Billboard Japan — while platforms wrestled with volume, with roughly 90,000 fully AI-generated tracks per day reported on one service and new AI-credit, persona-badge and recommendation-exclusion policies in response. In video, AI microdramas scaled fast: by Q3, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated, though live-action titles were more likely to sustain popularity. Image and video models competed less on raw fidelity than on editability, speed, resolution and consistency, with longer single-pass video (up to 45 seconds, with dialogue and sound) and multimodal reasoning layered into generation. The piece also traces media companies moving into interactive world simulation, spatial intelligence and robotics, with real-time explorable worlds rolling out to subscribers.</p>
+<p><strong>Why it matters:</strong> The formats winning with AI production — short-form, serialized, remix-driven — are the ones where rapid iteration and release at scale matter most. The open questions for 2027 are whether AI-native formats can hold audiences over time, and how platforms label, filter and recommend a flood of generated content.</p>
+<ul>
+<li><a href="https://latent.space/p/ai-media-2026/">Latent Space: AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds</a></li>
+</ul>
+</div>
 <h2>Also notable</h2>
 <ul>
-<li><strong>Quiet Monday across the board:</strong> no new posts today from OpenAI, Google, Anthropic, Meta, Microsoft, AWS, Amazon Science, a16z (site, YouTube, podcasts, newsletters), The Batch, Latent Space, or One Useful Thing in today's scan.</li>
-<li><strong>AI Daily Brief:</strong> no new episode in the feed at scan time — the latest remains Dec 27's "The 10 Most Important AI Stories of 2026," covered Dec 27.</li>
+<li><strong>Frontier releases in the same AINews roundup:</strong> an OpenAI claim of a proof of the full Birch and Swinnerton-Dyer conjecture (eight new manuscripts, following a Dec 19 rank-conjecture release), Moonshot AI's Kimi K3.2 Flash with a 1M-token context window and native image/video input, SandAI's open-sourced 482B-parameter video-and-audio model, and unverified leaks around an upcoming Grok checkpoint — treat the proof claim and leaks as unconfirmed. (<a href="https://latent.space/p/ainews-declaude/">Latent Space</a>)</li>
+<li><strong>WEX's identity-aware MCP gateway:</strong> WEX and AWS Professional Services built a shared Model Context Protocol gateway on Bedrock AgentCore giving nearly 6,500 people and a growing number of agents governed, Okta-authenticated access to systems like Jira, GitHub and Splunk, with every action attributable to a named identity. (<a href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/">AWS</a>)</li>
+<li><strong>Designing for model end-of-life on Bedrock:</strong> AWS guidance on treating foundation models as fast-changing dependencies — a model-by-Region inventory, model ID as configuration, a standing evaluation harness and a pre-qualified fallback before a Legacy notice lands. (<a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/">AWS</a>)</li>
+<li><strong>a16z AI Policy Brief, holiday listening:</strong> five more conversations — Arena on benchmarks and failure rates, Black Forest Labs on open-weight models with safeguards, Mistral and Mozilla on model choice in the browser, and Vals on measuring models for policymakers — plus a primer on what agency law teaches about governing AI agents. (<a href="https://a16zpolicy.substack.com/p/five-more-conversations-with-little">a16z Policy</a>)</li>
+<li><strong>Google Search for New Year's resolutions:</strong> Google rounds up ways AI Mode, Search Live, Personal Intelligence and Google Flights can help with 2027 resolutions. (<a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/">Google</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new items from OpenAI, Anthropic, Meta, Microsoft, Amazon Science, a16z (site, YouTube, podcasts, newsletters), The Batch, or One Useful Thing in today's scan.</li>
 <li><strong>xAI/SpaceXAI release notes:</strong> no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li>Nothing new to recommend today — the Dec 27 briefing's picks (Latent Space with Goodfire CTO Daniel Balsam on whether models know when they're cheating, and the AI Daily Brief's 10 most important stories of 2026) remain the latest.</li>
+<li><strong>🎧 AI Daily Brief — "Debating 2027 AI Predictions with Kevin Roose."</strong> Voice AI and the return of the cubicle, whether personal agents get less useful, the AI bubble question, and humanoid robots in the home — a forward-looking companion to yesterday's 2026 countdown. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4">episode</a>)</li>
+<li><strong>📖 Latent Space — "AI Media in 2026."</strong> How AI songs, microdramas and interactive worlds found real audiences this year, how platforms are responding to generated-content volume, and why editability and consistency became the model battleground. (<a href="https://latent.space/p/ai-media-2026/">article</a>)</li>
+<li><strong>🎧 a16z AI Policy Brief — "Five More Conversations With Little Tech."</strong> Holiday listening on benchmarks, open weights, browser model choice and measuring AI for policymakers, with Arena, Black Forest Labs, Mistral, Mozilla and Vals. (<a href="https://a16zpolicy.substack.com/p/five-more-conversations-with-little">newsletter</a>)</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-27.html">2026-12-27</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-28.html">2026-12-28</a></li>
+<li><a href="2026-12-27.html">2026-12-27</a></li>
 <li><a href="2026-12-26.html">2026-12-26</a></li>
 <li><a href="2026-12-25.html">2026-12-25</a></li>
 <li><a href="2026-12-24.html">2026-12-24</a></li>
@@ -53,8 +91,7 @@
 <li><a href="2026-12-02.html">2026-12-02</a></li>
 <li><a href="2026-12-01.html">2026-12-01</a></li>
 <li><a href="2026-11-30.html">2026-11-30</a></li>
-<li><a href="2026-11-29.html">2026-11-29</a></li>
-<li><a href="2026-11-28.html">2026-11-28</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-11-29.html">2026-11-29</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
