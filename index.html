@@ -5,64 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2026-12-29 — AI Briefing</title>
+<title>2026-12-30 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Tue, Dec 29, 2026</h1>
+<h1>AI Briefing — Wed, Dec 30, 2026</h1>
 <h2>Top stories</h2>
 <div class="story">
-<h3>1. Developer sentiment toward Anthropic hits a new low in Latent Space's "#DeClaude" roundup</h3>
-<p>Latent Space's AINews for Dec 28 leads with a sharp turn in developer sentiment toward Anthropic, noting three of the top four Hacker News stories that day were about the company and that Gergely Orosz uninstalled Claude Desktop. The immediate trigger discussed is an encrypted module in Claude Desktop that, in an offline Windows test, reportedly made 153 system queries and produced a 136-field report. Anthropic acknowledged a small test run Dec 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, collecting device identifiers, antivirus status and VPN/proxy use — not chats, documents or typed content, it says — aimed at catching account farms and resellers; the test is now off and the data is being deleted, subject to legal retention. Team, Enterprise and API accounts and Claude Code in the terminal were excluded. The roundup also catalogues the wider backlash, including a widely shared guide to canceling Claude and an "Anthropic Wall of Shame," alongside an unproven accusation from a Seoul National University researcher about overlap between Anthropic staff emails and unpublished ideas discussed in Claude.</p>
-<p><strong>Why it matters:</strong> Latent Space itself flags the editorial uncertainty — social-media sentiment is fickle, and any single item may be an overreaction. But it argues the last comparable vibe shift preceded a major run for Anthropic, so a sustained reversal among developers, the company's core constituency, is worth watching for effects on adoption and revenue growth, especially with eager competitors ready to take potshots.</p>
+<h3>1. Google discloses intrusion into a Gemini test environment; code copies taken, weights unconfirmed</h3>
+<p>Latent Space's Dec 29 AINews roundup leads its news section with Google's disclosure of an intrusion, on Dec 24–25, into an isolated Gemini cloud hosting test environment, after an attacker exploited a vulnerability involving an employee credential. Google said the attacker obtained "copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon," noted additional exfiltration attempts targeting other AI companies, and Alphabet characterized the incident as "material" for investors in an SEC Form 8-K. The roundup notes Google did not explicitly confirm whether trained weights remained safe, that viral screenshots purporting to show a 4+ TB torrent of Gemini 4 Carbon weights appear to be hoaxes created after the disclosure, and that community reports describing Carbon as a large cyber-capable model are unconfirmed. Separately, Hugging Face CEO Clement Delangue disclosed that Hugging Face defended against an agent-driven cyberattack — roughly 17,000 actions over several days — using open-source models after hitting frontier API guardrails, before a call from Sam Altman indicating the attack appeared to originate from OpenAI.</p>
+<p><strong>Why it matters:</strong> A material-incident filing over stolen frontier-model code, with the weights question left open, is the sharpest public test yet of frontier-lab security. The debate the roundup captures — whether concentrating capabilities in a few closed labs creates asymmetry risk, versus calls for mandatory government security requirements on frontier labs — is likely to shape policy discussion in 2027. Treat the weights and model-spec claims as unconfirmed.</p>
 <ul>
-<li>[Latent Space: [AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low](https://latent.space/p/ainews-declaude/)</li>
+<li>[Latent Space: [AINews] AI Engineer Europe: the Major Themes of 2027](https://latent.space/p/ainews-gemini-4-breach/)</li>
 </ul>
 </div>
 <div class="story">
-<h3>2. AWS previews Bedrock Managed Agents for OpenAI, running the Codex harness on Bedrock</h3>
-<p>Amazon announced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview: a managed service that runs OpenAI's Codex agent loop on Amazon Bedrock for stateful, long-running agents. Inference and session state stay on Bedrock, while tool execution stays on compute the customer controls, reached through an outbound-only exec server or remote MCP tools via the AgentCore gateway. Sessions are durable across turns, hours or days, with context compaction, optional parallel subagents, and the ability to redirect or cancel a running turn. Requests are authorized with IAM and signed with SigV4 rather than an API key, can be recorded in CloudTrail, and the API follows OpenAI's Agents API so existing OpenAI patterns carry over.</p>
-<p><strong>Why it matters:</strong> The pitch is plumbing: teams building agents otherwise rebuild the loop, session storage, context trimming, safe tool execution and audit wiring for every agent. AWS running the harness while customers keep control of tools, data and permissions is a direct bid for production agent workloads that touch real systems — and a notable sign of OpenAI's agent stack being offered inside a rival cloud.</p>
+<h3>2. Anthropic apologizes for "Umber Finch" fingerprinting as backlash widens</h3>
+<p>The same AINews roundup reports new detail on the Claude Desktop tracking module covered here yesterday, now named "Umber Finch": reporting and reverse engineering found an opt-out-free module affecting fewer than 10% of eligible Claude desktop users, as well as iOS and Android apps, built to combat account farms and unauthorized resellers. Researchers reportedly reverse engineered 185 inspection functions across Windows, macOS and Linux covering device IDs, screen-lock state, disk encryption, antivirus and VPN status, keystroke counts and in-app mouse activity, and users reported additional fingerprinting code beyond Umber Finch. Anthropic's Addy Osmani apologized, confirming the code was overly broad, that all tests are disabled, and that pre-ship reviews are being tightened. Critics argued that strong fingerprinting on ~10% of users could train predictors from weaker standard telemetry, so deleting the overt module is insufficient without verifiable audits; Axios reported users cancelling subscriptions over the incident.</p>
+<p><strong>Why it matters:</strong> Yesterday's story was sentiment; today's is specifics and an apology. The open question is verifiability — whether Anthropic offers an audit or disclosure mechanism that lets users confirm the collection is gone, which will decide whether this fades or becomes a durable trust issue with developers.</p>
 <ul>
-<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">AWS Machine Learning Blog: Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></li>
+<li>[Latent Space: [AINews] AI Engineer Europe: the Major Themes of 2027](https://latent.space/p/ainews-gemini-4-breach/)</li>
 </ul>
 </div>
 <div class="story">
-<h3>3. AI Daily Brief debates 2027 predictions with Kevin Roose</h3>
-<p>NLW and Kevin Roose, author of *The AGI Chronicles*, debate how AI will change work and everyday life in 2027. Topics in the episode description: why voice AI could bring back the cubicle, why personal agents might actually get less useful, whether the AI bubble bursts, and whether humanoid robots will ever be let into homes.</p>
-<p><strong>Why it matters:</strong> After yesterday's countdown of 2026's most important stories, this is the forward-looking counterpart — a check on which of this year's trajectories (personal agents, voice interfaces, humanoids) two close observers expect to continue, stall or reverse in 2027.</p>
+<h3>3. AI Daily Brief: how NLW uses AI now vs. a year ago</h3>
+<p>NLW breaks down how his use of AI has changed in 12 months, from building custom teams of agents to directing entire projects by voice. He shares which once-essential AI practices he has abandoned, what replaced them, and how to get more out of AI in 2027.</p>
+<p><strong>Why it matters:</strong> A practitioner's year-over-year workflow audit is a useful counterweight to launch-driven coverage: it shows which habits from the chat era survived contact with agents and voice direction, and which did not.</p>
 <ul>
-<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4">AI Daily Brief: Debating 2027 AI Predictions with Kevin Roose</a></li>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27">AI Daily Brief: How I Use AI Now vs. a Year Ago</a></li>
 </ul>
 </div>
 <div class="story">
-<h3>4. Latent Space: AI media became an entertainment business in 2026</h3>
-<p>Latent Space's year-end review of AI media argues generative media crossed into a real entertainment business in 2026. AI songs went viral — one Japanese creator's track drew over 91 million views and charted on Billboard Japan — while platforms wrestled with volume, with roughly 90,000 fully AI-generated tracks per day reported on one service and new AI-credit, persona-badge and recommendation-exclusion policies in response. In video, AI microdramas scaled fast: by Q3, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated, though live-action titles were more likely to sustain popularity. Image and video models competed less on raw fidelity than on editability, speed, resolution and consistency, with longer single-pass video (up to 45 seconds, with dialogue and sound) and multimodal reasoning layered into generation. The piece also traces media companies moving into interactive world simulation, spatial intelligence and robotics, with real-time explorable worlds rolling out to subscribers.</p>
-<p><strong>Why it matters:</strong> The formats winning with AI production — short-form, serialized, remix-driven — are the ones where rapid iteration and release at scale matter most. The open questions for 2027 are whether AI-native formats can hold audiences over time, and how platforms label, filter and recommend a flood of generated content.</p>
+<h3>4. AWS: giving unattended coding agents their own machine identity</h3>
+<p>AWS published a pattern for governed model access for coding agents that run unattended — in CI pipelines, software factories, or in response to tickets — where no human is present for a browser sign-in. Each agent (or class of agents) is registered as an OAuth client in the enterprise identity provider and exchanges its credentials for a short-lived JWT via the OAuth 2.0 client credentials grant; Amazon Bedrock AgentCore gateway validates the token and calls Bedrock with its own IAM role, so the agent holds no AWS credentials for model access. AgentCore identity holds the OAuth client credentials, the gateway serves the Anthropic Messages API for Claude Code, and a compromised agent environment can be revoked at the identity provider without touching IAM. A deployable sample is provided.</p>
+<p><strong>Why it matters:</strong> As agents move off laptops into always-on infrastructure, identity becomes the control point: per-agent, short-lived, revocable credentials in the same system as other workloads is the enterprise-ready answer to shared API keys, and AWS is packaging it around Claude Code on Bedrock.</p>
 <ul>
-<li><a href="https://latent.space/p/ai-media-2026/">Latent Space: AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog: No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Latent Space: the future of computing is a conversation</h3>
+<p>Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, discusses voice agents built around latency: a benchmark based on the AI Engineer World's Fair concierge targeting a first answer token within 1.5 seconds at the 95th percentile, which some of the most accurate models miss — before the caller even hears the first word of audio. The conversation covers why voice agents cannot pause to compact context the way coding agents can, simulated callers, customer-support voice use cases, and an independent Pipecat Foundation for the open-source voice framework Daily's engineers developed.</p>
+<p><strong>Why it matters:</strong> Voice is where latency, accuracy and turn-taking collide in ways text benchmarks do not capture. Sorting models by time-to-first-answer rather than accuracy alone reframes which systems are actually deployable in live conversation.</p>
+<ul>
+<li><a href="https://latent.space/p/dailygram/">Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram</a></li>
 </ul>
 </div>
 <h2>Also notable</h2>
 <ul>
-<li><strong>Frontier releases in the same AINews roundup:</strong> an OpenAI claim of a proof of the full Birch and Swinnerton-Dyer conjecture (eight new manuscripts, following a Dec 19 rank-conjecture release), Moonshot AI's Kimi K3.2 Flash with a 1M-token context window and native image/video input, SandAI's open-sourced 482B-parameter video-and-audio model, and unverified leaks around an upcoming Grok checkpoint — treat the proof claim and leaks as unconfirmed. (<a href="https://latent.space/p/ainews-declaude/">Latent Space</a>)</li>
-<li><strong>WEX's identity-aware MCP gateway:</strong> WEX and AWS Professional Services built a shared Model Context Protocol gateway on Bedrock AgentCore giving nearly 6,500 people and a growing number of agents governed, Okta-authenticated access to systems like Jira, GitHub and Splunk, with every action attributable to a named identity. (<a href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/">AWS</a>)</li>
-<li><strong>Designing for model end-of-life on Bedrock:</strong> AWS guidance on treating foundation models as fast-changing dependencies — a model-by-Region inventory, model ID as configuration, a standing evaluation harness and a pre-qualified fallback before a Legacy notice lands. (<a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/">AWS</a>)</li>
-<li><strong>a16z AI Policy Brief, holiday listening:</strong> five more conversations — Arena on benchmarks and failure rates, Black Forest Labs on open-weight models with safeguards, Mistral and Mozilla on model choice in the browser, and Vals on measuring models for policymakers — plus a primer on what agency law teaches about governing AI agents. (<a href="https://a16zpolicy.substack.com/p/five-more-conversations-with-little">a16z Policy</a>)</li>
-<li><strong>Google Search for New Year's resolutions:</strong> Google rounds up ways AI Mode, Search Live, Personal Intelligence and Google Flights can help with 2027 resolutions. (<a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/">Google</a>)</li>
+<li><strong>AI Engineer Europe 2027 themes:</strong> Latent Space's AINews doubles as a call for proposals (closing tomorrow) for the first AI Engineer conference of 2027 in London, with emerging themes including the next phase of agents beyond software factories, verifiable systems, and owning your own intelligence for EU and enterprise audiences. (<a href="https://latent.space/p/ainews-gemini-4-breach/">Latent Space</a>)</li>
+<li><strong>Kimi K3.2 Flash benchmarks:</strong> Moonshot AI's model launched day-zero on Modal APIs, scored 1224 on the Agent Arena Index at a $0.31 median task cost, and reportedly beats Claude Opus 5.5 on Mercor's APEX-Agents, projecting #1 open-weight status upon weight release. (<a href="https://latent.space/p/ainews-gemini-4-breach/">Latent Space</a>)</li>
+<li><strong>Anonymous Lean proofs claim:</strong> an anonymous GitHub repository posted 18 million lines of Lean claiming major results in the Langlands program and the Grand Riemann Hypothesis; MIT mathematician Andrew Sutherland reported 4 of 8 independent verification checks passed, 2 still running and 2 hitting size limits, with none rejecting the proofs — unverified, with unconfirmed speculation about frontier-model involvement. (<a href="https://latent.space/p/ainews-gemini-4-breach/">Latent Space</a>)</li>
+<li><strong>AWS Reuse Layer:</strong> a governed catalog architecture for forward-deployed AI engineering — ingesting prompts, pipelines and building blocks, enriching them with trust metadata such as security-review status, and surfacing them by intent to engineers and agents so validated work compounds instead of leaving when engineers rotate off; AWS says it manages over 100 assets this way. (<a href="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/">AWS</a>)</li>
+<li><strong>Google's December recap:</strong> a roundup of December launches already covered here — Gemini Helium, Gemini Titanium, Nano Banana 3, Lyria 4, Gemini Live 1 and Live Duplex 1, and new transcription models — with no new announcements. (<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/">Google</a>)</li>
+<li><strong>Google's 2026 in review:</strong> 60 of Google's biggest announcements of the year, month by month, from Gemini in Gmail and Chrome in January to Titanium and Helium in December. (<a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/">Google</a>)</li>
 <li><strong>Quiet elsewhere:</strong> no new items from OpenAI, Anthropic, Meta, Microsoft, Amazon Science, a16z (site, YouTube, podcasts, newsletters), The Batch, or One Useful Thing in today's scan.</li>
 <li><strong>xAI/SpaceXAI release notes:</strong> no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li><strong>🎧 AI Daily Brief — "Debating 2027 AI Predictions with Kevin Roose."</strong> Voice AI and the return of the cubicle, whether personal agents get less useful, the AI bubble question, and humanoid robots in the home — a forward-looking companion to yesterday's 2026 countdown. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4">episode</a>)</li>
-<li><strong>📖 Latent Space — "AI Media in 2026."</strong> How AI songs, microdramas and interactive worlds found real audiences this year, how platforms are responding to generated-content volume, and why editability and consistency became the model battleground. (<a href="https://latent.space/p/ai-media-2026/">article</a>)</li>
-<li><strong>🎧 a16z AI Policy Brief — "Five More Conversations With Little Tech."</strong> Holiday listening on benchmarks, open weights, browser model choice and measuring AI for policymakers, with Arena, Black Forest Labs, Mistral, Mozilla and Vals. (<a href="https://a16zpolicy.substack.com/p/five-more-conversations-with-little">newsletter</a>)</li>
+<li><strong>🎧 AI Daily Brief — "How I Use AI Now vs. a Year Ago."</strong> Custom agent teams, directing projects by voice, and the once-essential practices NLW has abandoned — a practical audit of how daily AI work changed in 2026. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27">episode</a>)</li>
+<li><strong>🎧 Latent Space — "The Future of Computing Is a Conversation."</strong> Kwindla Hultman Kramer on voice-agent latency benchmarks, why conversations cannot compact context, and the Pipecat open-source framework. (<a href="https://latent.space/p/dailygram/">episode</a>)</li>
+<li><strong>📖 Latent Space — "[AINews] AI Engineer Europe: the Major Themes of 2027."</strong> Beyond the conference notice, the roundup carries the DeepMind breach and Umber Finch reporting, Kimi K3.2 Flash benchmarks, and the anonymous Lean proof claim. (<a href="https://latent.space/p/ainews-gemini-4-breach/">article</a>)</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-28.html">2026-12-28</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-29.html">2026-12-29</a></li>
+<li><a href="2026-12-28.html">2026-12-28</a></li>
 <li><a href="2026-12-27.html">2026-12-27</a></li>
 <li><a href="2026-12-26.html">2026-12-26</a></li>
 <li><a href="2026-12-25.html">2026-12-25</a></li>
@@ -90,8 +100,7 @@
 <li><a href="2026-12-03.html">2026-12-03</a></li>
 <li><a href="2026-12-02.html">2026-12-02</a></li>
 <li><a href="2026-12-01.html">2026-12-01</a></li>
-<li><a href="2026-11-30.html">2026-11-30</a></li>
-<li><a href="2026-11-29.html">2026-11-29</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-11-30.html">2026-11-30</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
