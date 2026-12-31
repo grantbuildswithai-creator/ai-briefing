@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B1A">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>2026-12-31 — AI Briefing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
+<main>
+<a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+<h1>AI Briefing — Thu, Dec 31, 2026</h1>
+<h2>Top stories</h2>
+<div class="story">
+<h3>1. Alibaba ships Qwen Image 3.5 and Qwen Audio 4 — frontier results, no longer open by default</h3>
+<p>Latent Space's Dec 30 AINews roundup leads with Alibaba's Qwen Image 3.5, a unified text-to-image, image-to-image and multi-turn editing model claiming pixel-level stability across 100+ edit rounds, fusion of up to 10 reference images, native RGBA transparency, multilingual rendering and output up to 4.2 megapixels. On Arena it debuted tied for #3 in Image Edit (1,481 points) and #4 in Multi Image Edit, moving Alibaba to #2 lab overall; on Artificial Analysis it launched #5 in Image Editing and #8 in Text to Image. Alibaba's Qwen Audio 4 text-to-speech model took #1 in English on both Artificial Analysis Speech Arena leaderboards, ahead of Mistral Voxtral, Fish Audio and ElevenLabs v4 in the roundup's summary, with API access currently limited to Aliyun. Latent Space notes no training detail was released and that the Qwen team is now shipping at the frontier without releasing open weights by default.</p>
+<p><strong>Why it matters:</strong> The pattern matters as much as the rankings: a lab long associated with open releases is keeping its best image and speech models closed. If that becomes the default for Chinese frontier labs, the open-weight ecosystem loses one of its main suppliers at exactly the moment closed models pull ahead in multimodal categories.</p>
+<ul>
+<li>[Latent Space: [AINews] Alibaba ships the #3 Image model (and the #1 TTS model)](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>2. Anthropic backlash widens: more fingerprinting found, zero-data-retention reportedly rolled back for Opus 5.6</h3>
+<p>The same AINews roundup reports that after Anthropic removed the Umber Finch tracking module covered here Dec 29–30, developers inspecting recent Claude Desktop macOS builds documented two further fingerprinting systems — third-party fraud vendor Sift, reportedly transmitting 77–78 parameters including persistent audio and GPU fingerprints before prompt submission, and an apparently in-house collector codenamed Glistening Summit reading 23 browser/device attributes with WebGL and Canvas fingerprinting. It also reports Anthropic ended broad zero-data-retention guarantees on Claude Opus 5.6, requiring individual exceptions or acceptance of 30-day prompt and output logging (longer for safety-flagged prompts), with Palantir reportedly blocking models lacking ZDR and startups with client no-storage contracts unable to ship without per-customer exemptions. A separate dispute over a refused $100,000 Claude prepayment after AI-research prompts were banned drew wide developer criticism, alongside reports of aggressive Opus 5.6 classifier triggers.</p>
+<p><strong>Why it matters:</strong> Yesterday's apology addressed one module; today's reporting, if accurate, points to a broader collection and retention posture that enterprise buyers will test against their contracts. ZDR is a procurement gate, not a preference — losing it can lock a model out of platforms and regulated customers regardless of capability. Treat the specifics as reported, not confirmed by Anthropic.</p>
+<ul>
+<li>[Latent Space: [AINews] Alibaba ships the #3 Image model (and the #1 TTS model)](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>3. Frontier-lab security becomes the policy fight: post-quantum deadlines accelerate, Anthropic reprioritizes</h3>
+<p>AINews also reports that following undisclosed mathematical breakthroughs by frontier AI labs, US government guidance flagged DSA, older Diffie-Hellman groups and pairing-based cryptography for immediate mitigation, while NIST deprecated P-256 and Ed25519 with new use disallowed after 2027 — eight years ahead of schedule. Dario Amodei said Anthropic avoided compromise during this week's attacks, is shifting senior capabilities staff to security as its top January priority even at the cost of slower model releases, and supports legislation tying available AI R&D compute to security milestones. Redwood Research argued securing weights alone is insufficient: full network access to one US lab could let China close the capability gap in about four months, and splicing stolen ideas across labs could push it ahead. Baseten and Goodfire launched a vetted Trusted Access program giving cyber-defense teams preference-tuned open-weight models with real-time activation monitoring.</p>
+<p><strong>Why it matters:</strong> Coming the day after Google's Gemini code-breach disclosure, this moves lab security from incident response to structural policy — compute tied to security milestones, crypto migration pulled forward, and vetted defensive access to open models. The PQC timeline alone will force planning changes across finance and crypto in 2027.</p>
+<ul>
+<li>[Latent Space: [AINews] Alibaba ships the #3 Image model (and the #1 TTS model)](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/)</li>
+</ul>
+</div>
+<div class="story">
+<h3>4. AI Daily Brief: a 2027 AI strategy playbook for your team</h3>
+<p>NLW and Nufar Gaspar walk through a practical framework for building a team's AI strategy for 2027, organized around 10 essential questions covering how to set ambitious business goals, allocate AI budgets, decide what to build vs. buy, redesign workflows around agents and determine where humans should stay in the loop. A template accompanies the episode.</p>
+<p><strong>Why it matters:</strong> After a year of agent launches, the bottleneck for most organizations is allocation and workflow design, not model access. A question-led playbook is a useful forcing device before 2027 budgets lock.</p>
+<ul>
+<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n">AI Daily Brief: A 2027 AI Strategy Playbook for Your Team</a></li>
+</ul>
+</div>
+<div class="story">
+<h3>5. Latent Space: AI agents are transforming healthcare billing — and insurers have agents too</h3>
+<p>Commure cofounder and CTO Dhruv Parthasarathy describes a platform running a practice from first phone call to final insurance payment: AI voice agents handle intake, scribes draft notes during the visit, and agents now write and send about 70% of insurance appeals and do roughly 90% of portal claim-status work. Even well-run practices see 15–20% of claims rejected first time, insurers may underpay contracted rates unless the practice spots the shortfall, and some insurers ban bots outright in contracts. Parthasarathy argues the money is in getting claims right first time rather than automating follow-up calls, explains why General Catalyst bought the Summa Health hospital system as a deployment test bed, and predicts companies building on Epic will eventually have to compete with it.</p>
+<p><strong>Why it matters:</strong> Healthcare billing is agent-vs-agent adversarial work at scale, with contractual bot bans as a countermeasure — a preview of how other regulated, paperwork-heavy industries will negotiate automation. It also shows where value accrues: first-pass accuracy, not call volume.</p>
+<ul>
+<li><a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">Latent Space: How AI Agents are Transforming Healthcare</a></li>
+</ul>
+</div>
+<h2>Also notable</h2>
+<ul>
+<li><strong>Kimi K3.2 Flash hosting:</strong> Moonshot's 335B open-weight model launched day-zero on Modal's Model APIs — currently its sole host outside Moonshot, with audited zero-data-retention — and in Hermes Agent; Modal reports it beats Claude Opus 5.5 on Mercor's APEX-Agents. (<a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/">Latent Space</a>)</li>
+<li><strong>xAI distillation dispute:</strong> a report alleged xAI workers spent over a year distilling Claude to train Grok; Elon Musk called it false, attributing a brief SpaceX/Tesla Claude cutoff to a resolved "tainted data" IP dispute and disclosing a new long-term Tesla–Anthropic agreement. (<a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/">Latent Space</a>)</li>
+<li><strong>South Korea national AI company:</strong> a $7B public-private venture ($3.5B government, private investors holding at least 70%) launching in July with 2,000 loaned Nvidia Vera Rubin chips and a 10,000-chip target. (<a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/">Latent Space</a>)</li>
+<li><strong>California chatbot law:</strong> from January 1, companies over $500M in revenue must offer human alternatives to AI customer-service chatbots, with fines up to $10,000. (<a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/">Latent Space</a>)</li>
+<li><strong>AWS SageMaker on HyperPod:</strong> inference recommendations now benchmark serving configurations on a node temporarily added to your own SageMaker HyperPod EKS cluster, against your traffic, and return ranked, deployment-ready Kubernetes manifests; in AWS's Llama-3.2-3B example the non-speculative container ranked first, with speculative decoding measured at about half its throughput. (<a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/">AWS</a>)</li>
+<li><strong>Senpex logistics MCP server:</strong> a last-mile delivery platform built a self-serve logistics agent on Amazon Bedrock AgentCore; dispatchers query live operational data in plain language, often in under 60 seconds. (<a href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/">AWS</a>)</li>
+<li><strong>Dropbox launch automation:</strong> Dropbox replaced a 40-hour manual product-launch process compiling release notes, FAQs and support guides from 20+ systems with an AI pipeline on AWS Quick Flows. (<a href="https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/">AWS</a>)</li>
+<li><strong>AWS Quick User Group, Bengaluru:</strong> recap of the first AWS Quick meetup in India/APAC, where 99 attendees each built a working app in an afternoon. (<a href="https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/">AWS</a>)</li>
+<li><strong>Quiet elsewhere:</strong> no new items from OpenAI, Anthropic, Google, Meta, Microsoft, Amazon Science, a16z (site, YouTube, podcasts, newsletters), The Batch, or One Useful Thing in today's scan.</li>
+<li><strong>xAI/SpaceXAI release notes:</strong> no new dated entries. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+</ul>
+<h2>Worth a listen / read</h2>
+<ul>
+<li><strong>🎧 AI Daily Brief — "A 2027 AI Strategy Playbook for Your Team."</strong> Ten essential questions for setting goals, allocating budget, build-vs-buy, agent workflow redesign and human-in-the-loop decisions, with a template. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n">episode</a>)</li>
+<li><strong>🎧 Latent Space — "How AI Agents are Transforming Healthcare."</strong> Dhruv Parthasarathy on agent-written appeals, insurer bot bans, General Catalyst's hospital purchase, and why Epic is the real fight. (<a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">episode</a>)</li>
+<li><strong>📖 Latent Space — "[AINews] Alibaba ships the #3 Image model."</strong> Beyond Qwen Image 3.5 and Audio 4, the roundup carries the Anthropic fingerprinting/ZDR reporting, accelerated post-quantum deadlines, and the xAI distillation dispute. (<a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/">article</a>)</li>
+</ul>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-30.html">2026-12-30</a></li>
+<li><a href="2026-12-29.html">2026-12-29</a></li>
+<li><a href="2026-12-28.html">2026-12-28</a></li>
+<li><a href="2026-12-27.html">2026-12-27</a></li>
+<li><a href="2026-12-26.html">2026-12-26</a></li>
+<li><a href="2026-12-25.html">2026-12-25</a></li>
+<li><a href="2026-12-24.html">2026-12-24</a></li>
+<li><a href="2026-12-23.html">2026-12-23</a></li>
+<li><a href="2026-12-22.html">2026-12-22</a></li>
+<li><a href="2026-12-21.html">2026-12-21</a></li>
+<li><a href="2026-12-20.html">2026-12-20</a></li>
+<li><a href="2026-12-19.html">2026-12-19</a></li>
+<li><a href="2026-12-18.html">2026-12-18</a></li>
+<li><a href="2026-12-17.html">2026-12-17</a></li>
+<li><a href="2026-12-16.html">2026-12-16</a></li>
+<li><a href="2026-12-15.html">2026-12-15</a></li>
+<li><a href="2026-12-14.html">2026-12-14</a></li>
+<li><a href="2026-12-13.html">2026-12-13</a></li>
+<li><a href="2026-12-12.html">2026-12-12</a></li>
+<li><a href="2026-12-11.html">2026-12-11</a></li>
+<li><a href="2026-12-10.html">2026-12-10</a></li>
+<li><a href="2026-12-09.html">2026-12-09</a></li>
+<li><a href="2026-12-08.html">2026-12-08</a></li>
+<li><a href="2026-12-07.html">2026-12-07</a></li>
+<li><a href="2026-12-06.html">2026-12-06</a></li>
+<li><a href="2026-12-05.html">2026-12-05</a></li>
+<li><a href="2026-12-04.html">2026-12-04</a></li>
+<li><a href="2026-12-03.html">2026-12-03</a></li>
+<li><a href="2026-12-02.html">2026-12-02</a></li>
+<li><a href="2026-12-01.html">2026-12-01</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
+</main>
+</body>
+</html>
