@@ -5,75 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B0B1A">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>2027-01-01 — AI Briefing</title>
+<title>2027-01-02 — AI Briefing</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="top"><a href="index.html">← Back to today's briefing</a></nav>
 <main>
 <a class="back-btn" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
-<h1>AI Briefing — Fri, Jan 1, 2027</h1>
+<h1>AI Briefing — Sat, Jan 2, 2027</h1>
 <h2>Top stories</h2>
-<div class="story">
-<h3>1. Grok 5 puts SpaceXSI back on the frontier — #3 overall, #1 in AI research, request-only beta</h3>
-<p>Latent Space's Dec 31 AINews roundup leads with SpaceXSI releasing Grok 5 in request-only early beta on Dec 31, after thousands of SpaceX staff tested the checkpoint over the holidays. The 1.8T-parameter looped model is a large jump over Grok 4.7 on independent evals: #3 overall in the roundup's summary, in Gemini 4 Neon / GPT-6.3 Astra territory at roughly half Astra's per-task cost, 84% on APEX-Agents (just behind Gemini 4 Carbon's 84.2%), and #1 on FrontierRSI's 24 AI-research tasks (83.44/150 vs. Astra's 80.41, Opus 5.6's 63.45 and Neon’s 53.76), driven by GPU-kernel tasks. SpaceXSI also positions Grok 5 as unrestricted for cybersecurity, biomedical and AI/superintelligence research, and Musk says a larger 3.6T looped model is already about 35% through an 18-day pretraining run. SemiAnalysis pushed back on distillation-from-Anthropic rumors, citing divergent domain scores and failure patterns.</p>
-<p><strong>Why it matters:</strong> A fourth genuine frontier lab changes competitive dynamics — especially one explicitly marketing "not nerfed for AI work" while Anthropic faces refusal and telemetry backlash. The caveats are access and verification: public developers cannot yet freely use it, and the strongest internal SpaceX/Tesla claims are vendor-reported.</p>
-<ul>
-<li>[Latent Space: [AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier](https://latent.space/p/ainews-grok-5/)</li>
-</ul>
-</div>
-<div class="story">
-<h3>2. Desktop telemetry becomes an industry problem: Anthropic's Sift tracker, OpenAI's Codex diff bug</h3>
-<p>The same roundup reports further detail on Anthropic's Claude Desktop tracking: third-party fraud vendor Sift Science allegedly cloaked behind Anthropic's first-party domain, with local Mac cache records showing account ID, hardware fingerprint, chat URLs and, in one report, plaintext private conversation titles; another inspection found 14 Sift requests between Sept 27 and Dec 30 but no private chat titles, and a safeguard in Dec 30 code not clearly present in September. OpenAI had a parallel incident: a viral report that the ChatGPT/Codex desktop app uploaded local secrets despite privacy toggles was traced to post-turn Git diff handling bypassing the analytics-off check. OpenAI confirmed training opt-outs were still enforced server-side, disabled the feature, began permanently deleting unintended server-stored diffs, and committed to refactoring privacy checks and publishing an analytics audit. Developers also reported silent backend model substitution on Google endpoints after a Dec 28 Antigravity routing change.</p>
-<p><strong>Why it matters:</strong> Agent desktops sit inside private codebases and conversations, so telemetry defaults are now a trust and procurement issue for every lab, not just Anthropic. Treat the Anthropic specifics as reported and contested; OpenAI's bug, by contrast, is confirmed and remediated.</p>
-<ul>
-<li>[Latent Space: [AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier](https://latent.space/p/ainews-grok-5/)</li>
-</ul>
-</div>
-<div class="story">
-<h3>3. Open weights strike back: River-1-Base, Qwen audio trio, and looped models go frontier</h3>
-<p>River AI, founded by former xAI co-founder Igor Babuschkin, released River-1-Base, a 2.66T-parameter MoE base model (52.8B active, 1M context) trained from scratch by a four-person team in 60 days on 2,304 GB300s, claiming it outperforms all tested open models on its SWE-bench Verified test at roughly half the pretraining compute of DeepSeek V4 Pro Base; Perplexity plans to post-train it. Its license requires derivative models to prepend attribution. Qwen released three specialized audio models — recognition across 153 languages taking #1 on Artificial Analysis's non-streaming WER index, synthesis ranking #1 in English on both AA Speech Arena leaderboards, and a full-duplex voice model ranking #5 speech-to-speech and #1 on τ-Voice 2.0. NVIDIA's 4B Dory2.0 looped model shows the same architectural bet as Grok 5 at small scale: going from one to four loops lifts its 13-benchmark average from 43.3 to 58.6 while shortening outputs.</p>
-<p><strong>Why it matters:</strong> Yesterday Qwen's closed image/audio models suggested open releases were fading at the frontier; today a four-person team ships a frontier-scale open base model and looped transformers appear at both 4B and 1.8T scale. The open ecosystem is not done — it is changing shape.</p>
-<ul>
-<li>[Latent Space: [AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier](https://latent.space/p/ainews-grok-5/)</li>
-</ul>
-</div>
-<div class="story">
-<h3>4. Policy tightens on two fronts: China's draft AI law, California watermarking exposure</h3>
-<p>AINews reports China released its draft AI law, reportedly mandating dedicated safety teams, pre-release safety testing and human control for "critical AI" labs, while granting the government formal authority to destroy AI systems. In the US, analysis of California's SB 1000 (signed Sept 30, 2026) notes lawmakers removed SB 942's 1M monthly-user threshold, exposing open-source modifiers and small developers to penalties for unwatermarked media. Former Deputy National Security Advisor Anne Neuberger also warned AI is outpacing 20-year encryption cycles, urging NIST standards be compressed to two years and opposing reported plans to require security clearances for cryptographic research using unreleased models.</p>
-<p><strong>Why it matters:</strong> Regulation is shifting from principles to operational controls — safety teams, pre-release testing, watermarking liability down to small developers, and state kill authority. Builders shipping in California or training critical models in China face concrete compliance design work in 2027.</p>
-<ul>
-<li>[Latent Space: [AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier](https://latent.space/p/ainews-grok-5/)</li>
-</ul>
-</div>
-<div class="story">
-<h3>5. AI Daily Brief: 15 AI ideas that will define 2027</h3>
-<p>NLW explores 15 big ideas that could shape 2027: whether labs keep their most powerful models for themselves, what happens to advertising when agents do our shopping, recursive self-improvement, automated science, cognitive inequality, and the end of the human internet — plus why the most effective AI users of the coming year might be "cyborgs" managing armies of agents.</p>
-<p><strong>Why it matters:</strong> A useful New Year framing episode: several of its themes — labs withholding models, agent-mediated commerce, RSI — are already visible in this week's Grok 5 positioning and Anthropic disputes.</p>
-<ul>
-<li><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf">AI Daily Brief: 15 AI Ideas That Will Define 2027</a></li>
-</ul>
-</div>
+<p>No new stories today. The scan of all 17 sources turned up no items not already covered in earlier briefings: the newest entries remain Latent Space's Jan 1 AINews roundup on Grok 5 and the AI Daily Brief's Dec 31 "15 AI Ideas That Will Define 2027," both covered in the Jan 1 briefing — a quiet Saturday over the New Year break.</p>
 <h2>Also notable</h2>
 <ul>
-<li><strong>Synthetic training curves:</strong> researchers reproduced plotted training curves in Kimi K2.5 and MiniMax M4 technical reports using interpolation plus fixed-seed Gaussian noise; Moonshot committed to corrections on Dec 29 and cut its arXiv figure from 81 to 28 points. (<a href="https://latent.space/p/ainews-grok-5/">Latent Space</a>)</li>
-<li><strong>Automated science auditing:</strong> a project scanning over 2 million scientific papers reports finding rotated microscopy images, seeded RNG tables and formula-generated spreadsheets; separately, 55 new AI-generated math papers include a Lean-formalized claim refuting both versions of Penrose's cosmic censorship conjecture in empty space. (<a href="https://latent.space/p/ainews-grok-5/">Latent Space</a>)</li>
-<li><strong>Cost collapse:</strong> Jason Wei tracked >100x six-month cost drops for >45% on TerminalBench and 240x 12-month drops for >55% on BrowseComp; Thoughtful's CyberWarBench found the strongest AI cyber defender costs 22x more per run than the best open-weight attacker. (<a href="https://latent.space/p/ainews-grok-5/">Latent Space</a>)</li>
-<li><strong>Optimus Gen 3:</strong> Tesla showcased Optimus operating fully autonomously on onboard cameras and compute with no teleoperation, though roboticists noted manipulation segments slowed to 0.5x speed. (<a href="https://latent.space/p/ainews-grok-5/">Latent Space</a>)</li>
-<li><strong>Memory supply:</strong> SemiAnalysis flagged Micron shifting its second Idaho fab milestone from initial wafer output to cleanroom readiness in late 2028, implying first wafers slip to about mid-2029. (<a href="https://latent.space/p/ainews-grok-5/">Latent Space</a>)</li>
-<li><strong>Enterprise scaling:</strong> Mercor grew annual GAAP revenue 5.5x to $2B with over $1B paid to 200K+ experts; LlamaIndex's document-parsing revenue grew 6x to 90% of total sales; Datadog disclosed a third-party breach affecting partner account names, emails and API keys. (<a href="https://latent.space/p/ainews-grok-5/">Latent Space</a>)</li>
-<li><strong>AWS EBS Adaptive Volumes:</strong> new gp3a/io2a volumes bill on data stored rather than provisioned size, with AWS Transform recommending volume types during migration — aimed at migrated volumes carrying large amounts of empty capacity. (<a href="https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/">AWS</a>)</li>
-<li><strong>Latent Space year in review:</strong> Gergely Orosz turns the tables on host swyx — creating luck, four kinds of luck, and 2026 greatest hits; the show ran 82 episodes in 2026 and 251 AINews editions. (<a href="https://latent.space/p/2026-recap/">Latent Space</a>)</li>
-<li><strong>Quiet elsewhere:</strong> no new items from OpenAI, Anthropic, Google, Meta, Microsoft, Amazon Science, a16z (site, YouTube, podcasts, newsletters), The Batch, or One Useful Thing in today's scan.</li>
-<li><strong>xAI/SpaceXSI release notes:</strong> no new dated entries, and Grok 5 does not yet appear there. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
+<li><strong>Quiet across the board:</strong> no new posts today from OpenAI, Google, Anthropic, Meta, Microsoft, AWS, Amazon Science, a16z (site, YouTube, podcasts, newsletters), The Batch, Latent Space, or One Useful Thing in today's scan.</li>
+<li><strong>AI Daily Brief:</strong> no new episode in the feed at scan time — the latest remains Dec 31's "15 AI Ideas That Will Define 2027," covered Jan 1.</li>
+<li><strong>xAI/SpaceXSI release notes:</strong> no new dated entries, and Grok 5 still does not appear there. (<a href="https://docs.x.ai/developers/release-notes">xAI docs</a>)</li>
 </ul>
 <h2>Worth a listen / read</h2>
 <ul>
-<li><strong>🎧 AI Daily Brief — "15 AI Ideas That Will Define 2027."</strong> Labs withholding models, agent shopping and advertising, recursive self-improvement, cognitive inequality, and cyborgs managing agent armies. (<a href="https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf">episode</a>)</li>
-<li><strong>🎧 Latent Space — "Creating Luck and Latent Space ft Gergely Orosz."</strong> A year-in-review conversation on luck, building an audience from zero, and the episodes that changed what listeners built. (<a href="https://latent.space/p/2026-recap/">episode</a>)</li>
-<li><strong>📖 Latent Space — "[AINews] Grok 5 beats Neon."</strong> Beyond Grok 5, the roundup carries River-1-Base, Qwen's audio trio, the Sift/Codex telemetry incidents, synthetic training curves, and China's draft AI law. (<a href="https://latent.space/p/ainews-grok-5/">article</a>)</li>
+<li>Nothing new to recommend today — the Jan 1 briefing's picks (Latent Space's Grok 5 AINews roundup, its 2026 recap with Gergely Orosz, and the AI Daily Brief's 15 ideas for 2027) remain the latest.</li>
 </ul>
-<details class="archive"><summary>Archive</summary><ul><li><a href="2026-12-31.html">2026-12-31</a></li>
+<details class="archive"><summary>Archive</summary><ul><li><a href="2027-01-01.html">2027-01-01</a></li>
+<li><a href="2026-12-31.html">2026-12-31</a></li>
 <li><a href="2026-12-30.html">2026-12-30</a></li>
 <li><a href="2026-12-29.html">2026-12-29</a></li>
 <li><a href="2026-12-28.html">2026-12-28</a></li>
@@ -101,8 +54,7 @@
 <li><a href="2026-12-06.html">2026-12-06</a></li>
 <li><a href="2026-12-05.html">2026-12-05</a></li>
 <li><a href="2026-12-04.html">2026-12-04</a></li>
-<li><a href="2026-12-03.html">2026-12-03</a></li>
-<li><a href="2026-12-02.html">2026-12-02</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
+<li><a href="2026-12-03.html">2026-12-03</a></li></ul><p class="meta truncated">Showing the 30 most recent briefings.</p></details>
 <a class="back-btn bottom" href="https://grantbuildswithai.com/builds">← Back to GBc̄Ai</a>
 </main>
 </body>
